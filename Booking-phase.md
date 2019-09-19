@@ -9,4 +9,4 @@ The sequence diagram consists of several parts, that can be optionally or even r
 
 The next state transition diagram is also used for this:
 
-![STD Booking](https://user-images.githubusercontent.com/10400054/64861440-3c4d8b80-d630-11e9-90c2-9263e805d0aa.png)
+![STD Booking](https://user-images.githubusercontent.com/10400054/65247421-a9f62d80-daf0-11e9-966d-9a78add67a65.png)
