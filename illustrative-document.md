@@ -15,8 +15,8 @@ The MSP creates a few routes and looks for TO’s that can serve assets on (part
 
 In our example the MSP creates 3 routes, one by bike (there is a bike 120m from his house), one by bike in combination with a metro and one by rented car. He checks the availability and finds out that there are no rented cars available. 
 
-<image 1>
- 
+![](https://user-images.githubusercontent.com/10400054/65756732-f3a8ce80-e115-11e9-9a89-8051a03fc682.png)
+
 The 2 routes that are left over, are checked again, but now the TO should add ID’s per served leg/asset combination. After this the routes are presented to John, including prices, travel times etc.
 The requests between MSP and TO send are listed below:
 
@@ -138,18 +138,18 @@ John chooses a route to travel, let’s say the combination: bike and metro. Now
 
 The MSP receives both acknowledgements and sends the asset-request (=commit) to both the operators. After acknowledgement of both TO’s, the booking status is ‘CONFIRMED’. The bike rental should reserve the bike, so it cannot be used for anyone else.
 
-<image 2>
+![](https://user-images.githubusercontent.com/10400054/65756837-2652c700-e116-11e9-9938-cbb23ab182eb.png)
 
 Now the trip can be made!
  
 ## Trip execution phase – travel now – happy flow
 John leaves his house, walks to the bike and uses the app to open the bike. Let’s say in the acknowledgement of the CONFIRMED information is send to the user which can be used to open the bike (Bluetooth) (in-use-request or in-use-confirmed). 
 
-<image 3>
+![](https://user-images.githubusercontent.com/10400054/65756949-6154fa80-e116-11e9-934f-93278b0c87aa.png)
 
 Another option is that the app communicates with the TO, that can open the bike remotely. 
  
-<image 4> 
+![](https://user-images.githubusercontent.com/10400054/65756974-73cf3400-e116-11e9-91aa-84c25151ffbd.png)
 
 Nevertheless, the bike is ready to use. The MSP and TO should be signaled so the status of the bike/booking can be changed. 
 
@@ -159,11 +159,11 @@ The metro will provide him access by using the app. The digital ticket is provid
 
 Finally John arrives at the metro station, just outside his sister’s house. The leg should be finished. This can be done by the check out at the metro station (TO -> MSP, finish-confirmed).
 
-<image 5>
+![](https://user-images.githubusercontent.com/10400054/65757020-89dcf480-e116-11e9-83b2-fe84cdff94aa.png)
  
 For modalities like bikes/cars with Bluetooth the MSP should call the finish-request (initiated by the app).
 
-<image 6>
+![](https://user-images.githubusercontent.com/10400054/65757045-9b260100-e116-11e9-906d-97803639c134.png)
  
 ## Trip execution phase
 The trip execution phase can be entered in several ways. The most common one is that the traveler is starting to travel by opening an asset (as described in the example of John). Another way is that the asset has to be prepared. There is also an option that there is not yet assigned a specific asset to the trip, the MSP or TO assigns an asset and optionally guides the traveler to the assigned asset. 
@@ -175,7 +175,7 @@ The TO delivering the first bike can of course try to arrange a bike near her st
 
 The MSP can assign the nearest bike to the leg, thereby reserving it with the TO. The MSP can calculate the walking distance and time, so the MSP warns Marie to start walking to at 9:22. He guides her to the reserved bike. Marie unlocks the bike, travels to the station, locks the bike and starts her second leg in time.
 
-<image 7>
+![image](https://user-images.githubusercontent.com/10400054/65757071-abd67700-e116-11e9-9f41-a681e0c36e1c.png)
 
 The train is unfortunately delayed, Marie is going to miss the bus. The MSP should look for alternatives. Let’s say, there is an option to take a bus later (15minutes, but she’ll arrive too late) and an option to take a bike. Hey, it’s beautiful weather, let’s take that one! Marie selects the bike option, the original bus leg is cancelled and the process of booking can be executed (request-availability, request-asset).
 
