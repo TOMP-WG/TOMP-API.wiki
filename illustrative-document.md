@@ -110,7 +110,7 @@ Response:
 []
 ```
 
-Just before showing the available trips to John, the calls ‘availability-check-with-id’ will be fired:
+Just before showing the available trips to John, the calls ‘availability-check-with-id’ will be fired: (_to do: v1.0.8?_)
 
 **MSP -> TO3:**
 POST /planning/availability-check 
