@@ -8,3 +8,6 @@ This WIKI contains the lastest version of the TOMP-API
 * [Payment]
 * [Support]
 * [General]
+
+Current version: 1.0.7
+* [[illustrative document]]
