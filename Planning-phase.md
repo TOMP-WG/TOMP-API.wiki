@@ -5,3 +5,127 @@ Some examples:
 - you (TO) have 3 bikes. There is a request for 8 persons in the area you're serving. You can or deliver 3 results (if they are all available) or deliver none. That's up to you.
 - you (TO) have an awfull lot of cars. There is a request for 5 persons to travel. You can deside to deliver per available car, even if they don't have the capacity to transport 5 persons. You let the MSP (MaaS Service Provider) create the best possible solution for the customer. The only thing you've got to take into account, is the (dis)ability list.
 (TODO: provide more examples)
+
+## Calls ##
+### Routing ###
+The MSP (MaaS Service Provider) can (optional!) call this endpoint on the TO's side to ask for the available assets during the routing phase:
+```http
+POST https://exampleTO.com​/planning-options
+{
+  "from": {"lng": 6.169639,"lat": 52.253279},
+  "radius": 100,
+  "to": {"lng": 6.169639,"lat": 52.253279},
+  "start-time": 1546336800,
+  "end-time": 1546336800,
+  "travellers": 1,
+  "provide-ids": false,
+  "requirements": []
+}
+```
+This call can be made to all known TO's. They should respond very quickly on this request. <br>
+This is an example response. It says that there is one bike available for the requested leg:
+```http
+{
+  "results": [
+    {
+      "leg": {
+        "start-time": 1546336800,
+        "end-time": 1546336800,
+        "from": {
+          "lng": 6.169639,
+          "lat": 52.253279
+        },
+        "to": {
+          "lng": 6.169639,
+          "lat": 52.253279
+        }
+      },
+      "type-of-asset": {
+        "type-id": "bike",
+        "name": "bike",
+        "travel-abroad": true,
+        "asset-class": "bike",
+        "brand": "MyBike",
+        "cabrio": false,
+        "gears": 3,
+        "gearbox": "MANUAL",
+        "infant-seat": false,
+        "persons": 1,
+        "propulsion": "MUSCLE",
+        "meta": [
+          {
+            "rating": "4.5"
+          }
+        ]
+      },
+      "pricing": {
+        "amount": 3.50,
+        "monetairy-unit": "EUR"
+      }
+    }
+  ]
+}
+```
+If the TO is offering specific assets, the physical asset should be returned. Or if the start-time (or end-time) is in the near future, in that case it would also be wise to give physical assets directly. 
+In case for a 'upfront planning' the result normally will be containing 'asset types'. The physical asset can be attached (if needed/wanted) later on in the process.
+
+### Just before giving options to the end user ###
+After the MSP has constructed a route, possibly containing multiple legs, the MSP must call the TO's once again to provide id's per option. These ID's can be used to communicate between MSP and TO:
+```http
+POST https://exampleTO.com​/planning-options
+{
+  "from": {"lng": 6.169639,"lat": 52.253279},
+  "radius": 100,
+  "to": {"lng": 6.169639,"lat": 52.253279},
+  "start-time": 1546336800,
+  "end-time": 1546336800,
+  "travellers": 1,
+  **"provide-ids": true,**
+  "requirements": []
+}
+```
+The result will contain id's now:
+```http
+{
+  "results": [
+    {
+      **"id": "746ac-48792bb-746dac3",** 
+      "leg": {
+        "start-time": 1546336800,
+        "end-time": 1546336800,
+        "from": {
+          "lng": 6.169639,
+          "lat": 52.253279
+        },
+        "to": {
+          "lng": 6.169639,
+          "lat": 52.253279
+        }
+      },
+      "type-of-asset": {
+        "type-id": "bike",
+        "name": "bike",
+        "travel-abroad": true,
+        "asset-class": "bike",
+        "brand": "MyBike",
+        "cabrio": false,
+        "gears": 3,
+        "gearbox": "MANUAL",
+        "infant-seat": false,
+        "persons": 1,
+        "propulsion": "MUSCLE",
+        "meta": [
+          {
+            "rating": "4.5"
+          }
+        ]
+      },
+      "pricing": {
+        "amount": 3.50,
+        "monetairy-unit": "EUR"
+      }
+    }
+  ]
+}
+```
+The MSP can now give the routes to the end user. The end user can simply select a route and the MSP can book the legs ni the route for the end user, but that's in the next phase.
