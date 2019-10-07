@@ -1,4 +1,4 @@
-The planning phase is quite simple with respect to the API: the Transport Operators (TO's or TSP's) can be asked if what assets they have available. This can be done using request arguments like: from location, to location, timestamp to start, timestamp to end, the amount of travellers and their (dis)abilities.
+The planning phase is quite simple with respect to the API: the Transport Operators (TO's or TSP's) can be asked what assets they have available. This can be done using request arguments like: from location, to location, timestamp to start, timestamp to end, the amount of travellers and their (dis)abilities.
 
 The TO should return the available assets or asset types (in case you're not reserving specific assets).
 Some examples:
