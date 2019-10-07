@@ -11,7 +11,20 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [Support]
 * [General]
 
-Current version: 1.1.0
+TO DO: update all the documents for uniform naming, conform 1.1.0.
+
+# Current version: 1.1.0
 * [[illustrative document]]
 
-TO DO: update all the documents for uniform naming, conform 1.1.0.
+# Updates
+1.1.0: major changes, not compatible with 1.0.0. <br>
+Includes now:
+* planning phase
+* booking phase
+* trip execution phase
+* REST implementation
+* first setup webhooks
+* first setup authentication
+* one swaggerfile to maintain
+* first setup TOMP API for dummies (WIKI)
+* 
