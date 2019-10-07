@@ -21,7 +21,7 @@ The 2 routes that are left over, are checked again, but now the TO should add ID
 The requests between MSP and TO send are listed below:
 
 **MSP -> TO1:**
-POST /planning/availability-check 
+POST /planning-options
 ```
 {
   "from": [6.169639, 52.253279],
@@ -94,7 +94,7 @@ Response:
 ]
 ```
 **MSP -> TO3:**
-POST /planning/availability-check 
+POST /planning-options 
 ```
 {
   "from": [6.169639, 52.253279],
@@ -110,10 +110,10 @@ Response:
 []
 ```
 
-Just before showing the available trips to John, the calls ‘availability-check-with-id’ will be fired: (_to do: v1.0.8?_)
+Just before showing the available trips to John, the same request is done, except the 'provide-ids' is set to true:
 
 **MSP -> TO3:**
-POST /planning/availability-check 
+POST /planning-options 
 ```
 {
   "from": [6.169639, 52.253279],
