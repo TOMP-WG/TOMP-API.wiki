@@ -11,5 +11,5 @@ This WIKI contains the lastest version of the TOMP-API
 * [Support]
 * [General]
 
-Current version: 1.0.7
+Current version: 1.1.0
 * [[illustrative document]]
