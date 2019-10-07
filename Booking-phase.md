@@ -1,4 +1,27 @@
-The booking phase is more complex. You've got to 'reserve' assets transactionally.
+The booking phase is more complex: in a transactional way we have to book all the legs/assets.<br>
+The first step is that the end user will select a route to take. The MSP will have to post a call to the 
+​/bookings-options end point to let the TO's know that this he's intending to book this asset for the requested leg.
+```http
+POST /booking-option
+{
+  "id": "string", ** this is the ID provided in the planning phase
+  "customer": {
+    "id": 123456,
+    "first-name": "John",
+    "last-name": "Doe",
+    "phone": "tring"
+  }
+}
+```
+After sending the request to all needed TO's - and they all responded positively, the MSP will have to send a PATCH request with the operation 'COMMIT' in it to change the booking-option into a real booking.
+
+```http
+PATCH /booking-options
+{
+  "operation": "COMMIT"
+}
+```
+
 ![Process flow booking](https://user-images.githubusercontent.com/51329434/64847221-d3a1e700-d60e-11e9-8de3-aa516388b1b9.jpg)
 
 This sequence diagram supports the process flow above: 
