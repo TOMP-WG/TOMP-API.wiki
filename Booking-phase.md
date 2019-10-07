@@ -14,7 +14,7 @@ POST https://exampleTO.com/booking-option
   }
 }
 ```
-The result can be:
+The result can be (=booking object):
 ```
 {
   "id": "746ac-48792bb-746dac3",
@@ -48,6 +48,29 @@ PATCH https://exampleTO.com/booking-options
 }
 ```
 The result will be a booking object, in state COMFIRMED. The webhook in the booking object can be used to communicate from TO to MSP about the asset or booked leg.
+
+```
+{
+  "id": "746ac-48792bb-746dac3",
+  "customer": {
+    "id": 123456,
+    "first-name": "John",
+    "last-name": "Doe",
+    "phone": "string"
+  },
+  "state": "CONFIRMED", ** this is a confirmed booking **
+  "terms": "some text",
+  "token": {
+    "validity-duration": {
+      "from": 1546336800,
+      "to": 1546336800,
+      "meta": []
+    }
+  },
+  "webhook": "https://myMSP.com/booking/746ac-48792bb-746dac3",
+  "meta": []
+}
+```
 
 ## Diagrams ##
 
