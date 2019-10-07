@@ -3,7 +3,7 @@
 This WIKI contains the lastest version of the TOMP-API
 * [[Planning phase]]
 * [[Booking phase]]
-* [[Trip execution phase]]
+* [[Trip execution phase start]]
 * [Operator information]
 * [Payment]
 * [Support]
