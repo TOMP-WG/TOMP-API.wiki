@@ -27,4 +27,8 @@ Includes now:
 * first setup authentication
 * one swaggerfile to maintain
 * first setup TOMP API for dummies (WIKI)
-* 
+* all kinds of smaller issues:
+   1. adjustments on the availability check (timestamp, number of passangers, request of ID's, 'woordenboek reizigers'
+   2. longitude/latitude is now everywhere in an object instead of array
+   3. generic message header
+   4. uniformity
