@@ -1,10 +1,11 @@
 The booking phase is more complex: in a transactional way we have to book all the legs/assets.<br>
 The first step is that the end user will select a route to take. The MSP will have to post a call to the 
 ​/bookings-options end point to let the TO's know that this he's intending to book this asset for the requested leg.
+
 ```http
-POST /booking-option
+POST https://exampleTO.com/booking-option
 {
-  "id": "string", ** this is the ID provided in the planning phase
+  "id": "746ac-48792bb-746dac3", ** this is the ID provided in the planning phase
   "customer": {
     "id": 123456,
     "first-name": "John",
@@ -13,14 +14,42 @@ POST /booking-option
   }
 }
 ```
+The result can be:
+```
+{
+  "id": "746ac-48792bb-746dac3",
+  "customer": {
+    "id": 123456,
+    "first-name": "John",
+    "last-name": "Doe",
+    "phone": "string"
+  },
+  "state": "PENDING", ** this is a new booking in state pending **
+  "terms": "some text",
+  "token": {
+    "validity-duration": {
+      "from": 1546336800,
+      "to": 1546336800,
+      "meta": []
+    }
+  },
+  "webhook": "https://myMSP.com/booking-options/746ac-48792bb-746dac3",
+  "meta": []
+}
+```
+The webhook is optionally provided to send e.g. expires or cancels to the MSP. If there is no webhook property, the TO should call the end points in this API to communicate with the MSP.
+
 After sending the request to all needed TO's - and they all responded positively, the MSP will have to send a PATCH request with the operation 'COMMIT' in it to change the booking-option into a real booking.
 
 ```http
-PATCH /booking-options
+PATCH https://exampleTO.com/booking-options
 {
   "operation": "COMMIT"
 }
 ```
+The result will be a booking object, in state COMFIRMED. The webhook in the booking object can be used to communicate from TO to MSP about the asset or booked leg.
+
+## Diagrams ##
 
 ![Process flow booking](https://user-images.githubusercontent.com/51329434/64847221-d3a1e700-d60e-11e9-8de3-aa516388b1b9.jpg)
 
