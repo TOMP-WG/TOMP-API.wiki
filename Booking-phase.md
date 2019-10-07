@@ -5,7 +5,7 @@ The first step is that the end user will select a route to take. The MSP will ha
 ```http
 POST https://exampleTO.com/booking-option
 {
-  "id": "746ac-48792bb-746dac3", ** this is the ID provided in the planning phase
+  "id": "746ac-48792bb-746dac3", ** this is the ID provided in the planning phase **
   "customer": {
     "id": 123456,
     "first-name": "John",
