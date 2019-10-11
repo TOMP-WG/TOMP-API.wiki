@@ -7,9 +7,9 @@ Cityway is a France-based MaaS-operator that helps Transport Authorities to impl
 The mobility account is one of our newest product (live in Mulhouse & beta-phase in Saint-Etienne - France).
 
 ## It gives access to a lot of Transport Operators :
-• Unlocking a shared-car or a shared bike,
-• Lifting the gate at a parking lot
-• Using public transportation tickets
+* Unlocking a shared-car or a shared bike,
+* Lifting the gate at a parking lot
+* Using public transportation tickets
 
 <p> The traveler then pays one bill for all usages at the end of the month. He can monitor his consumptions during the month and soon he’ll be able to buy “mobility packages”.
 <p> In order to gather all those services in one app, we have to integrate the web services of all partners/transport operators.
