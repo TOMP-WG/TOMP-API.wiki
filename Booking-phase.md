@@ -42,7 +42,7 @@ The webhook is optionally provided to send e.g. expires or cancels to the MSP. I
 After sending the request to all needed TO's - and they all responded positively, the MSP will have to send a PATCH request with the operation 'COMMIT' in it to change the booking-option into a real booking.
 
 ```http
-PATCH https://exampleTO.com/booking-options
+POST https://exampleTO.com/booking/events/
 {
   "operation": "COMMIT"
 }
@@ -67,18 +67,18 @@ The result will be a booking object, in state COMFIRMED. The webhook in the book
       "meta": []
     }
   },
-  "webhook": "https://myMSP.com/booking/746ac-48792bb-746dac3",
+  "webhook": "https://myMSP.com/booking/746ac-48792bb-746dac3/events",
   "meta": []
 }
 ```
 
-In case of an expired or cancelled booking option, the TO can send a PATCH booking-option to the MSP (as described in the API) or -in case a webhook is provided- call the webhook for these operations. The MSP can also call the TO to cancel the booking-option.
+In case of an expired or cancelled booking option, the TO can send a POST booking-option to the MSP (as described in the API) or -in case a webhook is provided- call the webhook for these operations. The MSP can also call the TO to cancel the booking-option.
 
 In case of assets that will be opened offline, the 'token' should provide the information to open the asset.  
 
 So, the route is booked, the user can be informed everything is OK. The trip can be made. Look at the next section: trip execution.
 
-In case the user is changing her/his mind, the booking can be cancelled by sending a DELETE to https://exampleTO.com/bookings/{id}. 
+In case the user is changing her/his mind, the booking can be cancelled by sending a cancel-event to https://exampleTO.com/bookings/{id}/events/. 
 
 ## Diagrams ##
 
