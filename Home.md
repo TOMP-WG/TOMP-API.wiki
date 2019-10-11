@@ -16,6 +16,14 @@ TO DO: update all the documents for uniform naming, conform 1.1.0.
 # Current version: 1.1.0
 * [[illustrative document]]
 
+# Participants
+* [[Cargaroo]]
+* [[InTraffic/TURNN]]
+* [[PAXX]]
+* [[DAT.Mobility/Kyyti/GoOV]]
+* [[CITYWAY]]
+* [[GVB]]
+
 # Updates
 1.1.0: major changes, not compatible with 1.0.0. <br>
 Includes now:
