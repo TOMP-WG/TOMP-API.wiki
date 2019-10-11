@@ -39,7 +39,7 @@ The result can be (=booking object):
 ```
 The webhook is optionally provided to send e.g. expires or cancels to the MSP. If there is no webhook property, the TO should call the end points in this API to communicate with the MSP.
 
-After sending the request to all needed TO's - and they all responded positively, the MSP will have to send a PATCH request with the operation 'COMMIT' in it to change the booking-option into a real booking.
+After sending the request to all needed TO's - and they all responded positively, the MSP will have to send a POST request with the operation 'COMMIT' in it to change the booking-option into a real booking.
 
 ```http
 POST https://exampleTO.com/booking/events/
