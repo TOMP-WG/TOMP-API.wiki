@@ -7,7 +7,7 @@ The trip execution phase can be started in several ways:
 ### Online scenario ###
 The end user is near the booked asset, requests to open the asset (online). The app signals the MSP, and the MSP calls the TO:
 ```https
-PATCH https://exampleTO.com/leg/746ac-48792bb-746dac3
+POST https://exampleTO.com/leg/746ac-48792bb-746dac3/events/
 {
   "operation": "SET_IN_USE",
   "asset": {
@@ -28,7 +28,7 @@ The bike should be opened now by the TO. In case there is not yet assigned a spe
 ### Offline scenario ###
 The app has to send the information to open the bike (e.g. using Bluetooth). The app has to inform the MSP that the the asset is in use, only after the bike is opened.
 ```https
-PATCH https://exampleTO.com/leg/746ac-48792bb-746dac3
+POST https://exampleTO.com/leg/746ac-48792bb-746dac3/events
 {
   "operation": "SET_IN_USE",
   "asset": {
@@ -48,7 +48,7 @@ PATCH https://exampleTO.com/leg/746ac-48792bb-746dac3
 The TO can have assets that have to be prepared before they can be used by the end user. For instance a taxi operator or a bike parked in a caroussel. Let's say we're a taxi operator. We've scheduled the leg and our taxi driver is leaving the garage. <br>
 We have to inform the MSP (and thereby also the end user):
 ```https
-PATCH https://exampleTO.com/leg/746ac-48792bb-746dac3
+POST https://exampleTO.com/leg/746ac-48792bb-746dac3/events
 {
   "operation": "PREPARE",
   "asset": {
@@ -64,7 +64,7 @@ PATCH https://exampleTO.com/leg/746ac-48792bb-746dac3
 ```
 After starting the leg with the end user on board, we have to send 
 ```https
-PATCH https://exampleTO.com/leg/746ac-48792bb-746dac3
+POST https://exampleTO.com/leg/746ac-48792bb-746dac3/events/
 {
   "operation": "SET_IN_USE",
   "asset": {
@@ -82,13 +82,13 @@ PATCH https://exampleTO.com/leg/746ac-48792bb-746dac3
 ## 3 The MSP will search for an available asset ##
 The last scenario is that a upfront booked asset type has to be searched for. The MSP will search for an available asset nearby the end user, let's say about 15 minutes before start time. 
 ```https
-GET https://exampleTO.com/available-assets/746ac-48792bb-746dac3
+GET https://exampleTO.com/746ac-48792bb-746dac3/available-assets
 ```
 This one will give all available assets nearby. The MSP (or end user) can select one, the asset can be assigned to the leg:
 ```https
-PATCH https://exampleTO.com/leg/746ac-48792bb-746dac3
+POST https://exampleTO.com/leg/746ac-48792bb-746dac3/events
 {
-  "operation": "ASSIGN",
+  "operation": "ASSIGN_ASSET",
   "asset": {
     "asset-id": "bike18",
     "place": {
