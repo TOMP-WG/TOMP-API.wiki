@@ -3,7 +3,7 @@ The first step is that the end user will select a route to take. The MSP will ha
 ​/bookings-options end point to let the TO's know that this he's intending to book this asset for the requested leg.
 
 ```http
-POST https://exampleTO.com/booking-option
+POST https://exampleTO.com/bookings/
 {
   "id": "746ac-48792bb-746dac3", ** this is the ID provided in the planning phase **
   "customer": {
