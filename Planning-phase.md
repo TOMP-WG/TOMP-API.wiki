@@ -60,7 +60,7 @@ This is an example response. It says that there is one bike available for the re
       },
       "pricing": {
         "amount": 3.50,
-        "monetairy-unit": "EUR"
+        "currency-code": "EUR"
       }
     }
   ]
