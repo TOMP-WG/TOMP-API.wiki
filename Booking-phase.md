@@ -42,7 +42,7 @@ The webhook is optionally provided to send e.g. expires or cancels to the MSP. I
 After sending the request to all needed TO's - and they all responded positively, the MSP will have to send a POST request with the operation 'COMMIT' in it to change the booking-option into a real booking.
 
 ```http
-POST https://exampleTO.com/booking/events/
+POST https://exampleTO.com/booking/{id}/events/
 {
   "operation": "COMMIT"
 }
