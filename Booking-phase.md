@@ -1,3 +1,4 @@
+# General #
 The booking phase is more complex: in a transactional way we have to book all the legs/assets.<br>
 The first step is that the end user will select a route to take. The MSP will have to post a call to the 
 ​/bookings-options end point to let the TO's know that this he's intending to book this asset for the requested leg.
@@ -93,3 +94,11 @@ The sequence diagram consists of several parts, that can be optionally or even r
 The next state transition diagram is also used for this:
 
 ![STD Booking](https://user-images.githubusercontent.com/10400054/65247421-a9f62d80-daf0-11e9-966d-9a78add67a65.png)
+
+# Extensions #
+## 1.1.1 (Proposal) ## 
+POSTPONED COMMIT
+The POST bookings can respond with a booking object with state 'CONDITIONAL-CONFIRMED'.
+The TO can later on post an event 'DENY' or with 'COMMIT'.
+
+To add also (planning module): conditions. Only legs that are marked with 'POSTPONED-COMMIT' are allowed to send bookings in state 'CONDITIONAL-CONFIRMED'
