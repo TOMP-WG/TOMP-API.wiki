@@ -7,7 +7,7 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [[Trip execution phase - on route]]
 * [[Trip execution phase - end]]
 * [Operator information]
-* [Payment]
+* [[Payment]]
 * [Support]
 * [General]
 
@@ -40,3 +40,15 @@ Includes now:
    2. longitude/latitude is now everywhere in an object instead of array
    3. generic message header
    4. uniformity
+
+1.1.1 (proposal)
+Includes:
+* payment phase
+* 'Postponed commit' scenario
+* Transport types clarified
+* More precise description of travellers for more accurate planning
+* return conditions
+* some smaller issues:
+   1. corrected example values
+   2. merge 'mode' and 'type-of-asset'
+
