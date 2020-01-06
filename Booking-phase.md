@@ -103,4 +103,4 @@ The TO can later on post an event 'DENY' or with 'COMMIT'.
 
 To add also (planning module): conditions. Only legs that are marked with 'POSTPONED-COMMIT' are allowed to send bookings in state 'CONDITIONAL-CONFIRMED'
 
-https://user-images.githubusercontent.com/10400054/71815358-7deec000-307f-11ea-9cfd-2dbd4fa4d8c8.png
+![With postponed commit](https://user-images.githubusercontent.com/10400054/71815358-7deec000-307f-11ea-9cfd-2dbd4fa4d8c8.png)
