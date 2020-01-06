@@ -19,13 +19,38 @@ POST https://exampleTO.com​/planning-options
   "end-time": 1546336800,
   "travellers": 1,
   "provide-ids": false,
-  "requirements": []
+  "users": [ ... ]
 }
 ```
+In version 1.1.1 an extension has been made: information about the specific travellers. An extra property is added: users.
+```
+"users": [
+    {
+      "age": 22,
+      "licenses": [
+        {
+          "card-type": "DRIVING LICENSE",
+          "country": "NL",
+          "asset-type": "B"
+        }
+      ],
+      "cards": [
+        {
+          "card-type": "NS",
+          "country": "NL",
+          "asset-type": "TRAIN"
+        }
+      ],
+      "requirements": []
+    }
+```
+This information can be used to a) give more accurate prices (age), b) return only the assets that are appropiate for the travellers (license-check or (discount) cards). The requirements are per user now, not per request.
+
 This call can be made to all known TO's. They should respond very quickly on this request. <br>
 This is an example response. It says that there is one bike available for the requested leg:
 ```http
 {
+  "conditions": [ ... ],
   "results": [
     {
       "leg": {
@@ -59,15 +84,31 @@ This is an example response. It says that there is one bike available for the re
         ]
       },
       "pricing": {
-        "amount": 3.50,
-        "currency-code": "EUR"
-      }
+        "parts": [
+          {
+            "amount": 9.96,
+            "currency-code": "EUR",
+            "tax-rate": 21,
+            "type": "FLEX",
+            "unit-type": "HOUR",
+            "units": 1
+          }
+        ]
+      },
+      "conditions": [
+        "DEPOSIT-CONDITION"
+      ]
     }
   ]
 }
 ```
 If the TO is offering specific assets, the physical asset should be returned. Or if the start-time (or end-time) is in the near future, in that case it would also be wise to give physical assets directly. 
 In case for a 'upfront planning' the result normally will be containing 'asset types'. The physical asset can be attached (if needed/wanted) later on in the process.
+<br>
+#### Changes 1.1.1<br>
+In the response 'conditions' are added. These are conditions the TO is requesting. These conditions can be 'return-area', 'postponed-commit' or 'deposit' for now. In the results there can be references to these conditions (so they don't need to be repeated).<br>
+In the results the pricing is changed. Instead of a global price in the operator module, the exact price can be put in here: the fare construction [[Fare construction]].
+
 
 ### Just before giving options to the end user ###
 After the MSP has constructed a route, possibly containing multiple legs, the MSP must call the TO's once again to provide id's per option. These ID's can be used to communicate between MSP and TO:
@@ -81,7 +122,7 @@ POST https://exampleTO.com​/planning-options
   "end-time": 1546336800,
   "travellers": 1,
   **"provide-ids": true,**
-  "requirements": []
+  "users": [ ... ]
 }
 ```
 The result will contain id's now:
@@ -121,8 +162,16 @@ The result will contain id's now:
         ]
       },
       "pricing": {
-        "amount": 3.50,
-        "monetairy-unit": "EUR"
+        "parts": [
+          {
+            "amount": 9.96,
+            "currency-code": "EUR",
+            "tax-rate": 21,
+            "type": "FLEX",
+            "unit-type": "HOUR",
+            "units": 1
+          }
+        ]
       }
     }
   ]
