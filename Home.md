@@ -11,9 +11,7 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [Support]
 * [General]
 
-TO DO: update all the documents for uniform naming, conform 1.1.0.
-
-# Current version: 1.1.0
+# Current version: 1.1.1
 * [[illustrative document]]
 
 # Participants
@@ -41,7 +39,7 @@ Includes now:
    3. generic message header
    4. uniformity
 
-1.1.1 (proposal)
+1.1.1: goal: first set up for the payment phase (batch payment).
 Includes:
 * payment phase
 * 'Postponed commit' scenario
