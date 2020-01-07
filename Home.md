@@ -23,6 +23,17 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [[GVB]]
 
 # Updates
+1.1.1: goal: first set up for the payment phase (batch payment).
+Includes:
+* payment phase
+* 'Postponed commit' scenario
+* Transport types clarified
+* More precise description of travellers for more accurate planning
+* return conditions
+* some smaller issues:
+   1. corrected example values
+   2. merge 'mode' and 'type-of-asset'
+
 1.1.0: major changes, not compatible with 1.0.0. <br>
 Includes now:
 * planning phase
@@ -39,14 +50,5 @@ Includes now:
    3. generic message header
    4. uniformity
 
-1.1.1: goal: first set up for the payment phase (batch payment).
-Includes:
-* payment phase
-* 'Postponed commit' scenario
-* Transport types clarified
-* More precise description of travellers for more accurate planning
-* return conditions
-* some smaller issues:
-   1. corrected example values
-   2. merge 'mode' and 'type-of-asset'
+
 
