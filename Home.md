@@ -6,7 +6,7 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [[Trip execution phase - start]]
 * [[Trip execution phase - on route]]
 * [[Trip execution phase - end]]
-* [Operator information]
+* [[Operator information]]
 * [[Payment]]
 * [Support]
 * [General]
