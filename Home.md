@@ -23,6 +23,20 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [[GVB]]
 
 # Updates
+1.1.2: more payment phase, but also include the first implementation impacts
+Includes:
+* Operator information: 
+  1. missing available assets in operator information (#83)
+* Planning options: 
+  1. overlays can now be handled in a composit-leg (#59)
+  2. fare scales (#89)
+* Payment: 
+  1. extra condititions for payment (upfront-payment and pay-when-finished) and optional bank account (#85)
+  2. distance or time based scales (#87)
+* some small adjustments:
+  1. missing MP/TO id (#86)
+  2. geojson to communicate the leg (reducing the message length) (#63)
+
 1.1.1: goal: first set up for the payment phase (batch payment).
 Includes:
 * payment phase
