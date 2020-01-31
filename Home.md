@@ -11,6 +11,11 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [Support]
 * [General]
 
+# Implementation - how to's 
+* [[Simple TO]]
+* [[Transport operator with manual conformation / delegated confirmation of booking a leg]]
+* [[Requesting deposits]]
+
 # Current version: 1.1.1
 * [[illustrative document]]
 
