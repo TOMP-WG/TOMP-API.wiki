@@ -11,9 +11,10 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [Support]
 * [General]
 
-# Implementation - how to's 
+# Implementation - how to's (Q&A)
 * [[Simple Operator information]]
 * [[Simple Planning phase]]
+* [[Planning phase - multiple assets with one booking]]
 * [[Transport operator with manual conformation / delegated confirmation of booking a leg]]
 * [[Requesting deposits]]
 
