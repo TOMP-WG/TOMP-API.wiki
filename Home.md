@@ -12,6 +12,7 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [General]
 
 # Implementation - how to's (Q&A)
+* [[How do I start?]]
 * [[Simple Operator information]]
 * [[Simple Planning phase]]
 * [[Planning phase - multiple assets with one booking]]
