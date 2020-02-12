@@ -84,3 +84,4 @@ In case the initiator is the TO to open/close an asset (e.g. bike), the TO has t
 ### Extra
 1) Not all events are applicable for each modality, PREPARE, RESERVE, PAUSE, START_FINISHING should only be implemented when needed/applicable<br>
 2) /legs/{id}/available-assets will return the available assets in the surroundings. This endpoint should be used to find the nearest asset. After this /legs/{id}/events ASSIGN_ASSET can be used to assign a specific asset to the trip.
+3) POST of /legs/{id}/progress
