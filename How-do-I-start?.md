@@ -6,9 +6,76 @@ The TO has to implement quite a few 'endpoints' to play along. The most essentia
 ### Minimal
 In the planning module we have the endpoint /planning-options/. You cannot do without this one. The planning-options request contains at least: one of the start and endpoint and corresponding time. As a TO you have to deliver all the options you can create. The options can be in 2 formats: or you deliver physical assets (e.g. specific cars) or an asset-type (e.g. men's bike) and an available amount.<br>Remember that the fare isn't a final one.
 One important thing is that these planning options can be created, returned and forgotten, but when the property 'provide-ids' with value 'true' is send, you have to provide an id per option and store the option. In this case the fare should be accurate.<br>
+_Example_ 
+<pre>POST /planning-options/
+{
+  "start-time": 1546336800,
+  "end-time": 1546336800,
+  "from": {
+    "lng": 6.169639,
+    "lat": 52.253279
+  },
+  "to": {
+    "lng": 6.163421,
+    "lat": 52.263279
+  }
+}</pre>
+could produce: 
+<pre>{
+  "conditions": [],
+  "results": [
+    {
+      "id": "leg 1",
+      "leg": {
+        "start-time": 1546336800,
+        "end-time": 1546336800,
+        "from": {
+           "lng": 6.169639,
+           "lat": 52.253279
+        },
+        "to": {
+           "lng": 6.163421,
+           "lat": 52.263279
+        }
+      },
+      "type-of-asset": {
+        "type-id": "mens bike",
+        "brand": "BATAVUS",
+        "model": "FONK",
+        "building-year": 2019,
+        "meta": []
+      },
+      "pricing": {
+        "parts": [
+          {
+            "amount": 3.50,
+            "currency-code": "EUR",
+            "tax-rate": 21,
+            "type": "FLEX",
+            "unit-type": "HOUR",
+            "units": 1
+          }
+        ]
+      },
+      "conditions": []
+    }
+  ]
+}</pre>
 
 ### Extra
 You can extend this, you can add more users, with ages, licenses, cards or other requirements like disabilities in the request and of course you can add conditions you demand of the MP or end user (like requesting deposits, return of the asset to certain area's). In case of multiple legs (like a train ride with overlay), you can use the composit-leg instead of the simple-leg.
 
-TODO: booking
-TODO: trip execution
+## Booking
+### Minimal
+The booking phase exists contains at least 2 calls: after the planning phase is ended with a 'provide-ids', you can book a trip using POST /bookings/ with in the body the provided id from the planning phase.<br>
+The result will be a booking object in the state 'PENDING'. For each asset you will book, you have to call this endpoint. In case you will travel with 3 adult women you can request a planning with travellers: 3, but you have to call 3 times this endpoint to actually book 3 assets (e.g. bikes).<br>
+The MP has to confirm all pending 'legs' (=booked asset for a trip part). It will call POST /bookings/{id}/events with in the body { "operation" : "COMMIT" }. This way a kind of transaction can be created. You have to respond with a booking with state 'CONFIRMED'.
+
+### Extra
+a) Whenever the booking is too long in PENDING state, you can send a POST /bookings/{id}/events with an 'EXPIRE' event to the MP. <br>
+b) You can implement the 'POSTPONED-COMMIT' scenario: as TO you cannot always directly respond with 'OK, I can book this asset for you'. In that case you should respond to the 'COMMIT' event with an object in state 'CONDITIONAL_CONFIRMED'. After a while, when you have found out that you can supply the asset, you can send the 'COMMIT' event to the MP. If you cannot deliver the asset, send the 'DENY' event to the MP.
+c) You can implement the 'CANCEL' event. There can be multiple reasons for cancelling a booked asset.
+
+## Trip execution
+### Minimal
+### Extra
