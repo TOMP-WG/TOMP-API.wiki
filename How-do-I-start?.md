@@ -73,9 +73,14 @@ The MP has to confirm all pending 'legs' (=booked asset for a trip part). It wil
 
 ### Extra
 a) Whenever the booking is too long in PENDING state, you can send a POST /bookings/{id}/events with an 'EXPIRE' event to the MP. <br>
-b) You can implement the 'POSTPONED-COMMIT' scenario: as TO you cannot always directly respond with 'OK, I can book this asset for you'. In that case you should respond to the 'COMMIT' event with an object in state 'CONDITIONAL_CONFIRMED'. After a while, when you have found out that you can supply the asset, you can send the 'COMMIT' event to the MP. If you cannot deliver the asset, send the 'DENY' event to the MP.
-c) You can implement the 'CANCEL' event. There can be multiple reasons for cancelling a booked asset.
+b) You can implement the 'POSTPONED-COMMIT' scenario: as TO you cannot always directly respond with 'OK, I can book this asset for you'. In that case you should respond to the 'COMMIT' event with an object in state 'CONDITIONAL_CONFIRMED'.<br> After a while, when you have found out that you can supply the asset, you can send the 'COMMIT' event to the MP. If you cannot deliver the asset, send the 'DENY' event to the MP.<br>
+c) You can implement the 'CANCEL' event. There can be multiple reasons for cancelling a booked asset.<br>
 
 ## Trip execution
 ### Minimal
+The trip execution endpoint that has to be implemented is the POST /legs/{id}/events. The start and end of a trip should be registered for payment reasons. The corresponding events are 'SET_IN_USE' and 'FINISH'. <br>
+In case the initiator is the TO to open/close an asset (e.g. bike), the TO has to inform the MP. Or, in case an app should open/close an asset, the MP has to inform the TO.
+
 ### Extra
+1) Not all events are applicable for each modality, PREPARE, RESERVE, PAUSE, START_FINISHING should only be implemented when needed/applicable<br>
+2) /legs/{id}/available-assets will return the available assets in the surroundings. This endpoint should be used to find the nearest asset. After this /legs/{id}/events ASSIGN_ASSET can be used to assign a specific asset to the trip.
