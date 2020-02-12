@@ -8,3 +8,6 @@ One important thing is that these planning options can be created, returned and 
 
 ### Extra
 You can extend this, you can add more users, with ages, licenses, cards or other requirements like disabilities in the request and of course you can add conditions you demand of the MP or end user (like requesting deposits, return of the asset to certain area's). In case of multiple legs (like a train ride with overlay), you can use the composit-leg instead of the simple-leg.
+
+TODO: booking
+TODO: trip execution
