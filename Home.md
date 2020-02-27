@@ -17,6 +17,7 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [[Planning phase - multiple assets with one booking]]
 * [[Display all assets on a map and book one of them]]
 * [[Scan for bluetooth devices nearby and book one of them]]
+* [[Specify pick up or drop off locations]]
 
 # Current version: 1.1.2
 * [[illustrative document]]
