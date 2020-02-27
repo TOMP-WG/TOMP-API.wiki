@@ -23,7 +23,7 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [[illustrative document]]
 
 # Updates
-1.1.2: more payment phase, but also include the first implementation impacts
+1.1.2: more payment phase, but also include the first implementation impacts<br>
 Includes:
 * Operator information: 
   1. missing available assets in operator information (#83, #96)
