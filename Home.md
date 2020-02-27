@@ -21,6 +21,7 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 
 # Current version: 1.1.2
 * [[illustrative document]]
+* https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/1.1.2
 
 # Updates
 1.1.2: more payment phase, but also include the first implementation impacts<br>
