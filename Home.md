@@ -19,31 +19,28 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [[Transport operator with manual conformation / delegated confirmation of booking a leg]]
 * [[Requesting deposits]]
 
-# Current version: 1.1.1
+# Current version: 1.1.2
 * [[illustrative document]]
-
-# Participants
-* [[Cargaroo]]
-* [[InTraffic/TURNN]]
-* [[PAXX]]
-* [[DAT.Mobility/Kyyti/GoOV]]
-* [[CITYWAY]]
-* [[GVB]]
 
 # Updates
 1.1.2: more payment phase, but also include the first implementation impacts
 Includes:
 * Operator information: 
-  1. missing available assets in operator information (#83)
+  1. missing available assets in operator information (#83, #96)
 * Planning options: 
   1. overlays can now be handled in a composit-leg (#59)
   2. fare scales (#89)
+  3. amount of available assets added (in case of type-of-asset results) (#91)
 * Payment: 
   1. extra condititions for payment (upfront-payment and pay-when-finished) and optional bank account (#85)
   2. distance or time based scales (#87)
+  3. in journal entries time and distance are reported (#87)
+  4. composit leg is supported (88)
 * some small adjustments:
   1. missing MP/TO id (#86)
   2. geojson to communicate the leg (reducing the message length) (#63)
+  3. when booking some extra information could be required (physical pick-up/drop-off addresses, e-mail addresses, date of birth). (#94, #97)
+  4. extra modalities (moped, step)
 
 1.1.1: goal: first set up for the payment phase (batch payment).
 Includes:
@@ -73,4 +70,10 @@ Includes now:
    4. uniformity
 
 
-
+# Participants
+* [[Cargaroo]]
+* [[InTraffic/TURNN]]
+* [[PAXX]]
+* [[DAT.Mobility/Kyyti/GoOV]]
+* [[CITYWAY]]
+* [[GVB]]
