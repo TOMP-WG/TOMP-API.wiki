@@ -1,4 +1,5 @@
-That's actually a good question. The API is not the smallest one and consists actually out of 2 API's: one that has to be implemented as TO and one for the MP. Every endpoint is marked with TO, MP or both.<br>
+**Q**: How do I start implementing a TO?<br>
+**A**: That's actually a good question. The API is not the smallest one and consists actually out of 2 API's: one that has to be implemented as TO and one for the MP. Every endpoint is marked with TO, MP or both.<br>
 
 # Transport operator API
 The TO has to implement quite a few 'endpoints' to play along. The most essential ones can be found in the planning, booking and trip execution modules.<br>
