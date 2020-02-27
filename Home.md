@@ -16,6 +16,7 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [[Simple Operator information]]
 * [[Planning phase - multiple assets with one booking]]
 * [[Display all assets on a map and book one of them]]
+* [[Scan for bluetooth devices nearby and book one of them]]
 
 # Current version: 1.1.2
 * [[illustrative document]]
