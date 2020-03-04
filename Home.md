@@ -19,11 +19,13 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [[Scan for bluetooth devices nearby and book one of them]]
 * [[Specify pick up or drop off locations]]
 
-# Current version: 1.1.2
+# Current version: 1.2
 * [[illustrative document]]
-* https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/1.1.2
+* https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/1.2
 
 # Updates
+1.2: confirmed 1.1.2. No real changes, except for removing server, contact etc.<br>
+<br>
 1.1.2: more payment phase, but also include the first implementation impacts<br>
 Includes:
 * Operator information: 
