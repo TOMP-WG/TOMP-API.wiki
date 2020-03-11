@@ -75,4 +75,4 @@ fatal: Could not read from remote repository.
 
 Please make sure you have the correct access rights
 and the repository exists.</pre>
-you can check if the original master (or feature branche) is in your upstream repositories. You can add it using <pre>git remote add upstream https://github.com/TOMP-WG/TOMP-API.git</pre>
+you can check if the original master (or feature branche) is the _upstream_ repository. You can add it using <pre>git remote add upstream https://github.com/TOMP-WG/TOMP-API.git</pre>
