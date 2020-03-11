@@ -11,7 +11,7 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [Support]
 * [General]
 
-# Implementation - how to's (Q&A)
+## Implementation - how to's (Q&A)
 * [[How do I start - TO?]]
 * [[Semantic versioning in the TOMP API]]
 * [[Simple Operator information]]
@@ -28,11 +28,16 @@ Implementing operators
 * [[How do I implement a micromobility operator]]
 * [[How do I implement a plane operator]]
 
-# Current version: 1.2
+## Contributing
+TOMP-API is licensed under the Apache License 2.0, an open source license. Contributions are very welcome! Ways to contribute include:
+* Posting issues with suggestions for new features, bug reports or other changes you'd like to see
+* Contributing code, see [[How to contribute code]]
+
+## Current version: 1.2
 * [[illustrative document]]
 * https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/1.2
 
-# Updates
+## Updates
 1.2: confirmed 1.1.2. No real changes, except for removing server, contact etc.<br>
 <br>
 1.1.2: more payment phase, but also include the first implementation impacts<br>
@@ -82,7 +87,7 @@ Includes now:
    4. uniformity
 
 
-# Participants
+## Participants
 * [[Cargaroo]]
 * [[InTraffic/TURNN]]
 * [[PAXX]]
