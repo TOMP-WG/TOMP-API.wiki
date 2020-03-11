@@ -62,3 +62,17 @@ Repeat 5 and 6 until the feature is complete
 
 ### Other changes
 In general, leave these to the the regular contributors who understand the branching strategy well. Tell us in your issue if you think a bug fix should be in a hotfix branch so it can be in a patch release. Minor and major release branches are created after the working group decides to.
+
+### Q&A <br>
+**Q**: How do I synchronise a forked repository with the master?<br>
+_A_: use this command:
+<pre>
+git pull upstream master
+</pre>
+If you get the message <pre>git pull upstream master
+fatal: 'upstream' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.</pre>
+you can check if the original master (or feature branche) is in your upstream repositories. You can add it using <pre>git remote add upstream https://github.com/TOMP-WG/TOMP-API.git</pre>
