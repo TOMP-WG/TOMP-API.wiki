@@ -1,5 +1,5 @@
-Q: How to implement a Public transport operator?<br>
-A: There are a few specific items to take into account implementing a train TO. Per module:<br>
+**Q**: How to implement a Public transport operator?<br>
+_A_: There are a few specific items to take into account implementing a train TO. Per module:<br>
 Planning phase<br>
 * you have to use composite-legs when planning overlaps.<br>
 * scenario: reserve chairs is not yet implemented
@@ -18,6 +18,9 @@ Booking phase<br>
     ]
   },
 </pre> Of course it can be an azztec image.
+<br>
+<br>
+Trip execution<br>
 * when you cannot create an access token at the time of booking, it should be retrieved before starting the leg using /legs/{id}/events, requesting a PREPARE. In the response there is 
 <pre>
    "asset-access-data": {
