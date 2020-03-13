@@ -1,4 +1,4 @@
-Q: How to implement a Train operator?<br>
+Q: How to implement a Public transport operator?<br>
 A: There are a few specific items to take into account implementing a train TO. Per module:<br>
 Planning phase<br>
 * you have to use composite-legs when planning overlaps.<br>
