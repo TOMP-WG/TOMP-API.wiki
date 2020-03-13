@@ -23,8 +23,7 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 Implementing operators
 * [[How do I implement a taxi operator]]
 * [[How do I implement a bike operator]]
-* [[How do I implement a train operator]]
-* [[How do I implement a bus operator]]
+* [[How do I implement a public transport operator]]
 * [[How do I implement a micromobility operator]]
 * [[How do I implement a plane operator]]
 
