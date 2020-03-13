@@ -3,6 +3,7 @@ A: There are a few specific items to take into account implementing a train TO. 
 Planning phase<br>
 * you have to use composite-legs when planning overlaps.<br>
 * scenario: reserve chairs is not yet implemented
+* whenever you have to provide tokens, you probably have to request birthday, name etc. Therefore add the condition require-booking-data-condition: birthday to the response of your planning options.
 
 Booking phase<br>
 * In case you can deliver an access token (QR code or other), you can put it into the booking response in 
@@ -29,3 +30,4 @@ Booking phase<br>
       ]
     },</pre>
 In both cases the start and end time are used to specify the time window of validity.
+* In case of required birthday etc, the MP must supply the required fields.
