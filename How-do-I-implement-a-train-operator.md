@@ -1,8 +1,31 @@
 Q: How to implement a Train operator?<br>
 A: There are a few specific items to take into account implementing a train TO. Per module:<br>
-Planning phase (scenario: you cannot reserve chairs)<br>
+Planning phase<br>
 * you have to use composite-legs when planning overlaps.<br>
+* scenario: reserve chairs is not yet implemented
+
 Booking phase<br>
 * In case you can deliver an access token (QR code or other), you can put it into the booking response in 
 <pre>
-</pre>
+  "token": {
+    "start-time": 1546336800,
+    "end-time": 1546336800,
+    "meta": [
+      {
+        "QR": "base64 string containing the image"
+      }
+    ]
+  },
+</pre> Of course it can be an azztec image.
+* when you cannot create an access token at the time of booking, it should be retrieved before starting the leg using /legs/{id}/events, requesting a PREPARE. In the response there is 
+<pre>
+   "asset-access-data": {
+      "start-time": 1546336800,
+      "end-time": 1546336800,
+      "meta": [
+        {
+          "QR": "base64 string containing the image"
+        }
+      ]
+    },</pre>
+In both cases the start and end time are used to specify the time window of validity.
