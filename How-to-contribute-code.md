@@ -35,7 +35,7 @@ Our branches are organised in a Git Flow structure, resulting in the following b
   - branches off of one of the `develop` branches
   - once finished, merged into its originating `develop` branch
   - can contain WIP commits while working on it, these should be squashed before merging
-* zero or more `hotfix-<x>.<y>.<z>` branches to work on or contain patch versions
+* zero or more `hotfix-<issue_number>` branches to work on or contain patch versions
   - branches off of one of the commits in `master` (the version for which the hotfix is intended)
   - contains only bug fixes
   - is merged into `master` and the `develop` branches _if_ it is a hotfix for the latest release, otherwise it might just live on its own branch as a patch version of a maintained release
