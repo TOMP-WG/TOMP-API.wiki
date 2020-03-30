@@ -7,8 +7,8 @@ TOMP is being developed by an open working group with public and private stakeho
 
 For MaaS to be successful, transport operators are required to share their transport services and availability of their assets in a digital form with MaaS providers. When both MaaS providers and transport operators use a standardized interface, it is easier to share information and connect to new stakeholders. The standard enhances an interoperable MaaS ecosystem.
 
- <image>
-
+![](https://raw.githubusercontent.com/TOMP-WG/TOMP-API/master/documents/presentations/Architecture.png)
+ 
 **What is an API?**
 
 An Application Programming Interface is a structured and documented interface for communication between different applications. The TOMP-API makes use of the REST API architectural style with requests from the clients and corresponding responses of the API. The API is written in a JSON format.
