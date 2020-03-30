@@ -1,0 +1,46 @@
+**What is TOMP?**
+
+TOMP is an initiative to create a standardize language for the technical communication between MaaS providers and Transport Operators in a MaaS ecosystem. The language describes how the different stakeholders should communicate with each other. TOMP describes a full MaaS journey, including planning, booking, payments and trip execution. 
+TOMP is being developed by an open working group with public and private stakeholders, in consultation with the MaaS Alliance Technology and Standardization working group, aimed at facilitating the implementation of MaaS and corresponding exchange of data.
+
+**Why do we need a standard for communication between MaaS Provider and Transport Operator?**
+
+For MaaS to be successful, transport operators are required to share their transport services and availability of their assets in a digital form with MaaS providers. When both MaaS providers and transport operators use a standardized interface, it is easier to share information and connect to new stakeholders. The standard enhances an interoperable MaaS ecosystem.
+
+ <image>
+
+**What is an API?**
+
+An Application Programming Interface is a structured and documented interface for communication between different applications. The TOMP-API makes use of the REST API architectural style with requests from the clients and corresponding responses of the API. The API is written in a JSON format.
+
+**Where do I find more information about TOMP?**
+
+The TOMP working group has an open communication policy and documentation or reports are available online. The LindedIn page shows regular news updates. The TOMP working group is using Github for the development of the standard. At Github the latest version of the Blueprint can be found. The Blueprint describes the scope and architecture of TOMP.
+
+**How do I contribute to the development of TOMP?**
+
+Issues are being monitored at Github. Feel free to post any suggestions or comments on there. If you wish to participate actively in the working group, you can join the biweekly meeting of the working group in Utrecht or with Skype. Ask Bon Bakermans (bon.bakermans@minienw.nl) for more information. A Slack channel is used for all daily communication and discussion. 
+
+
+
+**Who supports TOMP?**
+
+The TOMP working group was initiated by the Dutch Ministry of Infrastructure and Water Management. It is being developed by several MaaS providers and transport operators. The working group develops in cooperation with the MaaS Alliance and the MaaS lab of KNV. 
+
+**How much effort does it take for a transport operator to use or implement TOMP?**
+
+The TOMP-API should be connected to the backoffice of the MaaS provider or transport operator. The time it takes for a transport operator to implement the TOMP-API depends on the present architecture of the backoffice. Most transport operators have systems that are already in place and sometimes this requires to change large parts of the system to adhere to the TOMP’s desirable sequence of planning, booking and payment. Depending on the structure of the existing systems it takes two to four weeks for a developer to set up a working prototype. 
+
+**Which related standards are interesting or relevant?**
+
+The TOMP-API adopts other standards and makes use of NeTEx and GBFS+. Existing standards are used an made more compatible for the MaaS ecosystem. 
+The working group is looked for possibilities to develop a City Data Specification (CDS) for the exchange of data between cities and transport operators. 
+An interesting API is the sustainable mobility API of MaaS Global. This software can be used by MaaS providers to estimate the environmental impact of personal mobility. 
+
+**How are the seven MaaS pilots in the Netherlands related to TOMP?**
+
+The MaaS providers selected for the seven MaaS pilots will use TOMP as their technical interface with transport operators. Using TOMP makes it easier to connect with other operators and to scale up. 
+
+**How are the MaaS functionalities supported by TOMP?**
+
+The attached document explains the whole MaaS chain and the related TOMP functions. <url>
