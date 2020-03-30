@@ -43,4 +43,4 @@ The MaaS providers selected for the seven MaaS pilots will use TOMP as their tec
 
 **How are the MaaS functionalities supported by TOMP?**
 
-The attached document explains the whole MaaS chain and the related TOMP functions. <url>
+The attached [document](https://github.com/TOMP-WG/TOMP-API/blob/master/documents/MaaS%20functionalities%20and%20support%20of%20TOMP.xlsx) explains the whole MaaS chain and the related TOMP functions. 
