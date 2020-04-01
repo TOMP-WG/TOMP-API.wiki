@@ -11,6 +11,8 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [Support]
 * [General]
 
+* [[Frequently Asked Questions]]
+
 * [[Simple planning & booking phase|Simple planning and booking phase]]
 
 ## Implementation - how to's (Q&A)
