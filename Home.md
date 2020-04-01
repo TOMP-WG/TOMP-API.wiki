@@ -11,9 +11,8 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [Support]
 * [General]
 
+## FAQ
 * [[Frequently Asked Questions]]
-
-* [[Simple planning & booking phase|Simple planning and booking phase]]
 
 ## Implementation - how to's (Q&A)
 * [[How do I start - TO?]]
@@ -23,6 +22,7 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [[Display all assets on a map and book one of them]]
 * [[Scan for bluetooth devices nearby and book one of them]]
 * [[Specify pick up or drop off locations]]
+* [[Simple planning & booking phase|Simple planning and booking phase]]
 
 Implementing operators
 * [[How do I implement a taxi operator]]
