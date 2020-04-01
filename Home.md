@@ -95,3 +95,4 @@ Includes now:
 * [[DAT.Mobility/Kyyti/GoOV]]
 * [[CITYWAY]]
 * [[GVB]]
+* [[Radiuz-&-Amaze]]
