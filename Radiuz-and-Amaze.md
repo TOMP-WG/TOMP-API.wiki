@@ -1,4 +1,4 @@
-# Radiuz & Amaze
+# Radiuz and Amaze
 # Radiuz
 ## Description
 Radiuz is a mobility integrator platform that has been on the Dutch market for 10 years. Radiuz has integrated 20 different transport operators based on traditional interfaces.
