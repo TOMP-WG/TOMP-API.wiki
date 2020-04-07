@@ -83,7 +83,8 @@ In case the user is changing her/his mind, the booking can be cancelled by sendi
 
 ## Diagrams ##
 
-![Process flow booking](https://user-images.githubusercontent.com/51329434/64847221-d3a1e700-d60e-11e9-8de3-aa516388b1b9.jpg)
+![TOMP API_booking_process_flow_2020_03_01](https://user-images.githubusercontent.com/51329434/78649394-ae800900-78bd-11ea-80d3-b67fa8731cb4.jpg)
+
 
 This sequence diagram supports the process flow above: 
 
