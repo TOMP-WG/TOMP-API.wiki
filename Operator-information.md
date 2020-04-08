@@ -1,4 +1,4 @@
-The operator information gives roughly the same information as the GTFS. 
+The operator information gives roughly the same information as the GBFS. 
 The categories are:
 * Regions
 * Stations
