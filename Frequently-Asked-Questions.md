@@ -1,6 +1,6 @@
 **What is TOMP?**
 
-TOMP is an initiative to create a standardize language for the technical communication between MaaS providers and Transport Operators in a MaaS ecosystem. The language describes how the different stakeholders should communicate with each other. TOMP describes a full MaaS journey, including planning, booking, payments and trip execution. 
+TOMP (Transport Operator MaaS Provider) is an initiative to create a standardize language for the technical communication between MaaS providers and Transport Operators in a MaaS ecosystem. The language describes how the different stakeholders should communicate with each other. TOMP describes a full MaaS journey, including planning, booking, payments and trip execution. 
 TOMP is being developed by an open working group with public and private stakeholders, in consultation with the MaaS Alliance Technology and Standardization working group, aimed at facilitating the implementation of MaaS and corresponding exchange of data.
 
 **Why do we need a standard for communication between MaaS Provider and Transport Operator?**
@@ -15,7 +15,7 @@ An Application Programming Interface is a structured and documented interface fo
 
 **Where do I find more information about TOMP?**
 
-The TOMP working group has an open communication policy and documentation or reports are available online. The LindedIn page shows regular news updates. The TOMP working group is using Github for the development of the standard. At Github the latest version of the Blueprint can be found. The Blueprint describes the scope and architecture of TOMP.
+The TOMP working group has an open communication policy and documentation or reports are available online. The LindedIn page shows regular news updates. The TOMP working group is using Github for the development of the standard. At [Github](https://github.com/TOMP-WG/TOMP-API/blob/master/documents/200301%20-%20Blueprint%20for%20a%20TOMP%20API%20v1.2.pdf) the latest version of the Blueprint can be found. The Blueprint describes the scope and architecture of TOMP.
 
 **How do I contribute to the development of TOMP?**
 
