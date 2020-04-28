@@ -36,11 +36,24 @@ TOMP-API is licensed under the Apache License 2.0, an open source license. Contr
 * Posting issues with suggestions for new features, bug reports or other changes you'd like to see
 * Contributing code, see [[How to contribute code]]
 
-## Current version: 1.2
+## Current version: 0.4.0
 * [[illustrative document]]
 * https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/1.2
 
 ## Updates
+0.4.0<br>
+* #93 Trip Execution: ETA is missing change request question
+* #115 Add GBFS attributes to station information change request
+* #119 Adding personal info change request
+* #105 Multiple fields in "type-of-asset" in /planning-options response should not be on type level bug change request
+* #112/#116 Missing geometries in Operator Information change request
+
+0.3.1: bugfix<br>
+* #131 key-value only contains key.... (bug)
+
+0.3.0: semantic versioning adopted<br>
+* #102 Add semantic versioning
+
 1.2: confirmed 1.1.2. No real changes, except for removing server, contact etc.<br>
 <br>
 1.1.2: more payment phase, but also include the first implementation impacts<br>
