@@ -41,6 +41,13 @@ TOMP-API is licensed under the Apache License 2.0, an open source license. Contr
 * https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/1.2
 
 ## Updates
+0.5.0 _Breaking changes_<br>
+* #136 Standardized API error breaking change request
+* #133 kebab-case to camelCase breaking change request
+* #120 composit-leg should be named composite-leg breaking bug
+* #114 Remove items from asset and asset-type (#110) breaking change request
+* #111 Consistency in the Operator Information breaking
+
 0.4.0<br>
 * #93 Trip Execution: ETA is missing change request question
 * #115 Add GBFS attributes to station information change request
