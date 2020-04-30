@@ -47,6 +47,7 @@ TOMP-API is licensed under the Apache License 2.0, an open source license. Contr
 * #120 composit-leg should be named composite-leg breaking bug
 * #114 Remove items from asset and asset-type (#110) breaking change request
 * #111 Consistency in the Operator Information breaking
+* #126 Coordinates instead of coordinate
 
 0.4.0<br>
 * #93 Trip Execution: ETA is missing change request question
