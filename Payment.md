@@ -5,11 +5,11 @@ The payment phase is for now pretty simple: the MP should pay frequently the mad
 ## Overview of journal entries
 * Request per period, category or state
 * Id 
-  - journal-id (can be leg id)
-  - journal-sequence-id (per leg there can be multiple entries, like fare, fines, damages, etc.)
+  - journalId (can be leg id)
+  - journalSequenceId (per leg there can be multiple entries, like fare, fines, damages, etc.)
 * Invoice and expiration date
 * Amount, currency code, tax
-* State [TO_INVOICE, INVOICED, PARTLY_PAID, PAID, TO_DISCUSS, REJECTED]
+* State [TO_INVOICE, INVOICED]
 * Some leg info
   - Travelled distance & distance type (km, mile)
   - Travelled time
