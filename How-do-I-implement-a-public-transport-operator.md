@@ -9,8 +9,8 @@ Booking phase<br>
 * In case you can deliver an access token (QR code or other), you can put it into the booking response in 
 <pre>
   "token": {
-    "start-time": 1546336800,
-    "end-time": 1546336800,
+    "startTime": 1546336800,
+    "endTime": 1546336800,
     "meta": [
       {
         "QR": "base64 string containing the image"
@@ -23,9 +23,9 @@ Booking phase<br>
 Trip execution<br>
 * when you cannot create an access token at the time of booking, it should be retrieved before starting the leg using /legs/{id}/events, requesting a PREPARE. In the response there is 
 <pre>
-   "asset-access-data": {
-      "start-time": 1546336800,
-      "end-time": 1546336800,
+   "assetAccessData": {
+      "startTime": 1546336800,
+      "endTime": 1546336800,
       "meta": [
         {
           "QR": "base64 string containing the image"
