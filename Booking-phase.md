@@ -3,14 +3,16 @@ The booking phase is more complex: in a transactional way we have to book all th
 The first step is that the end user will select a route to take. The MSP will have to post a call to the 
 ​/bookings-options end point to let the TO's know that this he's intending to book this asset for the requested leg.
 
+If the TO requested extra personal data (using the conditionRequireBookingData), the result should also contain the requested fields.
+
 ```http
 POST https://exampleTO.com/bookings/
 {
   "id": "746ac-48792bb-746dac3", ** this is the ID provided in the planning phase **
   "customer": {
     "id": 123456,
-    "first-name": "John",
-    "last-name": "Doe",
+    "firstName": "John",
+    "lastName": "Doe",
     "phone": "tring"
   }
 }
@@ -21,20 +23,20 @@ The result can be (=booking object):
   "id": "746ac-48792bb-746dac3",
   "customer": {
     "id": 123456,
-    "first-name": "John",
-    "last-name": "Doe",
+    "firstName": "John",
+    "lastName": "Doe",
     "phone": "string"
   },
   "state": "PENDING", ** this is a new booking in state pending **
   "terms": "some text",
   "token": {
-    "validity-duration": {
+    "validityDuration": {
       "from": 1546336800,
       "to": 1546336800,
       "meta": []
     }
   },
-  "webhook": "https://myMSP.com/booking-options/746ac-48792bb-746dac3",
+  "webhook": "https://myMSP.com/booking/746ac-48792bb-746dac3/events",
   "meta": []
 }
 ```
@@ -55,14 +57,14 @@ The result will be a booking object, in state COMFIRMED. The webhook in the book
   "id": "746ac-48792bb-746dac3",
   "customer": {
     "id": 123456,
-    "first-name": "John",
-    "last-name": "Doe",
+    "firstName": "John",
+    "lastName": "Doe",
     "phone": "string"
   },
   "state": "CONFIRMED", ** this is a confirmed booking **
   "terms": "some text",
   "token": {
-    "validity-duration": {
+    "validityDuration": {
       "from": 1546336800,
       "to": 1546336800,
       "meta": []
@@ -96,12 +98,7 @@ The next state transition diagram is also used for this:
 
 ![STD Booking](https://user-images.githubusercontent.com/10400054/65247421-a9f62d80-daf0-11e9-966d-9a78add67a65.png)
 
-# Extensions #
-## 1.1.1 (Proposal) ## 
-POSTPONED COMMIT
-The POST bookings can respond with a booking object with state 'CONDITIONAL-CONFIRMED'.
-The TO can later on post an event 'DENY' or with 'COMMIT'.
-
-To add also (planning module): conditions. Only legs that are marked with 'POSTPONED-COMMIT' are allowed to send bookings in state 'CONDITIONAL-CONFIRMED'
+### POSTPONED COMMIT
+During the planning phase the TO can send a 'conditionPostponedCommit'. The MP should keep this in mind, the process flow of these legs is quite different. The returned booked leg is in state 'CONDITIONAL_CONFIRMED' and will later on be committed or denied, using the /booking/{id}/events endpoint.
 
 ![With postponed commit](https://user-images.githubusercontent.com/10400054/71815358-7deec000-307f-11ea-9cfd-2dbd4fa4d8c8.png)
