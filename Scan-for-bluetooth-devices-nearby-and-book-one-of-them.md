@@ -1,3 +1,5 @@
+__DRAFT__
+
 This scenario is not yet completely in the API, but for now we can do it like this:
 1. Do a bluetooth scan to find nearby assets.
 2. call /planning-options/ with provideIds=true and add an extra field 'devicesInRange' to the 'planningCheck' object, which allows to be extended. It should be an array of scanned bluetooth (or other technique) devices. 
