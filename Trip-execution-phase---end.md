@@ -4,7 +4,7 @@ POST https://exampleTO.com/leg/746ac-48792bb-746dac3/events/
 {
   "operation": "FINISH",
   "asset": {
-    "asset-id": "bike1",
+    "assetId": "bike1",
     "place": {
       "coordinates": {
         "lng": 6.169639,
@@ -20,7 +20,7 @@ POST https://exampleTO.com/leg/746ac-48792bb-746dac3/events/
 {
   "operation": "FINISH",
   "asset": {
-    "asset-id": "bike1",
+    "assetId": "bike1",
     "place": {
       "coordinates": {
         "lng": 6.169639,
