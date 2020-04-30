@@ -11,8 +11,8 @@ One important thing is that these planning options can be created, returned and 
 _Example_ 
 <pre>POST /planning-options/
 {
-  "start-time": 1546336800,
-  "end-time": 1546336800,
+  "startTime": 1546336800,
+  "endTime": 1546336800,
   "from": {
     "lng": 6.169639,
     "lat": 52.253279
@@ -29,8 +29,8 @@ could produce:
     {
       "id": "leg 1",
       "leg": {
-        "start-time": 1546336800,
-        "end-time": 1546336800,
+        "startTime": 1546336800,
+        "endTime": 1546336800,
         "from": {
            "lng": 6.169639,
            "lat": 52.253279
@@ -40,19 +40,19 @@ could produce:
            "lat": 52.263279
         }
       },
-      "type-of-asset": {
-        "type-id": "mens bike",
+      "typeOfAsset": {
+        "typeId": "mens bike",
         "brand": "BATAVUS",
         "model": "FONK",
-        "building-year": 2019,
+        "buildingYear": 2019,
         "meta": []
       },
       "pricing": {
         "parts": [
           {
             "amount": 3.50,
-            "currency-code": "EUR",
-            "tax-rate": 21,
+            "currencyCode": "EUR",
+            "taxRate": 21,
             "type": "FLEX",
             "unit-type": "HOUR",
             "units": 1
