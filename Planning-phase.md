@@ -1,6 +1,6 @@
-The planning phase is quite simple with respect to the API: the Transport Operators (TO's or TSP's) can be asked what assets they have available. This can be done using request arguments like: from location, to location, timestamp to start, timestamp to end, the amount of travellers and their (dis)abilities.
+The planning phase is quite simple with respect to the API: the Transport Operators (TO's or TSP's) can be asked what assets they have available. This can be done using a request with fields like: from location, to location, timestamp to start, timestamp to end, the amount of travellers and their (dis)abilities.
 
-The TO should return the available assets or asset types (in case you're not reserving specific assets).
+The TO should return the available asset types and per asset type the physical assets (if applicable).
 Some examples:
 - you (TO) have 3 bikes. There is a request for 8 persons in the area you're serving. You can or deliver 3 results (if they are all available) or deliver none. That's up to you.
 - you (TO) have an awfull lot of cars. There is a request for 5 persons to travel. You can deside to deliver per available car, even if they don't have the capacity to transport 5 persons. You let the MSP (MaaS Service Provider) create the best possible solution for the customer. The only thing you've got to take into account, is the (dis)ability list.
@@ -22,7 +22,7 @@ POST https://exampleTO.com​/planning-options
   "users": [ ... ]
 }
 ```
-In version 1.1.1 an extension has been made: information about the specific travellers. An extra property is added: users.
+'Users' contains information about the specific travellers:
 ```
 "users": [
     {
@@ -44,9 +44,11 @@ In version 1.1.1 an extension has been made: information about the specific trav
       "requirements": []
     }
 ```
-This information can be used to a) give more accurate prices (age), b) return only the assets that are appropiate for the travellers (license-check or (discount) cards). The requirements are per user now, not per request.
+This information can be used to a) give more accurate prices (age), b) return only the assets that are appropiate for the travellers (license-check or (discount) cards). The requirements can be provided per user.
 
-This call can be made to all known TO's. They should respond very quickly on this request. <br>
+On the other hand, if a TO requires personal information (like driver license) and it's not provided in the planning call, the TO can put in the result a condition: 'conditionRequireBookingData'. The MP should provide the requested data with the booking, otherwise the TO can reject the booking.
+
+The 'planning-options' call can be made to all known TO's. They should respond very quickly on this request. <br> Therefore it's advisable to implement this with with simple conditions (like operating area, opening times). <br>
 This is an example response. It says that there is one bike available for the requested leg:
 ```http
 {
@@ -54,8 +56,8 @@ This is an example response. It says that there is one bike available for the re
   "results": [
     {
       "leg": {
-        "start-time": 1546336800,
-        "end-time": 1546336800,
+        "startTime": 1546336800,
+        "endTime": 1546336800,
         "from": {
           "lng": 6.169639,
           "lat": 52.253279
@@ -65,16 +67,16 @@ This is an example response. It says that there is one bike available for the re
           "lat": 52.253279
         }
       },
-      "type-of-asset": {
-        "type-id": "bike",
+      "typeOfAsset": {
+        "typeId": "bike",
         "name": "bike",
-        "travel-abroad": true,
-        "asset-class": "bike",
+        "travelAbroad": true,
+        "assetClass": "bike",
         "brand": "MyBike",
         "cabrio": false,
         "gears": 3,
         "gearbox": "MANUAL",
-        "infant-seat": false,
+        "infantSeat": false,
         "persons": 1,
         "propulsion": "MUSCLE",
         "meta": [
@@ -87,28 +89,26 @@ This is an example response. It says that there is one bike available for the re
         "parts": [
           {
             "amount": 9.96,
-            "currency-code": "EUR",
-            "tax-rate": 21,
+            "currencyCode": "EUR",
+            "taxRate": 21,
             "type": "FLEX",
-            "unit-type": "HOUR",
+            "unitType": "HOUR",
             "units": 1
           }
         ]
       },
-      "conditions": [
-        "DEPOSIT-CONDITION"
-      ]
+      "conditions": []
     }
   ]
 }
 ```
-If the TO is offering specific assets, the physical asset should be returned. Or if the start-time (or end-time) is in the near future, in that case it would also be wise to give physical assets directly. 
+If the TO is offering specific assets, the physical asset should be returned. Or if the startTime (or endTime) is in the near future, in that case it would also be wise to give physical assets directly (if applicable, it's not usual to return scheduled assets like busses or trains). <br>
 In case for a 'upfront planning' the result normally will be containing 'asset types'. The physical asset can be attached (if needed/wanted) later on in the process.
 <br>
-#### Changes 1.1.1<br>
-In the response 'conditions' are added. These are conditions the TO is requesting. These conditions can be 'return-area', 'postponed-commit' or 'deposit' for now. In the results there can be references to these conditions (so they don't need to be repeated).<br>
-In the results the pricing is changed. Instead of a global price in the operator module, the exact price can be put in here: the fare construction [[Fare construction]].
-
+#### Conditions
+In the response are 'conditions'. These are conditions the TO is requesting. These conditions can like be 'conditionReturnArea', 'conditionPostponedCommit', 'conditionDeposit', ... In the results there can be references to these conditions (so they don't need to be repeated).<br>
+#### Fare
+We've choosen to add a [[Fare construction]]. Instead of just supplying an exact or estimated amount of money, we supply the 'calculation rules'. This can be a fixed price, but also scaled prices.
 
 ### Just before giving options to the end user ###
 After the MSP has constructed a route, possibly containing multiple legs, the MSP must call the TO's once again to provide id's per option. These ID's can be used to communicate between MSP and TO:
@@ -118,10 +118,10 @@ POST https://exampleTO.com​/planning-options
   "from": {"lng": 6.169639,"lat": 52.253279},
   "radius": 100,
   "to": {"lng": 6.169639,"lat": 52.253279},
-  "start-time": 1546336800,
-  "end-time": 1546336800,
+  "startTime": 1546336800,
+  "endTime": 1546336800,
   "travellers": 1,
-  **"provide-ids": true,**
+  **"provideIds": true,**
   "users": [ ... ]
 }
 ```
@@ -132,8 +132,8 @@ The result will contain id's now:
     {
       **"id": "746ac-48792bb-746dac3",** 
       "leg": {
-        "start-time": 1546336800,
-        "end-time": 1546336800,
+        "startTime": 1546336800,
+        "endTime": 1546336800,
         "from": {
           "lng": 6.169639,
           "lat": 52.253279
@@ -143,16 +143,16 @@ The result will contain id's now:
           "lat": 52.253279
         }
       },
-      "type-of-asset": {
-        "type-id": "bike",
+      "typeOfAsset": {
+        "typeId": "bike",
         "name": "bike",
-        "travel-abroad": true,
-        "asset-class": "bike",
+        "travelAbroad": true,
+        "assetClass": "bike",
         "brand": "MyBike",
         "cabrio": false,
         "gears": 3,
         "gearbox": "MANUAL",
-        "infant-seat": false,
+        "infantSeat": false,
         "persons": 1,
         "propulsion": "MUSCLE",
         "meta": [
@@ -165,10 +165,10 @@ The result will contain id's now:
         "parts": [
           {
             "amount": 9.96,
-            "currency-code": "EUR",
-            "tax-rate": 21,
+            "currencyCode": "EUR",
+            "taxRate": 21,
             "type": "FLEX",
-            "unit-type": "HOUR",
+            "unitType": "HOUR",
             "units": 1
           }
         ]
@@ -177,4 +177,4 @@ The result will contain id's now:
   ]
 }
 ```
-The MSP can now give the routes to the end user. The end user can simply select a route and the MSP can book the legs ni the route for the end user, but that's in the next phase.
+The MSP can now give the routes to the end user. The end user can simply select a route and the MSP can book the legs in the route for the end user, just by booking a provided trip using it's provided id, but that's in the next phase.
