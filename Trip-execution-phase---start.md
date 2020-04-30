@@ -11,7 +11,7 @@ POST https://exampleTO.com/leg/746ac-48792bb-746dac3/events/
 {
   "operation": "SET_IN_USE",
   "asset": {
-    "asset-id": "bike1",
+    "assetId": "bike1",
     "place": {
       "coordinates": {
         "lng": 6.169639,
@@ -32,7 +32,7 @@ POST https://exampleTO.com/leg/746ac-48792bb-746dac3/events
 {
   "operation": "SET_IN_USE",
   "asset": {
-    "asset-id": "bike1",
+    "assetId": "bike1",
     "place": {
       "coordinates": {
         "lng": 6.169639,
@@ -52,7 +52,7 @@ POST https://exampleTO.com/leg/746ac-48792bb-746dac3/events
 {
   "operation": "PREPARE",
   "asset": {
-    "asset-id": "taxi3428",
+    "assetId": "taxi3428",
     "place": {
       "coordinates": {
         "lng": 6.169639,
