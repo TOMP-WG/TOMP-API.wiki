@@ -2,7 +2,7 @@
 _A_: There are several specific items in the TOMP API for taxi operators. I'll list them per module:
 <br>Planning module
 * the ability to take abilities in scope. Please have a close look at the abilities that are in the planning request. Please make sure you can actually can transport people with the requested abilities
-* add in the response the condition 'REQUIRE-BOOKING-DATA' with at least ["FROM-ADDRESS", "TO-ADDRESS"] in order to get physical addresses beside lon/lat combinations (eg. { "type": "REQUIRE-BOOKING-DATA", "required-fields": ["FROM-ADDRESS", "TO-ADDRESS"] })
+* add in the response the condition 'REQUIRE-BOOKING-DATA' with at least ["FROM-ADDRESS", "TO-ADDRESS"] in order to get physical addresses beside lon/lat combinations (eg. { "type": "conditionRequireBookingData", "requiredFields": ["FROM-ADDRESS", "TO-ADDRESS"] })
 * the fare object should reflect how your price is calculated. The property 'estimated' should contain 'true'
 
 <br>Booking module
