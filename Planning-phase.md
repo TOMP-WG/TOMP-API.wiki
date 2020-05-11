@@ -29,9 +29,9 @@ POST https://exampleTO.com​/planning-options
       "age": 22,
       "licenses": [
         {
-          "card-type": "DRIVING LICENSE",
+          "cardType": "DRIVING LICENSE",
           "country": "NL",
-          "asset-type": "B"
+          "assetType": "B"
         }
       ],
       "cards": [
