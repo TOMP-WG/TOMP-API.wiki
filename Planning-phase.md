@@ -15,10 +15,10 @@ POST https://exampleTO.com​/planning-options
   "from": {"lng": 6.169639,"lat": 52.253279},
   "radius": 100,
   "to": {"lng": 6.169639,"lat": 52.253279},
-  "start-time": 1546336800,
-  "end-time": 1546336800,
+  "startTime": 1546336800,
+  "endTime": 1546336800,
   "travellers": 1,
-  "provide-ids": false,
+  "provideIds": false,
   "users": [ ... ]
 }
 ```
@@ -36,9 +36,9 @@ POST https://exampleTO.com​/planning-options
       ],
       "cards": [
         {
-          "card-type": "NS",
+          "cardType": "NS",
           "country": "NL",
-          "asset-type": "TRAIN"
+          "assetType": "TRAIN"
         }
       ],
       "requirements": []
