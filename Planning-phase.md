@@ -3,7 +3,7 @@ The planning phase is quite simple with respect to the API: the Transport Operat
 The TO should return the available asset types and per asset type the physical assets (if applicable).
 Some examples:
 - you (TO) have 3 bikes. There is a request for 8 persons in the area you're serving. You can or deliver 3 results (if they are all available) or deliver none. That's up to you.
-- you (TO) have an awfull lot of cars. There is a request for 5 persons to travel. You can deside to deliver per available car, even if they don't have the capacity to transport 5 persons. You let the MSP (MaaS Service Provider) create the best possible solution for the customer. The only thing you've got to take into account, is the (dis)ability list.
+- you (TO) have an awfull lot of cars. There is a request for 5 persons to travel. You can decide to deliver per available car, even if they don't have the capacity to transport 5 persons. You let the MSP (MaaS Service Provider) create the best possible solution for the customer. The only thing you've got to take into account, is the (dis)ability list.
 (TODO: provide more examples)
 
 ## Calls ##
