@@ -3,12 +3,12 @@ The planning phase is quite simple with respect to the API: the Transport Operat
 The TO should return the available asset types and per asset type the physical assets (if applicable).
 Some examples:
 - you (TO) have 3 bikes. There is a request for 8 persons in the area you're serving. You can or deliver 3 results (if they are all available) or deliver none. That's up to you.
-- you (TO) have an awfull lot of cars. There is a request for 5 persons to travel. You can decide to deliver per available car, even if they don't have the capacity to transport 5 persons. You let the MSP (MaaS Service Provider) create the best possible solution for the customer. The only thing you've got to take into account, is the (dis)ability list.
-(TODO: provide more examples)
+- you (TO) have an awful lot of cars. There is a request for 5 persons to travel. You can decide to deliver per available car, even if they don't have the capacity to transport 5 persons. You let the MP (MaaS Provider) create the best possible solution for the customer. The only thing you've got to take into account, is the (dis)ability list.
+(TO-DO: provide more examples)
 
 ## Calls ##
 ### Routing ###
-The MSP (MaaS Service Provider) can (optional!) call this endpoint on the TO's side to ask for the available assets during the routing phase:
+The MP (MaaS Provider) can (optional!) call this endpoint on the TO's side to ask for the available assets during the routing phase:
 ```http
 POST https://exampleTO.com​/planning-options
 {
@@ -44,7 +44,7 @@ POST https://exampleTO.com​/planning-options
       "requirements": []
     }
 ```
-This information can be used to a) give more accurate prices (age), b) return only the assets that are appropiate for the travellers (license-check or (discount) cards). The requirements can be provided per user.
+This information can be used to a) give more accurate prices (age), b) return only the assets that are appropriate for the travellers (license-check or (discount) cards). The requirements can be provided per user.
 
 On the other hand, if a TO requires personal information (like driver license) and it's not provided in the planning call, the TO can put in the result a condition: 'conditionRequireBookingData'. The MP should provide the requested data with the booking, otherwise the TO can reject the booking.
 
@@ -108,10 +108,10 @@ In case for a 'upfront planning' the result normally will be containing 'asset t
 #### Conditions
 In the response are 'conditions'. These are conditions the TO is requesting. These conditions can like be 'conditionReturnArea', 'conditionPostponedCommit', 'conditionDeposit', ... In the results there can be references to these conditions (so they don't need to be repeated).<br>
 #### Fare
-We've choosen to add a [[Fare construction]]. Instead of just supplying an exact or estimated amount of money, we supply the 'calculation rules'. This can be a fixed price, but also scaled prices.
+We've chosen to add a [[Fare construction]]. Instead of just supplying an exact or estimated amount of money, we supply the 'calculation rules'. This can be a fixed price, but also scaled prices.
 
 ### Just before giving options to the end user ###
-After the MSP has constructed a route, possibly containing multiple legs, the MSP must call the TO's once again to provide id's per option. These ID's can be used to communicate between MSP and TO:
+After the MP has constructed a route, possibly containing multiple legs, the MP must call the TO's once again to provide id's per option. These ID's can be used to communicate between MP and TO:
 ```http
 POST https://exampleTO.com​/planning-options
 {
@@ -177,4 +177,4 @@ The result will contain id's now:
   ]
 }
 ```
-The MSP can now give the routes to the end user. The end user can simply select a route and the MSP can book the legs in the route for the end user, just by booking a provided trip using it's provided id, but that's in the next phase.
+The MP can now give the routes to the end user. The end user can simply select a route and the MP can book the legs in the route for the end user, just by booking a provided trip using it's provided id, but that's in the next phase.
