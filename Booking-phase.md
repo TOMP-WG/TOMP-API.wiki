@@ -1,6 +1,6 @@
 # General #
 The booking phase is more complex: in a transactional way we have to book all the legs/assets.<br>
-The first step is that the end user will select a route to take. The MSP will have to post a call to the 
+The first step is that the end user will select a route to take. The MP will have to post a call to the 
 ​/bookings-options end point to let the TO's know that this he's intending to book this asset for the requested leg.
 
 If the TO requested extra personal data (using the conditionRequireBookingData), the result should also contain the requested fields.
@@ -40,9 +40,9 @@ The result can be (=booking object):
   "meta": []
 }
 ```
-The webhook is optionally provided to send e.g. expires or cancels to the MSP. If there is no webhook property, the TO should call the end points in this API to communicate with the MSP.
+The webhook is optionally provided to send e.g. expires or cancels to the MP. If there is no webhook property, the TO should call the end points in this API to communicate with the MP.
 
-After sending the request to all needed TO's - and they all responded positively, the MSP will have to send a POST request with the operation 'COMMIT' in it to change the booking-option into a real booking.
+After sending the request to all needed TO's - and they all responded positively, the MP will have to send a POST request with the operation 'COMMIT' in it to change the booking-option into a real booking.
 
 ```http
 POST https://exampleTO.com/booking/{id}/events/
@@ -50,7 +50,7 @@ POST https://exampleTO.com/booking/{id}/events/
   "operation": "COMMIT"
 }
 ```
-The result will be a booking object, in state COMFIRMED. The webhook in the booking object can be used to communicate from TO to MSP about the asset or booked leg.
+The result will be a booking object, in state COMFIRMED. The webhook in the booking object can be used to communicate from TO to MP about the asset or booked leg.
 
 ```
 {
@@ -75,7 +75,7 @@ The result will be a booking object, in state COMFIRMED. The webhook in the book
 }
 ```
 
-In case of an expired or cancelled booking option, the TO can send a POST booking-option to the MSP (as described in the API) or -in case a webhook is provided- call the webhook for these operations. The MSP can also call the TO to cancel the booking-option.
+In case of an expired or cancelled booking option, the TO can send a POST booking-option to the MP (as described in the API) or -in case a webhook is provided- call the webhook for these operations. The MP can also call the TO to cancel the booking-option.
 
 In case of assets that will be opened offline, the 'token' should provide the information to open the asset.  
 
