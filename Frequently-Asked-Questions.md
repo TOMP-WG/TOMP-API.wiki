@@ -35,7 +35,7 @@ The TOMP-API should be connected to the backoffice of the MaaS Provider or Trans
 
 The TOMP-API adopts other standards and makes use of NeTEx and GBFS+. Existing standards are used an made more compatible for the MaaS ecosystem. 
 The working group is looking for possibilities to develop a City Data Specification (CDS) for the exchange of data between cities and transport operators. 
-An interesting API is the sustainable mobility API of MaaS Global. This software can be used by MaaS Providers or Trasnport Operators to estimate the environmental impact of personal mobility. 
+An interesting API is the sustainable mobility API of MaaS Global. This software can be used by MaaS Providers or Transport Operators to estimate the environmental impact of personal mobility. 
 
 **How are the seven MaaS pilots in the Netherlands related to TOMP?**
 
