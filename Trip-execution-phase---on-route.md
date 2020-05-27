@@ -1,4 +1,4 @@
-After the asset is in use, the end user can travel. In some scenario's is is requested that the end user can pause and resume the trip.
+After the asset is in use, the end user can travel. In some scenarios it is requested that the end user can pause and resume the trip.
 This can also be done by using the same end point for starting the leg:
 ```https
 POST https://exampleTO.com/leg/746ac-48792bb-746dac3/events
