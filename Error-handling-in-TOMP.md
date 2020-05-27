@@ -12,6 +12,7 @@ Linked issue on GitHub: https://github.com/TOMP-WG/TOMP-API/issues/163
 | 2000 | 2001 | 400 | Planning | Placeholder for 2000-family |
 | 3000 | 0001 | 400 | Booking | Example description |
 | 3000 | 0001 | 400 | Booking | Example description |
+| 3000 | 0001 | 400 | Booking | Example description |
 | 4000 | 0001 | 400 | Trip execution | Placeholder for 4000-family |
 | 5000 | 0001 | 400 | Payment | Placeholder for 5000-family |
 | 6000 | 0001 | 400 | Support | Placeholder for 6000-family |
