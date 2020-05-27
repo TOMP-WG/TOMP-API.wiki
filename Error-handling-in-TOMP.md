@@ -8,18 +8,20 @@ The TOMP API uses a lot of endpoints that have to be used in a specific order. I
 Error codes are forever active as per TOMP version 1.0 and are not version specific. Error codes and their meaning will always stay the same. However, the summary and description in the error code table may change to better explain what the error means.
 
 # Format
-Error codes will be returned within the body of an API response, along with the regular HTTP error code:
+Error codes will be returned within the body of an API response, along with the regular HTTP error code. The errorCode-field is required, the other fields are not. For instance, the errorSummary can be deducted from the error code table below using the errorCode, but may be included to make an error more human readable when working with the API.
 
 ```json
-{ "errorCode": 9999,
-"additionalInformation": "Something went wrong with the request.",
-"correlationId": "889bf030-8963-11ea-b110-63982e64cb91" }
+{ "errorCode": 3001,
+  "errorSummary": "Availability expired.",
 ```
 
+Additional fields may be returned, as long as the errorCode-field is provided. For instance, a transport operator may want to include an additionalInformation field to include some more context regarding the error or return a unique identifier (such as a correlationId). This ID may be used by developers of both parties to track down errors and look for the identifier in their logging. An example:
+
 ```json
-{ "errorCode": 9999,
-"additionalInformation": "Something went wrong with the request.",
-"correlationId": "889bf030-8963-11ea-b110-63982e64cb91" }
+{ "errorCode": 3001,
+  "errorSummary": "Availability expired.",
+  "additionalInformation": "The Nissan Leaf you want to confirm has been freed up. Please make a new booking.",
+  "correlationId": "889bf030-8963-11ea-b110-63982e64cb91" }
 ```
 
 # Error code table
