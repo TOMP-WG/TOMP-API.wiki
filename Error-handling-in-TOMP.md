@@ -3,6 +3,24 @@
 Linked issue on GitHub: https://github.com/TOMP-WG/TOMP-API/issues/163
 
 # Introduction
+The TOMP API uses a lot of endpoints that have to be used in a specific order. In order to facilitate the unhappy flows of calling those endpoints, error codes have been specified. At any moment in time and at any endpoint, errors can be returned. From both the transport operator to the maas provider and vice versa.
+
+Error codes are forever active as per TOMP version 1.0 and are not version specific. Error codes and their meaning will always stay the same. However, the summary and description in the error code table may change to better explain what the error means.
+
+# Format
+Error codes will be returned within the body of an API response, along with the regular HTTP error code:
+
+```json
+{ "errorCode": 9999,
+"additionalInformation": "Something went wrong with the request.",
+"correlationId": "889bf030-8963-11ea-b110-63982e64cb91" }
+```
+
+```json
+{ "errorCode": 9999,
+"additionalInformation": "Something went wrong with the request.",
+"correlationId": "889bf030-8963-11ea-b110-63982e64cb91" }
+```
 
 # Error code table
 
