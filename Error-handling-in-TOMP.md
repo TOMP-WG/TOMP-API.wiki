@@ -10,3 +10,7 @@ Linked issue on GitHub: https://github.com/TOMP-WG/TOMP-API/issues/163
 | ----------------- | ---------- | --------------- | ---- | ----------- |
 | 2000 | 2001 | 400 | Planning | Travellers need to be provided |
 | 0000 | 0001 | 400 | Example | Example description |
+| 0000 | 0001 | 400 | Example | Example description |
+| 0000 | 0001 | 400 | Example | Example description |
+| 0000 | 0001 | 400 | Example | Example description |
+| 0000 | 0001 | 400 | Example | Example description |
