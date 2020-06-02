@@ -30,7 +30,6 @@ Implementing operators
 * [[How do I implement a public transport operator]]
 * [[How do I implement a parking facility]]
 * [[How do I implement a micromobility operator]]
-* [[How do I implement a plane operator]]
 
 ## Contributing
 TOMP-API is licensed under the Apache License 2.0, an open source license. Contributions are very welcome! Ways to contribute include:
