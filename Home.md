@@ -28,6 +28,7 @@ Implementing operators
 * [[How do I implement a taxi operator]]
 * [[How do I implement a bike operator]]
 * [[How do I implement a public transport operator]]
+* [[How do I implement a parking facility]]
 * [[How do I implement a micromobility operator]]
 * [[How do I implement a plane operator]]
 
