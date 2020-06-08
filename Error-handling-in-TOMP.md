@@ -24,7 +24,8 @@ Additional fields may be returned, as long as the errorCode-field is provided. F
   "detail": "The Nissan Leaf you want to confirm has been freed up. Please make a new booking.",
   "instance": "889bf030-8963-11ea-b110-63982e64cb91" }
 ```
-# Error code table
+# Error codes
+Every error comes with an error code in the error code table. An error code is specified as x001. The x stands for a number in the _Module number table_ below. This reduces redundancy. For instance, when error x001 can happen in both the planning and booking phase, it can be returned both as 2001 and 3001.
 
 ## Module number table
 
@@ -38,29 +39,32 @@ Additional fields may be returned, as long as the errorCode-field is provided. F
 | 6 | Payment |
 | 7 | General |
 
-| Error code | HTTP status code | Type | Example detail | Description |
-| ---------- | ---------------- | ---- | ------ | ------------|
-| x001 | 400 | Missing | Field: {}, Reason: {} | Long description of this error |
-| x002 | 400 | Invalid| Field: {}, Reason: {} | Long description of this error |
-| x004 | 400 | Illegal operation | Operation {} is illegal in current status. | Long description of this error |
-| x005 | 400 | Technical issue | Internal technical problem, contact support. | Long description of this error |
-| x006 - x199 | 400 | Placeholder for technical errors |  |  |
-| x201 | 400 | Maximum bookings per period reached | Your contract allows you to book {} assets per month. | When you can only book a limited amount of assets per time period and you want to make another. |
-| x202 | 400 | Expired | Availability of booking {} expired. | When the pending timer is finished and a new booking must be made in order to book this asset. |
-| x200 - x499 | 400 | Placeholder for functional errors |  |
+## Error code table
+The second digit of the error code stands for the type of error:
+*  x100 to x199 are for technical errors that shouldn't happen in the normal usage of the TOMP API.
+*  x200 to x499 are for functional errors that are to be expected in the normal usage of the TOMP API.
+*  x500 and onwards are not yet defined.
 
+### Technical errors
 
-# Error code table old
+| Error code | Type | Example detail | Description |
+| ---------- | ---- | ------ | ------------|
+| x001 | Missing | Field: {}, Reason: {} | Long description of this error |
+| x002 | Invalid| Field: {}, Reason: {} | Long description of this error |
+| x004 | Illegal operation | Operation {} is illegal in current status. | Long description of this error |
+| x005 | Technical issue | Internal technical problem, contact support. | Long description of this error |
+| x006 | Technical issue | No access to endpoint  | Using the authentication provided, this endpoint cannot be used. |
+| x007 | Technical issue | Request limit | You've reached the maximum amount of requests per time period. |
+| x008 | Illegal operation | Unsupported API-version | The version of the API you're trying to use is not supported. |
+| x009 - x199 | Placeholder for technical errors |  |  |
 
-| Error code | HTTP status code | Type | Detail | Description |
-| ---------- | --------------- | ----- | ------------- | ------------|
-| 3001 | 400 | Booking | Availability expired | When the pending timer is finished and a new booking must be made in order to book this asset.|
-| 3002 | 400 | Booking | Maximum bookings per period reached. | When you van only book a limited amount of assets per time period and you want to make another. |
-| 3003 | 400 | Booking | Booking has started | It is no longer possible to edit the details of this booking since the asset is already in use. |
-| 3004 | 400 | Booking | Booking not found | The specified booking cannot be found. |
-| 9001 | 500 | General | No access to endpoint | Using the authentication provided, this endpoint cannot be used. |
-| 9002 | 500 | General | Request limit | You've reached the maximum amount of requests per time period. |
-| 9003 | 500 | General | Error in request | There is an error in your request. |
-| 9004 | 500 | General | Unspecified TOMP-version | The version of the API you're trying to use is not supported. |
-| 9005 | 500 | General | Headers missing | Required headers are missing in the request. |
-| 9999 | 500 | General | General error | There was a general error in processing your request. |
+### Functional errors
+
+| Error code | Type | Example detail | Description |
+| ---------- | ---- | ------ | ------------|
+| x201 | Maximum bookings per period reached | Your contract allows you to book {} assets per {time period}. | When you can only book a limited amount of assets per time period and you want to make another. |
+| x202 | Expired | Availability of booking {} expired. | When the pending timer is finished and a new booking must be made in order to book this asset. |
+| x203 | Booking | Booking {} has started. | It is no longer possible to edit the details of this booking since the asset is already in use. |
+| x203 | Booking | Booking {} not found. | The specified booking cannot be found. |
+| x200 - x499 | Placeholder for functional errors |  |
+
