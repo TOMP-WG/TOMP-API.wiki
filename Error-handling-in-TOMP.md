@@ -26,6 +26,18 @@ Additional fields may be returned, as long as the errorCode-field is provided. F
 ```
 # Error code table
 
+## Module number table
+
+| # | Module |
+| - | ------ |
+| 1 | Operator information |
+| 2 | Planning |
+| 3 | Booking |
+| 4 | Trip execution |
+| 5 | Support |
+| 6 | Payment |
+| 7 | General |
+
 | Error code | HTTP status code | Type | Example detail | Description |
 | ---------- | ---------------- | ---- | ------ | ------------|
 | x001 | 400 | Missing | Field: {}, Reason: {} | Long description of this error |
