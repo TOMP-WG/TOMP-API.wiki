@@ -27,6 +27,8 @@ Additional fields may be returned, as long as the errorCode-field is provided. F
 # Error codes
 Every error comes with an error code in the error code table. An error code is specified as x001. The x stands for a number in the _Module number table_ below. This reduces redundancy. For instance, when error x001 can happen in both the planning and booking phase, it can be returned both as 2001 and 3001.
 
+**When an error is not present in the table below but you do want to return an error code to your clients, please use the error codes x500 and onwards and create an issue on our GitHub page.** We will then look at the error to see if we can incorporate it into this table. **DO NOT use the reserved range from x100 to x499!**
+
 ## Module number table
 
 | # | Module |
