@@ -49,12 +49,12 @@ The second digit of the error code stands for the type of error:
 
 ### Technical errors
 
-| Error code | Type | Example detail | Description |
+| Error code | Type | Title | Description of the error |
 | ---------- | ---- | ------ | ------------|
-| x001 | Missing | Field: {}, Reason: {} | Long description of this error |
-| x002 | Invalid| Field: {}, Reason: {} | Long description of this error |
-| x004 | Illegal operation | Operation {} is illegal in current status. | Long description of this error |
-| x005 | Technical issue | Internal technical problem, contact support. | Long description of this error |
+| x001 | Missing | Field: {}, Reason: {} | |
+| x002 | Invalid| Field: {}, Reason: {} | |
+| x004 | Illegal operation | Operation {} is illegal in current status. | |
+| x005 | Technical issue | Internal technical problem, contact support. | |
 | x006 | Technical issue | No access to endpoint  | Using the authentication provided, this endpoint cannot be used. |
 | x007 | Technical issue | Request limit | You've reached the maximum amount of requests per time period. |
 | x008 | Illegal operation | Unsupported API-version | The version of the API you're trying to use is not supported. |
