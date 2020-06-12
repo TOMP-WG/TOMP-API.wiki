@@ -1,22 +1,48 @@
 Status: proposal (DragonFly)<br><br>
-These identifiers describe the possible process flows per module (some are module transcending). Each identifier is described here briefly and you can navigate from there to a precise description with a sequence diagram. (In progress)
+These identifiers describe the possible process flows per module (some are module transcending) or is adding more detailed information that will be needed to make TO and MP operate with each other. Each identifier is described here briefly and more information is needed, you can navigate from there to a precise description, optionally with a sequence diagram. (In progress)
 
 # Operator Information
-The operator information module doesn't have a real process flow. Therefore we only provide process identifier 'DEFAULT'.
+The operator information module doesn't have a real process flow. Therefore we only provide process identifier DEFAULT.
 
 # Planning
 The described process identifiers below actually don't describe a process flow, but the requested usage of the endpoint /plannings/.
 In the planning we see a few options: 
 * LOCATION_BASED: the planning is made to go from A to B (both with location & time).
-* ASSET_BASED: the planning is made based on an asset(s) ('I want to use this bike').
-* BLUETOOTH_SCAN_BASED: the planning is made based on a serie of assets, that are found with a bluetooth scan
-* SPECIFIC_LOCATION_BASED: the planning is made, like location based, but with extra info about the location, e.g. like station id from the Operator Information module.
-* 
+* ASSET_BASED: the planning is made based on an asset(s) ('I want to use this bike'). The planning request's assetIds array contains an asset id from the operator information module.
+* BLUETOOTH_SCAN_BASED: the planning is made based on a serie of assets, that are found with a bluetooth scan. The information found during a bluetooth scan is provided in the assetIds array. The TO must use this information to filter the possible results. This can also be a beacon scan.
+* SPECIFIC_LOCATION_BASED: the planning is made, like location based, but with extra info about the location, e.g. like station id from the Operator Information module. The information in the Place objects (from/to) should have a higher priority than the lon/lats that are provided in there.
+* [[ATOMIC_PLANNING_AND_BOOKING]]: the final planning (bookingIntent=true) and booking should be done without user intervention.
 
 # Booking
-
-
+In the process of booking 2 scenarios are distinguised: 'NORMAL' and 'POSTPONED_COMMIT'. Both can be combined with these process identifiers:
+* ACCESS_CODE_QR: a QR code is provided to use during the execution in "token": { "meta": [ "QR": "some QR code" ] }
+* ACCESS_CODE_PDF: a PDF is provided to use during the execution in "token": { "meta": [ "PDF": "PDF content" ] }
+* ACCESS_CODE_TOKEN: a token is provided to use during the execution in "token": { "meta": [ "TOKEN": "some token" ] }
+* ACCESS_CODE_LINK: a deep link is provided to use during the execution in "token": { "meta": [ "LINK": "URI deep link" ] }
+* ACCESS_TICKETSTOCK: a ticket is created in the ticketstock by the TO
+* ACCESS_CODE_BY_TO: the access code is created by the TO. This is the default (not necessary to add).
+* ACCESS_CODE_BY_MP: the access code is created by the MP. (not yet supported).
+* ACCESS_CODE_IN_BOOKING: The QR, PDF, etc can be found in the booking result
+* ACCESS_CODE_IN_COMMIT_EVENT: The QR, PDF, etc can be found in the commit result
+* ACCESS_CODE_IN_PREPARE_EVENT: The QR, PDF, etc can be found in the trip execution - prepare result
+* [[ATOMIC_BOOKING_UNLOCKING]]: the booking, commit & unlock (from the trip execution module) should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario.
+These identifiers can be used in combination (therefore there is an array of processIdentifiers in the API):
+```
+{ ...,
+  "processIdentifiers": { "booking": ["DEFAULT", "ACCESS_CODE_BY_TO", "ACCESS_CODE_PDF", "ACCESS_CODE_IN_COMMIT_EVENT"], ... },
+...
+}
+```
 # Trip Execution
+The trip execution is the most complex one here. 
+* [[LOCK_UNLOCK_REMOTELY]]: the asset is locked/unlocked remotely
+* [[LOCK_UNLOCK_BLUETOOTH]]: the asset must be opened using bluetooth. For now, you have to use the deep link solution
+* [[USE_PREPARE_TO_INDICATE_START]]: the TO (taxi) will send a prepare event to the MP to indicate it started moving towards the pickup address.
+* [[USE_PREPARE_TO_GET_ACCESS_CODE]]: The MP must call the prepare event to get information to unlock or lock an asset.
+* ETA_NOTIFICATION: the TO will send ETA notifications to the MP. Whenever 'Arrived' is send as ETA message, the asset is a the pickup location.
+
 # Support
+
 # Payment
+
 # General
