@@ -52,21 +52,21 @@ This is an example response. It says that there is one bike available for the re
 ```http
 {
   "conditions": [ ... ],
-  "results": [
+  "legOptions": [
     {
-      "leg": {
-        "startTime": 1546336800,
-        "endTime": 1546336800,
-        "from": {
+      "startTime": "2020-06-28T14:55:00+02:00",
+      "endTime": "2020-06-28T14:25:00+02:00",
+      "from": {
+        "coordinates": {
           "lng": 6.169639,
-          "lat": 52.253279
-        },
-        "to": {
-          "lng": 6.169639,
-          "lat": 52.253279
-        }
+          "lat": 52.253279 }
       },
-      "typeOfAsset": {
+      "to": {
+        "coordinates": {
+          "lng": 6.169639,
+          "lat": 52.253279 }
+      },
+      "assetType": {
         "typeId": "bike",
         "name": "bike",
         "travelAbroad": true,
@@ -112,66 +112,24 @@ We've chosen to add a [[Fare construction]]. Instead of just supplying an exact 
 ### Just before giving options to the end user ###
 After the MP has constructed a route, possibly containing multiple legs, the MP must call the TO's once again to provide id's per option. These ID's can be used to communicate between MP and TO:
 ```http
-POST https://exampleTO.com​/planning-options
+POST https://exampleTO.com​/plannings/?bookingIntent=true
 {
-  "from": {"lng": 6.169639,"lat": 52.253279},
+  "from": { "coordinates": { "lng": 6.169639,"lat": 52.253279} },
   "radius": 100,
-  "to": {"lng": 6.169639,"lat": 52.253279},
-  "startTime": 1546336800,
-  "endTime": 1546336800,
+  "to": { "coordinates": {"lng": 6.169639,"lat": 52.253279} },
+  "startTime": "2020-06-24T07:12:03.000Z",
+  "endTime": "2020-06-24T07:20:03.000Z",
   "travellers": 1,
-  **"provideIds": true,**
   "users": [ ... ]
 }
 ```
 The result will contain id's now:
 ```http
 {
-  "results": [
+  "legOptions": [
     {
       **"id": "746ac-48792bb-746dac3",** 
-      "leg": {
-        "startTime": 1546336800,
-        "endTime": 1546336800,
-        "from": {
-          "lng": 6.169639,
-          "lat": 52.253279
-        },
-        "to": {
-          "lng": 6.169639,
-          "lat": 52.253279
-        }
-      },
-      "typeOfAsset": {
-        "typeId": "bike",
-        "name": "bike",
-        "travelAbroad": true,
-        "assetClass": "bike",
-        "brand": "MyBike",
-        "cabrio": false,
-        "gears": 3,
-        "gearbox": "MANUAL",
-        "infantSeat": false,
-        "persons": 1,
-        "propulsion": "MUSCLE",
-        "meta": [
-          {
-            "rating": "4.5"
-          }
-        ]
-      },
-      "pricing": {
-        "parts": [
-          {
-            "amount": 9.96,
-            "currencyCode": "EUR",
-            "taxRate": 21,
-            "type": "FLEX",
-            "unitType": "HOUR",
-            "units": 1
-          }
-        ]
-      }
+      ...
     }
   ]
 }
