@@ -7,7 +7,7 @@ The trip execution phase can be started in several ways:
 ### Online scenario ###
 The end user is near the booked asset, requests to open the asset (online). The app signals the MP, and the MP calls the TO:
 ```https
-POST https://exampleTO.com/leg/746ac-48792bb-746dac3/events/
+POST https://exampleTO.com/executions/746ac-48792bb-746dac3/events/
 {
   "operation": "SET_IN_USE",
   "asset": {
