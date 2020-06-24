@@ -1,4 +1,4 @@
-# TOMP API v 0.4.0
+# TOMP API - depricated API examples
 ## Planning phase – travel now – happy flow
 
 Planning a trip consists out of a few steps, where the MP (MaaS Provider) should support.
