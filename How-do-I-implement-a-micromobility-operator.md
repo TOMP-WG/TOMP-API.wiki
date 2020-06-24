@@ -39,7 +39,7 @@ Operator information<br>
 * You WILL receive /operators/available-assets requests; you CAN return results that contain only asset-types (e.g. 'large bikes'). 
 
 Planning module<br>
-* Whenever you get a /planning-options/, you can return a list of asset-types. You don't know yet which asset you're going to serve.
+* Whenever you get a /plannings/, you can return a list of asset-types. You don't know yet which asset you're going to serve.
 * Rest: normal way of planning with 'booking-intent=false', 'booking-intent=true'. 
 
 Booking module<br>
