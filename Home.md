@@ -41,6 +41,19 @@ TOMP-API is licensed under the Apache License 2.0, an open source license. Contr
 * https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/0.5.0
 
 ## Updates
+0.9.0 - Release Candidate Dragonfly<br>
+We've taken the lessons learned so far and applied them in the API. Also used reviews to make it better. Major changes: support module has been reviewed (#146), some simplification (#176) and a new endpoint to facilitate a self describing API (#180).
+* #147 [FEATURE REQUEST] Using a single url for multiple organizations
+* #167 [FEATURE REQUEST] conditionRequireBookingData lacks name
+* #176 [CHANGE-REQUEST] PlanningOptions has duplicate items and in general could use a cleanup
+* #144 [CHANGE-REQUEST] renaming "provide-ids" in /planning-options
+* #186 [BUG] Example timestamp is in seconds, not in milliseconds
+* #159 [FEATURE REQUEST] Use ISO 8601 (RFC3339) timestamps in JSON body
+* #146 [CHANGE-REQUEST] Support endpoint refactoring
+* #134 [CHANGE-REQUEST] Restructure error object duplicate / #163 [FEATURE REQUEST] Specify errors WT1
+* #165 [BUG]: mandatory fields
+* #180 [FEATURE REQUEST] Self describing facilities 
+
 0.5.0 _Breaking changes_<br>
 * #136 Standardized API error breaking change request
 * #133 kebab-case to camelCase breaking change request
