@@ -88,14 +88,6 @@ In case the user is changing her/his mind, the booking can be cancelled by sendi
 ![TOMP API_booking_process_flow_2020_03_01](https://user-images.githubusercontent.com/51329434/78649394-ae800900-78bd-11ea-80d3-b67fa8731cb4.jpg)
 
 
-This sequence diagram supports the process flow above: 
-
-![Booking Sequence diagram](https://user-images.githubusercontent.com/23665014/63949201-4f7e2a00-ca7a-11e9-9032-f87022c42eb8.png)
-
-The sequence diagram consists of several parts, that can be optionally or even recursive. It is used to validate if we've foreseen in most of the scenarios. 
-
-The next state transition diagram is also used for this:
-
 ![STD Booking](https://user-images.githubusercontent.com/10400054/65247421-a9f62d80-daf0-11e9-966d-9a78add67a65.png)
 
 ### POSTPONED COMMIT
