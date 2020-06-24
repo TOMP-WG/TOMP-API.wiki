@@ -1,4 +1,4 @@
-# TOMP API v 1.1.0
+# TOMP API v 0.9.0
 ## Planning phase – travel now – happy flow
 
 Planning a trip consists out of a few steps, where the MP (MaaS Provider) should support.
