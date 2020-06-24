@@ -21,85 +21,72 @@ The 2 routes that are left over, are checked again, but now the TO should add ID
 The requests between MP and TO send are listed below:
 
 **MP -> TO1:**
-POST /planning-options
+POST /plannings/?booking-intent=false
 ```
 {
-  "from": [6.169639, 52.253279],
-  "radius": 150,
-  "to": [6.169234,52.253800],
+  "from": { "coordinates": { "lng": 6.169639,"lat": 52.253279} },
+  "radius": 100,
+  "to": { "coordinates": {"lng": 6.169639,"lat": 52.253279} },
+  "startTime": "2020-06-24T07:12:03.000Z",
+  "endTime": "2020-06-24T07:20:03.000Z",
   "requirements": [{"driver-licence-type": "A,B,AM"}]
 }
 ```
 Response:
 ```
-[
-  {
-    "leg": {
-      "start-time": 1546336800,
-      "end-time": 1546336800,
-      "from": [
-        6.169639,
-        52.253279
-      ],
-      "to": [
-        6.169639,
-        52.253279
-      ]
-    },
-    "type-of-asset": {
-      "type-id": "simple-bike-cat-03",
-      "name": "Batavus",
-      "travel-abroad": true,
-      "air-conditioning": false,
-      "asset-class": "bike",
-      "brand": "Batavus",
-      "cabrio": false,
-      "colour": "grey",
-      "cargo": "none",
-      "gears": 7,
-      "gearbox": "MANUAL",
-      "infant-seat": false,
-      "persons": 1,
-      "pets": false,
-      "propulsion": "MUSCLE",
-      "smoking": true,
-      "meta": [
-      ]
-    },
-    "pricing": {
-      "amount": 9.95,
-      "monetairy-unit": "EUR"
-    },
-    "asset": {
-      "asset-id": "8df234-4389ab83",
-      "place": {
-        "name": "Deventer",
-        "stop-reference": [
-        ],
-        "coordinates": [
-          6.169640,
-          52.253301
-        ],
-        "extra-info": [
+{
+  "conditions": [ ... ],
+  "legOptions": [
+    {
+      "from": { "coordinates": { "lng": 6.169639,"lat": 52.253279} },
+      "radius": 100,
+      "to": { "coordinates": {"lng": 6.169639,"lat": 52.253279} },
+      "startTime": "2020-06-24T07:12:03.000Z",
+      "endTime": "2020-06-24T07:20:03.000Z",
+      "assetType": {
+        "typeId": "bike",
+        "name": "bike",
+        "travelAbroad": true,
+        "assetClass": "bike",
+        "brand": "MyBike",
+        "cabrio": false,
+        "gears": 3,
+        "gearbox": "MANUAL",
+        "infantSeat": false,
+        "persons": 1,
+        "propulsion": "MUSCLE",
+        "meta": [
           {
-            "access-type": "bluetooth"
+            "rating": "4.5"
           }
         ]
       },
-      "is-reserved": false,
-      "image": "https://files.fietsersbond.nl/app/uploads/2014/10/30151126/ST2_Men_Side_CityKit-Stromer.jpg",
-      "rental-url": "https://www.rentmybike.com/rental"
+      "pricing": {
+        "parts": [
+          {
+            "amount": 9.96,
+            "currencyCode": "EUR",
+            "taxRate": 21,
+            "type": "FLEX",
+            "unitType": "HOUR",
+            "units": 1
+          }
+        ]
+      },
+      "conditions": []
     }
-  }
-]
+  ]
+}
 ```
 **MP -> TO3:**
-POST /planning-options 
+POST /plannings/?booking-intent=false
 ```
 {
-  "from": [6.169639, 52.253279],
-  "radius": 150,
-  "to": [6.169234,52.253800],
+  "from": { "coordinates": { "lng": 6.169639,"lat": 52.253279} },
+  "radius": 100,
+  "to": { "coordinates": {"lng": 6.169639,"lat": 52.253279} },
+  "startTime": "2020-06-24T07:12:03.000Z",
+  "endTime": "2020-06-24T07:20:03.000Z",
   "requirements": [{"driver-licence-type": "A,B,AM"}]
 }
 ```
@@ -110,27 +97,29 @@ Response:
 []
 ```
 
-Just before showing the available trips to John, the same request is done, except the 'provide-ids' is set to true:
+Just before showing the available trips to John, the same request is done, except the 'booking-intent' is set to true:
 
 **MP -> TO3:**
-POST /planning-options 
+POST /plannings/?booking-intent=true
 ```
 {
-  "from": [6.169639, 52.253279],
-  "radius": 150,
-  "to": [6.169234,52.253800],
-  "provide-ids": true,
+  "from": { "coordinates": { "lng": 6.169639,"lat": 52.253279} },
+  "radius": 100,
+  "to": { "coordinates": {"lng": 6.169639,"lat": 52.253279} },
+  "startTime": "2020-06-24T07:12:03.000Z",
+  "endTime": "2020-06-24T07:20:03.000Z",
   "requirements": [{"driver-licence-type": "A,B,AM"}]
 }
 ```
 
 The response will be the same, except there will be an ID in the response. This ID will be the reference for this leg/asset combination during the complete live time (booking, trip execution, issues, payment, etc.).
 ```
-[
-  {
-    "id": "f8a9fda93e90231-38247",
-    "leg": {
-      "start-time": 1546336800,
+{
+  "conditions": [ ... ],
+  "legOptions": [
+    {
+      "id": "f8a9fda93e90231-38247",
+      ...
 ```
  
 ## Booking phase – travel now – happy flow
