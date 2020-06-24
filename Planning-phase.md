@@ -10,15 +10,14 @@ Some examples:
 ### Routing ###
 The MP (MaaS Provider) can (optional!) call this endpoint on the TO's side to ask for the available assets during the routing phase:
 ```http
-POST https://exampleTO.com​/planning-options
+POST https://exampleTO.com​/plannings/?booking-intent=false
 {
-  "from": {"lng": 6.169639,"lat": 52.253279},
+  "from": { "coordinates": { "lng": 6.169639,"lat": 52.253279} },
   "radius": 100,
-  "to": {"lng": 6.169639,"lat": 52.253279},
-  "startTime": 1546336800,
-  "endTime": 1546336800,
+  "to": { "coordinates": {"lng": 6.169639,"lat": 52.253279} },
+  "startTime": "2020-06-24T07:12:03.000Z",
+  "endTime": "2020-06-24T07:20:03.000Z",
   "travellers": 1,
-  "provideIds": false,
   "users": [ ... ]
 }
 ```
