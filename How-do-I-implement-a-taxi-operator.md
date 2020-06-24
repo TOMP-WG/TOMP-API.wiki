@@ -15,6 +15,6 @@ After the 'COMMIT' request from the MP, you can respond with a 'CONDITIONAL_CONF
 * You can send an event to the MP when the taxi starts riding to the pick up address, using the /executions/{id}/event with "event": "PREPARE". This can be used to communicate to the end user. 
 * for the time being ETA's can be send using the /bookings/{id}/notifications can be used. { "type": "ETA", "comment": "We'll arrive at 12:23 PM" }. You should also send this notification when you've arrived at the pickup location with type:ETA and comment: "Arrived".
 * When the actual ride is starting for the passenger(s), the leg has to start /executions/{id}/event {"event": "SET_IN_USE", "time": 3423423423, "asset": { ... , "place": { "coordinate": { "lng": ..., "lat": ... } } } }
-* Whenever the leg ends, send again a simular message:  /executions/{id}/event {"event": "FINISH", "time": 3423423423, "asset": { ... , "place": { "coordinate": { "lng": ..., "lat": ... } } } }
+* Whenever the leg ends, send again a simular message:  /executions/{id}/event {"event": "FINISH", ..., "asset": { ... , "place": { "coordinate": { "lng": ..., "lat": ... } } } }
 * Based on the start and end event the actual price can be calculated. It must be in the /payment/journal-entry, with a fixed price.
 * Manual adjustments on the price should be communicated with a claim-extra-costs.
