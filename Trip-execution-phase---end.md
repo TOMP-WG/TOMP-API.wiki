@@ -1,6 +1,6 @@
 Whenever the leg is ended, the asset can be locked again by using the app. The app has to inform the MP that the trip is finished (offline scenario). The MP has to send it to the TO.
 ```https
-POST https://exampleTO.com/leg/746ac-48792bb-746dac3/events/
+POST https://exampleTO.com/executions/746ac-48792bb-746dac3/events/
 {
   "operation": "FINISH",
   "asset": {
@@ -16,7 +16,7 @@ POST https://exampleTO.com/leg/746ac-48792bb-746dac3/events/
 ```
 In case of an online scenario the same message has to be send to the MP, this one send it to the TO and the TO should lock the bike.
 ```https
-POST https://exampleTO.com/leg/746ac-48792bb-746dac3/events/
+POST https://exampleTO.com/executions/746ac-48792bb-746dac3/events/
 {
   "operation": "FINISH",
   "asset": {
