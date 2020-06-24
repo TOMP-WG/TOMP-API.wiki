@@ -9,38 +9,35 @@ Have a look at the [[Simple planning &amp; booking phase|Simple planning and boo
 In the planning module we have the endpoint /planning-options/. You cannot do without this one. The planning-options request contains at least: one of the start and endpoint and corresponding time. As a TO you have to deliver all the options you can create. The options can be in 2 formats: or you deliver physical assets (e.g. specific cars) or an asset-type (e.g. men's bike) and an available amount.<br>Remember that the fare isn't a final one.
 One important thing is that these planning options can be created, returned and forgotten, but when the property 'provide-ids' with value 'true' is send, you have to provide an id per option and store the option. In this case the fare should be accurate.<br>
 _Example_ 
-<pre>POST /planning-options/
+<pre>POST https://exampleTO.com​/plannings/?booking-intent=false
 {
-  "startTime": 1546336800,
-  "endTime": 1546336800,
-  "from": {
-    "lng": 6.169639,
-    "lat": 52.253279
-  },
-  "to": {
-    "lng": 6.163421,
-    "lat": 52.263279
-  }
+  "from": { "coordinates": { "lng": 6.169639,"lat": 52.253279} },
+  "radius": 100,
+  "to": { "coordinates": {"lng": 6.169639,"lat": 52.253279} },
+  "startTime": "2020-06-24T07:12:03.000Z",
+  "endTime": "2020-06-24T07:20:03.000Z",
+  "travellers": 1,
+  "users": [ ... ]
 }</pre>
 could produce: 
 <pre>{
   "conditions": [],
-  "results": [
+  "legOptions": [
     {
       "id": "leg 1",
-      "leg": {
-        "startTime": 1546336800,
-        "endTime": 1546336800,
-        "from": {
-           "lng": 6.169639,
-           "lat": 52.253279
-        },
-        "to": {
-           "lng": 6.163421,
-           "lat": 52.263279
-        }
+      "startTime": "2020-06-28T14:55:00+02:00",
+      "endTime": "2020-06-28T14:25:00+02:00",
+      "from": {
+        "coordinates": {
+          "lng": 6.169639,
+          "lat": 52.253279 }
       },
-      "typeOfAsset": {
+      "to": {
+        "coordinates": {
+          "lng": 6.169639,
+          "lat": 52.253279 }
+      },
+      "assetType": {
         "typeId": "mens bike",
         "brand": "BATAVUS",
         "model": "FONK",
@@ -65,11 +62,11 @@ could produce:
 }</pre>
 
 ### Extra
-You can extend this, you can add more users, with ages, licenses, cards or other requirements like disabilities in the request and of course you can add conditions you demand of the MP or end user (like requesting deposits, return of the asset to certain area's). In case of multiple legs (like a train ride with overlay), you can use the composit-leg instead of the simple-leg.
+You can extend this, you can add more users, with ages, licenses, cards or other requirements like disabilities in the request and of course you can add conditions you demand of the MP or end user (like requesting deposits, return of the asset to certain area's). In case of multiple legs (like a train ride with overlay), you should use the "parts" field of the leg, where per 'subleg' an entry should be added.
 
 ## Booking
 ### Minimal
-The booking phase exists contains at least 2 calls: after the planning phase is ended with a 'provide-ids', you can book a trip using POST /bookings/ with in the body the provided id from the planning phase.<br>
+The booking phase exists contains at least 2 calls: after the planning phase is ended with a 'booking-intent', you can book a trip using POST /bookings/ with in the body the provided id from the planning phase.<br>
 The result will be a booking object in the state 'PENDING'. For each asset you will book, you have to call this endpoint. In case you will travel with 3 adult women you can request a planning with travellers: 3, but you have to call 3 times this endpoint to actually book 3 assets (e.g. bikes).<br>
 The MP has to confirm all pending 'legs' (=booked asset for a trip part). It will call POST /bookings/{id}/events with in the body { "operation" : "COMMIT" }. This way a kind of transaction can be created. You have to respond with a booking with state 'CONFIRMED'.
 
@@ -80,12 +77,12 @@ c) You can implement the 'CANCEL' event. There can be multiple reasons for cance
 
 ## Trip execution
 ### Minimal
-The trip execution endpoint that has to be implemented is the POST /legs/{id}/events. The start and end of a trip should be registered for payment reasons. The corresponding events are 'SET_IN_USE' and 'FINISH'. <br>
+The trip execution endpoint that has to be implemented is the POST /executions/{id}/events. The start and end of a trip should be registered for payment reasons. The corresponding events are 'SET_IN_USE' and 'FINISH'. <br>
 In case the initiator is the TO to open/close an asset (e.g. bike), the TO has to inform the MP. Or, in case an app should open/close an asset, the MP has to inform the TO.
 
 ### Extra
 1) Not all events are applicable for each modality, PREPARE, RESERVE, PAUSE, START_FINISHING should only be implemented when needed/applicable<br>
-2) /legs/{id}/available-assets will return the available assets in the surroundings. This endpoint should be used to find the nearest asset. After this /legs/{id}/events ASSIGN_ASSET can be used to assign a specific asset to the trip.
-3) POST of /legs/{id}/progress
+2) /executions/{id}/available-assets will return the available assets in the surroundings. This endpoint should be used to find the nearest asset. After this /executions/{id}/events ASSIGN_ASSET can be used to assign a specific asset to the trip.
+3) POST of /executions/{id}/progress
 
 All other endpoints can be implemented later on. The Operator Information should be doable; it not complex. After this payment and support can be done, but these can also be handled in other ways. But the more you've implemented, the better the integration with the MP's.<br>It's also possible that certain MP's will require parts of the API that are not in the 'mimimal viable product'. 
