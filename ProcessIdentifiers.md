@@ -8,8 +8,8 @@ The operator information module doesn't have a real process flow. Therefore we o
 The described process identifiers below actually don't describe a process flow, but the requested usage of the endpoint /plannings/.
 In the planning we see a few options: 
 * LOCATION_BASED: the planning is made to go from A to B (both with location & time).
-* ASSET_BASED: the planning is made based on an asset(s) ('I want to use this bike'). The planning request's assetIds array contains an asset id from the operator information module.
-* BLUETOOTH_SCAN_BASED: the planning is made based on a serie of assets, that are found with a bluetooth scan. The information found during a bluetooth scan is provided in the assetIds array. The TO must use this information to filter the possible results. This can also be a beacon scan.
+* ASSET_BASED: the planning is made based on an asset(s) ('I want to use this bike'). The planning request's useAssets array contains an asset id from the operator information module.
+* BLUETOOTH_SCAN_BASED: the planning is made based on a serie of assets, that are found with a bluetooth scan. The information found during a bluetooth scan is provided in the useAssets array. The TO must use this information to filter the possible results. This can also be a beacon scan.
 * SPECIFIC_LOCATION_BASED: the planning is made, like location based, but with extra info about the location, e.g. like station id from the Operator Information module. The information in the Place objects (from/to) should have a higher priority than the lon/lats that are provided in there.
 * [[ATOMIC_PLANNING_AND_BOOKING]]: the final planning (bookingIntent=true) and booking should be done without user intervention.
 
