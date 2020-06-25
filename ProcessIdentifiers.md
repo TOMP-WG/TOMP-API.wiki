@@ -7,7 +7,7 @@ The operator information module doesn't have a real process flow. Therefore we o
 # Planning
 The described process identifiers below actually don't describe a process flow, but the requested usage of the endpoint /plannings/.
 In the planning we see a few options: 
-* LOCATION_BASED: the planning is made to go from A to B (both with location & time).
+* PLANNING_BASED: the planning is made to go from A to B. The 'from' is mandatory, the 'to' is optional. In case you provide a 'startTime', you specified the departure time. If you only provide the 'endTime', you specified the arrival time. In case both are specified, the departure time should be taken and the arrival time should be used to filter out results that arrive after this endTime.
 * ASSET_BASED: the planning is made based on an asset(s) ('I want to use this bike'). The planning request's useAssets array contains an asset id from the operator information module. This one should be accompanied by one (or multiple) of those:
    * BLUETOOTH_SCAN: the planning is made based on a serie of assets, that are found with a bluetooth scan. The information found during a bluetooth scan is provided in the useAssets array. The TO must use this information to filter the possible results. This can also be a beacon scan.
    * QR_SCAN: same as BLUETOOTH_SCAN, except the input is a scanned QR code.
