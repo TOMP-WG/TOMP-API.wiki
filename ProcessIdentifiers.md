@@ -45,6 +45,7 @@ The trip execution is the most complex one here.
 * [[USE_PREPARE_TO_INDICATE_START]]: the TO (taxi) will send a prepare event to the MP to indicate it started moving towards the pickup address.
 * [[USE_PREPARE_TO_GET_ACCESS_CODE]]: The MP must call the prepare event to get information to unlock or lock an asset.
 * ETA_NOTIFICATION: the TO will send ETA notifications to the MP. Whenever 'Arrived' is send as ETA message, the asset is a the pickup location.
+* PROGRESS_NOTIFICATION: the TO will send progress of the trip using POST /legs/{id}/progress
 
 # Support
 
