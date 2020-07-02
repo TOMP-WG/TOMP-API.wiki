@@ -16,7 +16,7 @@ In the planning we see a few options:
    * OTHER_ID: this can be used in specific situations. MP-TO should contact each other if and how this specific implementation can be arranged.
    * EXACT_ID: this must be used in the 'book-from-map' scenario. An exact identifier (found in the /available-assets/ endpoint) is used.
 * SPECIFIC_LOCATION_BASED: the planning is made, like location based, but with extra info about the location, e.g. like station id from the Operator Information module. The information in the Place objects (from/to) should have a higher priority than the lon/lats that are provided in there.
-* [[ATOMIC_PLANNING_AND_BOOKING]]: the final planning (bookingIntent=true) and booking should be done without user intervention.
+* ATOMIC_PLANNING_AND_BOOKING: the final planning (bookingIntent=true) and booking should be done without user intervention.
 
 # Booking
 In the process of booking 2 scenarios are distinguised: 'NORMAL' and 'POSTPONED_COMMIT'. Both can be combined with these process identifiers:
@@ -30,7 +30,7 @@ In the process of booking 2 scenarios are distinguised: 'NORMAL' and 'POSTPONED_
 * ACCESS_CODE_IN_BOOKING: The QR, PDF, etc can be found in the booking result
 * ACCESS_CODE_IN_COMMIT_EVENT: The QR, PDF, etc can be found in the commit result
 * ACCESS_CODE_IN_PREPARE_EVENT: The QR, PDF, etc can be found in the trip execution - prepare result
-* [[ATOMIC_BOOKING_UNLOCKING]]: the booking, commit & unlock (from the trip execution module) should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario.
+* ATOMIC_BOOKING_UNLOCKING: the booking, commit & unlock (from the trip execution module) should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario.
 These identifiers can be used in combination (therefore there is an array of processIdentifiers in the API):
 ```
 { ...,
@@ -40,15 +40,24 @@ These identifiers can be used in combination (therefore there is an array of pro
 ```
 # Trip Execution
 The trip execution is the most complex one here. 
-* [[LOCK_UNLOCK_REMOTELY]]: the asset is locked/unlocked remotely
-* [[LOCK_UNLOCK_BLUETOOTH]]: the asset must be opened using bluetooth. For now, you have to use the deep link solution
-* [[USE_PREPARE_TO_INDICATE_START]]: the TO (taxi) will send a prepare event to the MP to indicate it started moving towards the pickup address.
-* [[USE_PREPARE_TO_GET_ACCESS_CODE]]: The MP must call the prepare event to get information to unlock or lock an asset.
+* LOCK_UNLOCK_REMOTELY: the asset is locked/unlocked remotely
+* LOCK_UNLOCK_APP: the asset must be opened using the app. For now, you have to use the deep link solution.
+  * LOCK_UNLOCK_BLUETOOTH
+  * LOCK_UNLOCK_DEEPLINK
+  * LOCK_UNLOCK_WIFI
+  * LOCK_UNLOCK_NFC
+  * LOCK_UNLOCK_OTHER
+* USE_PREPARE_TO_INDICATE_START: the TO (taxi) will send a prepare event to the MP to indicate it started moving towards the pickup address.
 * ETA_NOTIFICATION: the TO will send ETA notifications to the MP. Whenever 'Arrived' is send as ETA message, the asset is a the pickup location.
 * PROGRESS_NOTIFICATION: the TO will send progress of the trip using POST /legs/{id}/progress
+* TO_CONTROLLED: the TO (e.g. taxi) will send the SET_IN_USE and FINISH events to the MP.
 
 # Support
+Support is straight forward and doesn't need any process identifiers (yet).
 
 # Payment
+Deposit and refunding issues must be communicated in the conditions, because it can depend on who (MP) booked the leg. The only identifier we added is 
+* CORRECTION_BY_EXTRA_COSTS: the estimated costs in the booking can directly be committed, the difference between the actual costs (calculated after the trip execution) will be communicated to the MP with a POST /payments/{id}/claim-extra-costs.
 
 # General
+General is straight forward and doesn't need any process identifiers (yet).
