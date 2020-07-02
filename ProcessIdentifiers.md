@@ -23,7 +23,7 @@ In the process of booking 2 scenarios are distinguised: 'NORMAL' and 'POSTPONED_
 * ACCESS_CODE_QR: a QR code is provided to use during the execution in "token": { "meta": [ "QR": "some QR code" ] }
 * ACCESS_CODE_PDF: a PDF is provided to use during the execution in "token": { "meta": [ "PDF": "PDF content" ] }
 * ACCESS_CODE_TOKEN: a token is provided to use during the execution in "token": { "meta": [ "TOKEN": "some token" ] }
-* ACCESS_CODE_LINK: a deep link is provided to use during the execution in "token": { "meta": [ "LINK": "URI deep link" ] }
+* ACCESS_CODE_DEEPLINK: a deep link is provided to use during the execution in "token": { "meta": [ "LINK": "URI deep link" ] }
 * ACCESS_TICKETSTOCK: a ticket is created in the ticketstock by the TO
 * ACCESS_CODE_BY_TO: the access code is created by the TO. This is the default (not necessary to add).
 * ACCESS_CODE_BY_MP: the access code is created by the MP. (not yet supported).
