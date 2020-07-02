@@ -46,6 +46,7 @@ The trip execution is the most complex one here.
   * LOCK_UNLOCK_DEEPLINK
   * LOCK_UNLOCK_WIFI
   * LOCK_UNLOCK_NFC
+  * LOCK_UNLOCK_SHOW_ACCESS_CODE
   * LOCK_UNLOCK_OTHER
 * USE_PREPARE_TO_INDICATE_START: the TO (taxi) will send a prepare event to the MP to indicate it started moving towards the pickup address.
 * ETA_NOTIFICATION: the TO will send ETA notifications to the MP. Whenever 'Arrived' is send as ETA message, the asset is a the pickup location.
