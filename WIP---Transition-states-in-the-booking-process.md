@@ -3,7 +3,6 @@ Planning
 Availability check - 1
 ------------------
 > In the planning phase, a MP can check the real-time availability of assets from a TO. In this way, a MP can offer their Users an overview of which assets and options are currently available following the User's request (for a specific mode, a specific location or other User conditions). A time-to-live can optionally be added to the response to show the User how long the information will be valid for.
-Booking	2	Availability request	Once the User has narrowed down their selection, the MP can send an availability request to the TO for a specific asset (or asset type) selection. This changes the booking state to PENDING and temporarily 'freezes' an asset while the User is finalizing the selection (i.e., while the User is having to choose multiple options for multiple legs of a journey). A time-to-live in the availability confirmation response is mandatory.
 
 Booking
 ========
