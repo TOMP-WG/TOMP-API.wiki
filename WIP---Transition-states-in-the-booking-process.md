@@ -8,7 +8,7 @@ Booking
 ========
 Pending -  2 
 -------------------------------------
-> Once the User has narrowed down their selection, the MP can send a booking to the TO for a specific asset (or asset type) selection, using the ids provided in the previous step. 
+> Once the User has narrowed down their selection, the MP can send a booking request to the TO for a specific asset (or asset type) selection, using the ids provided in the previous step. 
 This creates a booking with the state **PENDING** and temporarily 'freezes' an asset while the User is finalizing the selection (i.e., while the User is having to choose multiple options for multiple legs of a journey). A time-to-live in the availability confirmation response is mandatory.
 
 Released - 3
@@ -25,9 +25,13 @@ Confirmed & Rejected - 5 & 6
 
 Trip Execution
 ==============
-Started - 8
+Started - 7
 ----------
 > Once the confirmed asset is in use, the Booking State is changed to **STARTED**.
+
+Paused- 8
+----------
+> If a User wants to pause a ride (fe. park a bike) the Booking Stage can be changed to **PAUSED**.
 
 Finished - 9
 ----------
@@ -38,9 +42,9 @@ Exception states
 
 Cancelled - C
 -------------
-> If the asset confirmation is cancelled by the MP (which could also happen upon request from the User), the Booking State changes to CANCELLED, and the corresponding terms and conditions for cancellations between TOs and MPs apply. If the asset confirmation is cancelled by the TO (in case of a broken-down vehicle, late return etc.), the booking state changes to **CANCELLED**, and the corresponding terms and conditions for cancellations between TOs and MPs apply.
+> If the asset confirmation is cancelled by the MP (which could also happen upon request from the User), the Booking State changes to **CANCELLED**, and the corresponding terms and conditions for cancellations between TOs and MPs apply. If the asset confirmation is cancelled by the TO (in case of a broken-down vehicle, late return etc.), the booking state changes to **CANCELLED**, and the corresponding terms and conditions for cancellations between TOs and MPs apply.
 
 Conditional-Confirmed - CC (Optional)
 -------------------------------------
-> Optional booking state for parties acting as a “broker” between TOs and MPs.
-This state supports a postponed commitment by the broker (which would act as a TO) and originated by its sub-TOs. The CONDITIONAL-CONFIRMED state can be set by the TO to inform that a reservation it’s not yet completely confirmed. Whenever the subcontractor confirms, the booking state will change to CONFIRMED. The **CONDITIONAL-CONFIRMED** stated is also limited by a time-to-postponed-commitment, if the time has expired, the booking state will become EXPIRED.
+> Optional booking state for parties acting as a _“broker”_ between TOs and MPs.
+This state supports a postponed commitment by the broker (which would act as a TO) and originated by its sub-TOs. The **CONDITIONAL-CONFIRMED** state can be set by the TO to inform that a reservation it’s not yet completely confirmed. Whenever the subcontractor confirms, the booking state will change to CONFIRMED. The **CONDITIONAL-CONFIRMED** stated is also limited by a time-to-postponed-commitment, if the time has expired, the booking state will become EXPIRED.
