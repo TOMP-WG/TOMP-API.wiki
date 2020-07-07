@@ -6,22 +6,22 @@ Availability check - 1
 
 Booking
 ========
-Availability request & Pending -  2 & 3
+Pending -  2 
 -------------------------------------
-> Once the User has narrowed down their selection, the MP can send an **availability request** to the TO for a specific asset (or asset type) selection. 
-This changes the booking state to **PENDING** and temporarily 'freezes' an asset while the User is finalizing the selection (i.e., while the User is having to choose multiple options for multiple legs of a journey). A time-to-live in the availability confirmation response is mandatory.++
+> Once the User has narrowed down their selection, the MP can send a booking to the TO for a specific asset (or asset type) selection, using the ids provided in the previous step. 
+This creates a booking with the state **PENDING** and temporarily 'freezes' an asset while the User is finalizing the selection (i.e., while the User is having to choose multiple options for multiple legs of a journey). A time-to-live in the availability confirmation response is mandatory.
 
-Released - 4
+Released - 3
 ------------
-> If a User decides to go for other options than the one(s) narrowed down, the PENDING state can be cancelled by the MP. The Booking State is changed to **RELEASED**.
+> If a User decides to go for other options than the one(s) narrowed down, the PENDING state can be cancelled by the MP. The Booking State is changed to **RELEASED**. This frees up the asset for other Users.
 
-Expired - 5
+Expired - 4
 -----------
-> If the expiry time for the PENDING state is reached (as defined in the time-to-live in the availability confirmation), because the User has not (yet) made a selection, the booking state changes to **EXPIRED** and the corresponding asset(s) are no longer 'frozen' for the specific request.
+> If the expiry time for the PENDING state is reached (as defined in the time-to-live in the availability confirmation), because the User has not (yet) made a selection, the booking state changes to **EXPIRED** and the corresponding asset(s) are no longer 'frozen' for the specific request and the asset is released for other Users.
 
-Confirmed & Rejected - 6 & 7
+Confirmed & Rejected - 5 & 6
 ---------------------------
-> If a User confirms the selection of a given option, the asset (or asset type) is requested from the MP to the TO and the Booking State changes to **CONFIRMED** (in case the “authentication” and payment conditions are met) or to **REJECTED **(in case the “authentication” and/or “payment” conditions haven’t been met).
+> If a User confirms the selection of a given option, the asset (or asset type) is requested from the MP to the TO and the Booking State changes to either **CONFIRMED** (in case the “authentication” and payment conditions are met) or to **REJECTED** (in case the “authentication” and/or “payment” conditions haven’t been met).
 
 Trip Execution
 ==============
