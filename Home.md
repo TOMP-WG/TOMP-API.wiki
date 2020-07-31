@@ -38,7 +38,7 @@ TOMP-API is licensed under the Apache License 2.0, an open source license. Contr
 
 ## Current version: 0.5.0
 * [[illustrative document]]
-* https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/0.5.0
+* https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/
 
 ## Updates
 0.9.0 - Release Candidate Dragonfly - available in github branche release/1.0.0<br>
