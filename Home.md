@@ -8,8 +8,6 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [[Trip execution phase - end]]
 * [[Operator information]]
 * [[Payment]]
-* [Support]
-* [General]
 
 ## FAQ
 * [[Frequently Asked Questions]]
