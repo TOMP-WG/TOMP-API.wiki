@@ -39,7 +39,7 @@ TOMP-API is licensed under the Apache License 2.0, an open source license. Contr
 * https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/
 
 ## Updates
-0.9.0 - Release Candidate Dragonfly - available in github branche release/1.0.0<br>
+0.9.0 - Release Candidate Dragonfly<br>
 We've taken the lessons learned so far and applied them in the API. Also used reviews to make it better. Major changes: support module has been reviewed (#146), some simplification (#176) and a new endpoint to facilitate a self describing API (#180).
 * #147 [FEATURE REQUEST] Using a single url for multiple organizations
 * #167 [FEATURE REQUEST] conditionRequireBookingData lacks name
