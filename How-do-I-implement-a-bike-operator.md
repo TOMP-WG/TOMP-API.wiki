@@ -35,3 +35,23 @@ Planning<br>
 Trip execution<br>
 * Before starting the trip you can assign a specific asset to a leg (assign_asset). This counts like a reservation of the bike.
 * This assignment should automatically be done when preparing a bike (request of token) or set_in_use.
+
+**Recap**<br>
+You have to implement these endpoints:
+* GET /operator/meta
+* GET /operator/available-assets (click and travel: provide assets, the other ones: provide only assetTypes)
+* GET /operator/stations
+* GET /operator/alerts
+* GET /operator/operating-calendar
+* GET /operator/operating-hours
+* GET /operator/information
+* GET /operator/pricing-plans
+* GET /operator/regions
+* POST /plannings
+* POST /bookings
+* GET /payment/journal-entry
+
+Process identifiers to use in the meta endpoint:
+* Planning: ASSET_BASED (with one of the accompanied process identifiers), ATOMIC_PLANNING_AND_BOOKING (click and travel)
+* Booking: NORMAL, ACCESS_CODE_DEEPLINK OR ACCESS_CODE_TOKEN (not likely), ACCESS_CODE_IN_[BOOKING|COMMIT_EVENT|PREPARE_EVENT]
+* Trip execution: LOCK_UNLOCK_REMOTELY (online operated locks) or LOCK_UNLOCK_APP (with one of the accompanied process identifiers)
