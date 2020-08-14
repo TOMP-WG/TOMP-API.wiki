@@ -42,7 +42,7 @@ Process identifiers to use in the meta endpoint:
 * Trip execution: TO_CONTROLLED, ETA_NOTIFICATION, USE_PREPARE_TO_INDICATE_START
 * Payment: CORRECTION_BY_EXTRA_COSTS (if applicable)
 
-The endpoint the MP will need to interact with you:
+The endpoint the MP will need to interact with you (you'll have to call the MP at these endpoints!):
 * POST /bookings/{id}/events
 * POST /bookings/{id}/notifications
 * PATCH /payment/{id}/claim-extra-costs
