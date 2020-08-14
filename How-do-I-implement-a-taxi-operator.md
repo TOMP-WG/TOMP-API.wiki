@@ -18,3 +18,7 @@ After the 'COMMIT' request from the MP, you can respond with a 'CONDITIONAL_CONF
 * Whenever the leg ends, send again a simular message:  /executions/{id}/event {"event": "FINISH", ..., "asset": { ... , "place": { "coordinate": { "lng": ..., "lat": ... } } } }
 * Based on the start and end event the actual price can be calculated. It must be in the /payment/journal-entry, with a fixed price.
 * Manual adjustments on the price should be communicated with a claim-extra-costs.
+
+<br>Operator information
+* All endpoints of the OI should be implemented, without the stations endpoint (except when you operate from taxi hubs).
+* The available-assets should be implemented returning an assetClass (per region), telling the amount of available taxis.
