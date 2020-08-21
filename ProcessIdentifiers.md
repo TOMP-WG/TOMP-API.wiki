@@ -17,7 +17,16 @@ In the planning we see a few options:
    * EXACT_ID: this must be used in the 'book-from-map' scenario. An exact identifier (found in the /available-assets/ endpoint) is used.
 * SPECIFIC_LOCATION_BASED: the planning is made, like location based, but with extra info about the location, e.g. like station id from the Operator Information module. The information in the Place objects (from/to) should have a higher priority than the lon/lats that are provided in there.
 * ATOMIC_PLANNING_AND_BOOKING: the final planning (bookingIntent=true) and booking should be done without user intervention.
-* MANDATORY_TRAVELER_AGE: there must be at least one traveler in the request, containing an age.
+* Mandatory labels:
+   * MANDATORY_TRAVELER_AGE: there must be at least one traveler in the request, containing an age.
+   * MANDATORY_RADIUS
+   * MANDATORY_FROM_STATION_ID
+   * MANDATORY_TO_STATION_ID
+   * MANDATORY_FROM_STOP_REFERENCE
+   * MANDATORY_TO_STOP_REFERENCE
+   * MANDATORY_DEPARTURE_TIME
+   * MANDATORY_ARRIVAL_TIME
+   * MANDATORY_NR_OF_TRAVELERS
 
 # Booking
 In the process of booking 2 scenarios are distinguised: 'NORMAL' and 'POSTPONED_COMMIT'. Both can be combined with these process identifiers:
