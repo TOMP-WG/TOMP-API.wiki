@@ -1,6 +1,6 @@
 # Welcome to the TOMP-API wiki!
 
-This WIKI contains the lastest version of the TOMP-API. To facilitate the implementation of the API, we've made some supportive documentation with some examples/explanations. Not all scenario's are reflected in them, but they'll probably will be of value.
+This WIKI contains the lastest version of the TOMP-API. To facilitate the implementation of the API, we've made some supportive documentation with some examples/explanations. Not all scenarios are reflected in them, but they'll probably be of value.
 * [[Planning phase]]
 * [[Booking phase]]
 * [[Trip execution phase - start]]
