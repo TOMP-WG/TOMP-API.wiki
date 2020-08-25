@@ -12,6 +12,8 @@ In the planning we see a few options:
    * BLUETOOTH_SCAN: the planning is made based on a serie of assets, that are found with a bluetooth scan. The information found during a bluetooth scan is provided in the useAssets array. The TO must use this information to filter the possible results. This can also be a beacon scan.
    * QR_SCAN: same as BLUETOOTH_SCAN, except the input is a scanned QR code.
    * NFC_SCAN: same as BLUETOOTH_SCAN, but now with NFC.
+   * RFID_SCAN: the asset can be used with a RFID item, but this is external from the app. In the app you should provide a button with 'It's open!'
+   * BARCODE_SCAN: same as BLUETOOTH_SCAN, but now with a barcode.
    * MANUAL_ENTRY: in case the other possibilities are not applicable, a manual code can be requested by the app.
    * OTHER_ID: this can be used in specific situations. MP-TO should contact each other if and how this specific implementation can be arranged.
    * EXACT_ID: this must be used in the 'book-from-map' scenario. An exact identifier (found in the /available-assets/ endpoint) is used.
