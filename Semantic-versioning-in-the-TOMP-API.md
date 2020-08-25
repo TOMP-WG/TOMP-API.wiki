@@ -1,7 +1,7 @@
 # Semantic versioning in the TOMP API
-Since the 1.2.1 release of the TOMP-API, we use semantic versioning. That means that we uphold the standard that is described on [semver.org](https://semver.org/).
+Since the 0.6.0 release of the TOMP-API, we use semantic versioning. That means that we uphold the standard that is described on [semver.org](https://semver.org/).
 
-For parties that are implementing TOMP, this means that by looking at out version number, you can quickly identify what has changed and how much work goes into changing your own implementation.
+For parties that are implementing TOMP, this means that by looking at our version number, you can quickly identify what has changed and how much work goes into changing your own implementation.
 
 Our version number is defined as follows: MAJOR.MINOR.PATCH
 When the MAJOR version updates, there are breaking changes in our API specification.
