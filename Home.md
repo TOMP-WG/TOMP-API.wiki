@@ -134,4 +134,3 @@ Includes now:
 * [[CITYWAY]]
 * [[GVB]]
 * [[Radiuz and Amaze]]
-* [[Taxistop]]
