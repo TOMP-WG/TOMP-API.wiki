@@ -16,7 +16,7 @@ In the planning we see a few options:
    * MANUAL_ENTRY: in case the other possibilities are not applicable, a manual code can be requested by the app.
    * OTHER_ID: this can be used in specific situations. MP-TO should contact each other if and how this specific implementation can be arranged.
    * EXACT_ID: this must be used in the 'book-from-map' scenario. An exact identifier (found in the /available-assets/ endpoint) is used.
-* SPECIFIC_LOCATION_BASED: the planning is made, like location based, but with extra info about the location, e.g. like station id from the Operator Information module. The information in the Place objects (from/to) should have a higher priority than the lon/lats that are provided in there.
+* SPECIFIC_LOCATION_BASED: the planning is made, like asset based, but with extra info about the location, e.g. like station id from the Operator Information module.
 * ATOMIC_PLANNING_AND_BOOKING: the final planning (bookingIntent=true) and booking should be done without user intervention.
 * Mandatory labels:
    * MANDATORY_TRAVELER_AGE: there must be at least one traveler in the request, containing an age.
