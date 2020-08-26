@@ -65,7 +65,7 @@ The trip execution is the most complex one here.
   * LOCK_UNLOCK_SHOW_ACCESS_CODE
   * LOCK_UNLOCK_OTHER
 * USE_PREPARE_TO_INDICATE_START: the TO (taxi) will send a prepare event to the MP to indicate it started moving towards the pickup address.
-* ETA_NOTIFICATION: the TO will send ETA notifications to the MP. Whenever 'Arrived' is send as ETA message, the asset is a the pickup location.
+* ETA_NOTIFICATION: the TO will send ETA notifications to the MP. Whenever 'Arrived' is send as ETA message, the asset is a the pickup location. This ETA is up forehand of the trip, e.g. the taxi is coming to you and sends information about the time of arrival at YOUR pickup location. To send ETAs during the trip, use PROGRESS_NOTIFICATION.
 * PROGRESS_NOTIFICATION: the TO will send progress of the trip using POST /legs/{id}/progress
 * TO_CONTROLLED: the TO (e.g. taxi) will send the SET_IN_USE and FINISH events to the MP.
 
