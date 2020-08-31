@@ -46,6 +46,7 @@ In the process of booking 2 scenarios are distinguised: 'NORMAL' and 'POSTPONED_
   * ACCESS_CODE_IN_PREPARE_EVENT: The QR, PDF, etc can be found in the trip execution - prepare result
 * This is a generic identifier:
   * ATOMIC_BOOKING_UNLOCKING: the booking, commit & unlock (from the trip execution module) should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario.
+  * ATOMIC_BOOKING_SET_IN_USE: the booking, commit & /legs/events/ set-in-use should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario.
 These identifiers can be used in combination (therefore there is an array of processIdentifiers in the API):
 ```
 { ...,
