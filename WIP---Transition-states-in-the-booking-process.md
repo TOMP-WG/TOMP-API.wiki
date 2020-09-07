@@ -1,3 +1,5 @@
+_Table 3 : Transition states of the booking process_
+
 | Phase    | # |  State             | Description |
 |:--------:|:-:|:------------------:|:------------|
 | Planning | 1 | Availability check | In the planning phase, a MP can check the real-time **availability of assets** from a TO. In this way, a MP can offer their Users an overview of which assets and options are currently available following the User's request (for a specific mode, a specific location or other User conditions). A time-to-live can optionally be added to the response to show the User how long the information will be valid for. Just before presenting the results to the user add `provideIds = true` to get booking ids. |
