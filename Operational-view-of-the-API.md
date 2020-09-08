@@ -4,3 +4,5 @@ As a summary of the data exchanged provided by the TOMP API calls, Fig. 4 shows 
 Fig. 4: Data exchange overview of TOMP API
 
 << [[API Authentication]]
+
+[[Privacy & Registration and Planning]] >>
