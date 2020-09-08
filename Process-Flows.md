@@ -1,0 +1,4 @@
+Together with the eMaaS project team from the University of Twente, process flows for the customer journey have been defined. This helps to scope the necessary functions required in the API building blocks. The goal is to accommodate different business models within these functional flows. Since the focus lies on sharing asset information, both, the asset information from free-floating systems (bike sharing, car sharing, ride sharing, taxi) and the information from (virtual) station- or fixed-route- based systems (such as public transport, (virtual)mobility hubs, or station-dependent transportation) can be shared through the functional descriptions provided in this chapter.
+
+Functional Blocks
+The TOMP API is composed of 8 functional blocks. Fig. 2 below aims at giving a general overview of the different functional modules within the TOMP API.
