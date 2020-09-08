@@ -34,4 +34,5 @@ The digital version of the API is available for consultation at [Swaggerhub](htt
 [[Payment blueprint]]
 
 ## Blueprint appendices
-[[Appendix A.1 List of terms and definitions]]
+[[A.1 List of terms and definitions]]
+[[A.2 Passenger characteristics dictionary]]
