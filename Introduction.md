@@ -23,3 +23,9 @@ These results are specially reflected in a simplified object model in the planni
 There are also quite a few minor changes, they can be found in our [Wiki page](https://github.com/TOMP-WG/TOMP-API/wiki)
 
 The digital version of the API is available for consultation at [Swaggerhub](https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/0.9.0)
+
+## Blueprint index
+[[Process Flows]]
+[[API Authentication]]
+[[Operational view of the API]]
+[[Privacy, Registration and Planning]]
