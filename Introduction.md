@@ -29,3 +29,4 @@ The digital version of the API is available for consultation at [Swaggerhub](htt
 [[API Authentication]]<br>
 [[Operational view of the API]]<br>
 [[Privacy, Registration and Planning]]<br>
+[[Booking]]
