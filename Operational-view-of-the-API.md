@@ -5,4 +5,4 @@ Fig. 4: Data exchange overview of TOMP API
 
 << [[API Authentication]]
 
-[[Privacy Registration and Planning]] >>
+[[Privacy, Registration and Planning]] >>
