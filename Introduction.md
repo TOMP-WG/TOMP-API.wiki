@@ -25,7 +25,7 @@ There are also quite a few minor changes, they can be found in our [Wiki page](h
 The digital version of the API is available for consultation at [Swaggerhub](https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/0.9.0)
 
 ## Blueprint index
-[[Process Flows]]
-[[API Authentication]]
-[[Operational view of the API]]
-[[Privacy, Registration and Planning]]
+[[Process Flows]]<br>
+[[API Authentication]]<br>
+[[Operational view of the API]]<br>
+[[Privacy, Registration and Planning]]<br>
