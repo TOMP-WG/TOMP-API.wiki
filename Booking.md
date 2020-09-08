@@ -1,5 +1,4 @@
-Booking
-
+nb: 
 to be merged with [[Booking phase]] ?
 
 Booking is the phase where the User will commit to a certain travel option offered by the MaaS Provider (MP). This can be a result of the Planning phase, or in case Users know exactly which ticket or booking they want, the result of a new booking request directly. Table 2 presents the functions between MPs and TOs within this process, which relate to the user stories presented earlier in §4 and to available API calls from similar API specifications.
