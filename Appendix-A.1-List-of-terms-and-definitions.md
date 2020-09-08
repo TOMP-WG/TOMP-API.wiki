@@ -34,5 +34,21 @@ This appendix presents the terms and definitions that served as a reference for 
 |Transit|Public or private transportation service that moves passengers in mass and usually has fixed routes, stops, and fares. Operates within cities or regions rather than between cities or regions.	|Byars et. al (2017)|
 |Travel	|The action of going from one location to the other, from origin to destination. ||	
 |Travel mode|	The means by which travel is done. Common travel modes for people include passenger car (driving alone or shared ride), public transit (bus, subway, or train), walking, and bicycling. Common travel modes for freight include land (road, rail, and pipelines), maritime, and air transportation.	||
-|Vehicle sharing|	Provides short-term, on-demand access to a transportation mode without sole, direct ownership, thus reducing the overall number of vehicles including automobiles, bicycles, and scooters.	||
+|Vehicle sharing|	Provides short-term, on-demand access to a transportation mode without sole, direct ownership, thus reducing the overall number of vehicles including automobiles, bicycles, and scooters.||
 
+
+### References
+|Reference| Description|Source |
+|---|---|---|
+|Byars, M., Wei, A., & Handy, S. (2017)	|Sustainable Transportation Terms: A Glossary | Retrieved from https://itspubs.ucdavis.edu/wp-content/themes/ucdavis/pubs/download_pdf.php?id=2759|
+|EC 1305/2014|COMMISSION REGULATION (EU) No 1305/2014 – Annex II, Glossary|Retrieved from https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32014R1305&from=EN|
+|EC 62/2006|COMMISSION REGULATION (EU) No 1305/2014 – Annex B, Glossary	|Retrieved from https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32006R0062&from=EN|
+|IATA (2007)|International Air Transport Association (IATA) — Ticketing Handbook 39th Ed.|Retrieved from https://www.travelready.org/PDF%20Files/IATA%20-%20Ticketing%20Handbook.pdf|
+|IATA (2018)|International Air Transport Association (IATA) — Passenger Glossary of Terms|Retrieved from https://www.iata.org/whatwedo/passenger/Documents/IATA-Passenger-Glossary-of-Terms.xlsx|
+|OICA|	OICA statistics web page	|Retrieved from http://oica.net/wp-content/uploads/stats-definition1.pdf|
+|Oxford Dictionary |	Online	|https://www.lexico.com. Accessed on 30 July 2019|
+|TOMP WG|Dutch working group for a Transport Operator to MaaS Provider	|https://www.linkedin.com/company/tomp-wg|
+|UNISIG (2016)	|Glossary of Terms and Definitions - SUBSET-023 v.3.3.0	|Retrieved from https://www.era.europa.eu/filebrowser/download/1091982_en |
+
+
+ 
