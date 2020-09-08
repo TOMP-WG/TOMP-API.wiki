@@ -9,6 +9,5 @@ Table 1. Functions between the MaaS Provider and Transport Operator within the p
 |Planning|Update static operator information > provide static operator information|1.2; 1.6; 2.1; 2.2; 2.3; 2.4; 3.4|General Information [from GBFS]|
 |Planning|Check availability of trips > Verify availability and temporarily reserve asset|1.1; 1.2; 2.1; 2.2; 2.3; 3.2|Asset availability and competences [from GBFS and amended]|
 
-
-
+![Registration and Planning Modules](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F5_Operational_view_Registration_planning.png)
 Fig. 5: Operational view of the Registration & Planning modules
