@@ -13,4 +13,4 @@ for example to manage (update/cancel) a booking or to send a call-back request. 
 
 << [[Process Flows]] 
 
-next >>
+[[Operational view of the API]] >>
