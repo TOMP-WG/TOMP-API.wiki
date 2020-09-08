@@ -4,7 +4,7 @@ Fig. 1 below depicts the concept of having a standard-based Application Programm
 
 ![Fig. 1: The standard-based API for Transport Operators to/from MaaS providers (Source: MaaS program of Dutch Ministry of Infrastructure and Water Management)](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F1_Standards_based_API.png)
 Fig. 1: The standard-based API for Transport Operators to/from MaaS providers
-(Source: MaaS program of Dutch Ministry of Infrastructure and Water Management)
+_(Source: MaaS program of Dutch Ministry of Infrastructure and Water Management)_
 
 ##Goal of the blueprint
 In this Blueprint for an API for TOs and MPs (the TOMP API) we look into the necessary functional requirements for the interoperability between transport operators. The goal of this document is to:
