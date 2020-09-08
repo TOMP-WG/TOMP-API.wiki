@@ -13,15 +13,13 @@ In this Blueprint for an API for TOs and MPs (the TOMP API) we look into the nec
 * Define the available parameters in various already available APIs and propose amendments where applicable.
 	
 ## Who is involved
-This document has been written to consolidate the work of the Transport Operators and MaaS Providers - Working Group (TOMP-WG). The TOMP-WG is an initiative started in the Netherlands by the Ministry of Infrastructure and Water Management in 2018. The goal of the group is to provide standardised APIs to facilitate the development of the MaaS ecosystem. Since 2020 the TOMP-WG has been moved to become an open source foundation with an international scope. A list with all collaborators, companies and stakeholders involved in the current design and development of the TOMP API is provided in the Appendix. 
+This document has been written to consolidate the work of the Transport Operators and MaaS Providers - Working Group (TOMP-WG). The TOMP-WG is an initiative started in the Netherlands by the _Ministry of Infrastructure and Water Management_ in 2018. The goal of the group is to provide standardised APIs to facilitate the development of the MaaS ecosystem. Since 2020 the TOMP-WG has been moved to become an open source foundation with an international scope. A list with all collaborators, companies and stakeholders involved in the current design and development of the TOMP API is provided _in the Appendix_. 
 
 ## What is in this version
-In the release candidate for Dragonfly a few major changes have been made. The internal goal was to review the support module, which was successfully achieved. On the other hand, some first implementations of the TOMP API took place in the last couple of months which allowed to improve the API based on the lessons learned.
+In the release candidate for _Dragonfly_ a few major changes have been made. The internal goal was to review the support module, which was successfully achieved. On the other hand, some first implementations of the TOMP API took place in the last couple of months which allowed to improve the API based on the lessons learned.
 
 These results are specially reflected in a simplified object model in the planning phase (flattened the object structure of the leg) and a new endpoint with self-describing facilities was created. This last one is needed for (inter)national scale up, to be informed of what the addressed TO is capable of. 
 
-There are also quite a few minor changes, they can be found in our WIKI page:
-https://github.com/TOMP-WG/TOMP-API/wiki
+There are also quite a few minor changes, they can be found in our [Wiki page](https://github.com/TOMP-WG/TOMP-API/wiki)
 
-The digital version of the API is available for consultation at:
-https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/0.9.0
+The digital version of the API is available for consultation at [Swaggerhub](https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/0.9.0)
