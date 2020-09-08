@@ -21,8 +21,7 @@ The table below presents an overview that summarises the user stories used as a 
 |2.8|	As a MAAS PROVIDER, I want to patch my USER through to the HELPDESK of the TRANSPORT OPERATOR in case of issues, To deliver the best support possible|	TRIP EXECUTION|	No|	Yes|
 |2.9|	As a MAAS PROVIDER, I want to be able to CANCEL/MODIFY a transaction or booking , To inform the TRANSPORT OPERATOR about any changes|	BOOKING	|MaaS-API|	Yes|
 |2.10|	I want to know if my USER can share a journey or booking with a USER from another MAAS PROVIDER	|PLANNING|	No|	No|				
-|3.1|As a TRANSPORT OPERATOR , I want to know from when to when (TIME T1 to TIME T2) the USER|PLANNING|GBFS
-MaaS-API|Conditional|
+|3.1|As a TRANSPORT OPERATOR , I want to know from when to when (TIME T1 to TIME T2) the USER|PLANNING|GBFS MaaS-API|Conditional|
 |3.2|As a TRANSPORT OPERATOR , I want to know the DESTINATION of the USER, To determine if my assets are suitable or available|PLANNING	|GBFS MaaS-API|Conditional|
 |3.3|As a TRANSPORT OPERATOR , I want to know if the USER has the right USER COMPETENCE, To determine if the USER is allowed to use my assets|	PLANNING|No|Yes|
 |3.4|As a TRANSPORT OPERATOR , I want to know if the USER complies with my USER CONDITIONS before|PLANNING|No|Yes|
