@@ -4,7 +4,7 @@ to be merged with [[Booking phase]] ?
 Booking is the phase where the User will commit to a certain travel option offered by the MaaS Provider (MP). This can be a result of the Planning phase, or in case Users know exactly which ticket or booking they want, the result of a new booking request directly. Table 2 presents the functions between MPs and TOs within this process, which relate to the user stories presented earlier in §4 and to available API calls from similar API specifications.
 
 Table 2. Functions between the MaaS Provider and Transport Operator within the booking process
-|Category|Function|User Story<br>(See Appendix A.4)|Reference|
+|Category|Function|User Story<br>See [Appendix A.4](https://github.com/TOMP-WG/TOMP-API/wiki/A.4-Overview-of-the-User-stories)|Reference|
 |---|---|---|---|
 |Booking|Make booking request > Process booking|1.6; 2.5; 3.1; 3.2|Booking > POST/bookings/ |
 |Booking|Provide User Authentication > Request User Authentication|3.3; 3.4; 3.6|Components/securityschemes [from MaaS Alliance API]|
