@@ -31,7 +31,8 @@ The digital version of the API is available for consultation at [Swaggerhub](htt
 [[Privacy, Registration and Planning]]<br>
 [[Booking]]<br>
 [[Trip Execution]]<br>
-[[Payment blueprint]]
+[[Payment blueprint]]<br>
+[[Support]]
 
 ## Blueprint appendices
 [[A.1 List of terms and definitions]]<br>
