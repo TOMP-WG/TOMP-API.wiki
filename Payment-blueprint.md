@@ -21,3 +21,6 @@ Payment states
 |T|	To invoice|	TO requests payment from MP|
 |I|	Invoiced|	TO has confirmed payment from MP|
 
+
+![Payment module](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki%20F8_Payment.png)
+Fig. 8: Operational view of the Payment module
