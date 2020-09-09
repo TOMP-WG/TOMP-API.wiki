@@ -34,7 +34,9 @@ The digital version of the API is available for consultation at [Swaggerhub](htt
 [[Payment blueprint]]<br>
 [[Support]]<br>
 [[Reference implementations]]<br>
-[[GBFS+ recommendations]]
+[[GBFS+ recommendations]]<br>
+[[Technical Specifications]]<br>
+[[To-do’s and risks]]
 
 ## Blueprint appendices
 [[A.1 List of terms and definitions]]<br>
