@@ -24,3 +24,6 @@ Trip Execution states
 |4|Finishing|	When the asset is no longer being used by the user, but the Trip execution is not yet finished (e.g., during verification of damages, cleaning of asset, payment check). At this time the user could have continued with another leg of their trip.|
 |5|Finished|The asset has been returned and the trip/leg is confirmed to be finished.|
 |U|Issue|An issue has arisen during the trip execution, reported by the user through the MP to the TO.|
+
+![Trip Execution](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F7_Trip%20Execution.png)
+Fig. 7: Operational view of the Trip Execution module
