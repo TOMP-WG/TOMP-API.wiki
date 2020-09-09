@@ -1,5 +1,5 @@
 ## Blueprint index
-[[Introduction]]
+[[Introduction]]<br>
 [[Process Flows]]<br>
 [[API Authentication]]<br>
 [[Operational view of the API]]<br>
