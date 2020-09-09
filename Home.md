@@ -22,6 +22,7 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [[Specify pick up or drop off locations]]
 * [[Simple planning & booking phase|Simple planning and booking phase]]
 * [[Planning phase prices|Planning-phase -- prices]]
+* be [[GDPR compliant]]
 
 Implementing operators
 * [[How do I implement a taxi operator]]
