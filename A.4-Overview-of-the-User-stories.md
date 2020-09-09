@@ -85,3 +85,19 @@ Required for MaaS	SUPPORT=yes
 Comments	Added in v0.9
 
 **Part 2: From a MaaS Provider perspective**
+|Item|description|
+|---|---|
+|**2.1**||
+|Who|As a MAAS PROVIDER|
+|What|I want to know which travel means are available around STARTLOCATION which allow to reach DESTINATION|
+|Why|To give travel advice to the USER|
+|Required for MaaS|STARTLOCATION=yes<br>DESTINATION=conditional|
+|Comments|The destination is not always relevant, but some assets need to be brought back to their specific station or zone or even if a one way trip is possible, to a specific zone or station at destination location|
+|||
+|**2.2**||
+|Who|As a MAAS PROVIDER|
+|What|I want to know if the trip starts at STARTLOCATION and ends at DESTINATION<br>Or will end at the STARTLOCATION|
+|Why|To define my travel options to the USER|
+|Required for MaaS|STARTLOCATION=yes<br>DESTINATION=conditional|
+|Comments|Covered by user story 2.1<br>The destination is not always relevant, but some shared bikes need to be brought back to their specific station or zone or even if a one way trip is possible, to a specific zone or station at destination location|
+|||
