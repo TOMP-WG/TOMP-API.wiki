@@ -36,3 +36,4 @@ The digital version of the API is available for consultation at [Swaggerhub](htt
 ## Blueprint appendices
 [[A.1 List of terms and definitions]]<br>
 [[A.2 Passenger characteristics dictionary]]
+[[A.3 APIs available on the transportation ecosystem]]
