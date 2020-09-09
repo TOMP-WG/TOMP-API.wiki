@@ -10,7 +10,7 @@ Overview of the User stories used as parameters for the MaaS functionalities app
 |Required for MaaS|Yes = mandatory<br>Conditional = mandatory for some operators<br>Optional = mandatory for no operators|
 |User|Competence = is the user able<br>Conditions = is the user compliant<br>Authentication = confirmation of identity/profile/token|
 
-****Part 1: From a USER perspective ****
+**Part 1: From a USER perspective **
 |Item|description|
 |---|---|
 |**1.1**||
