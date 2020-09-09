@@ -79,3 +79,125 @@ Why|To determine how expensive my trip will be|
 |Required for MaaS|STARTLOCATION=yes<br>DESTINATION=conditional|
 |Comments|Covered by user story 2.1<br>The destination is not always relevant, but some shared bikes need to be brought back to their specific station or zone or even if a one way trip is possible, to a specific zone or station at destination location|
 |||
+|**2.3**||
+|Who|As a MAAS PROVIDER|
+|What|I want to know the ACCEPTABLE DISTANCE for the USER from LOCATION X to STARTLOCATION |
+|Why|To define the travel options to the USER|
+|Required for MaaS|ACCEPTABLE DISTANCE=optional<br>LOCATION X=optional|
+|Comments|A user can have a preference for maximum distance he/she wants to walk to reach a bicycle. Proposed standard value = 500 meters|
+|||
+|**2.4**||
+|Who|As a MAAS PROVIDER|
+|What|I want to know the CONDITIONS of a transport operator|
+|Why|To define the travel options to the USER|
+|Required for MaaS|CONDITIONS=yes (but can be periodical)|
+|Comments|E.g., business conditions, user conditions for the rental of the asset etc. These can be updated every week or month (t.b.d.), and do not necessarily have to be requested with each query|
+|||
+|**2.5**||
+|Who|As a MAAS PROVIDER|
+|What|I want to be able to place a BOOKING with a TRANSPORT OPERATOR |
+|Why|To book an asset beforehand|
+|Required for MaaS|BOOKING=conditional|
+|Comments|This could also be done without a USER requesting a booking. In this case the booking risk lies with the MAAS PROVIDER instead of the TRANSPORT OPERATOR. In this case, the TO’s own clients might not have access to the assets if the MP books everything in advance.|
+|||
+|**2.6**||
+|Who|As a MAAS PROVIDER|
+|What|I want the USER to be able to OPEN/CLOSE/PAUSE the asset through my interface|
+|Why|To make the use of the asset as easy as possible|
+|Required for MaaS|OPEN=conditional<br>CLOSE=conditional<br>PAUSE=optional|
+|Comments|Requires information on the locking systems of operators. Pausing is an optional function to allow different pricing models when asset is temporarily parked by user|
+|||
+|**2.7**||
+|Who|As a MAAS PROVIDER|
+|What|I want to give my USER on-the-fly USAGE INFORMATION about the asset usage and the booking from the TRANSPORT OPERATOR|
+|Why|To avoid having to keep and update all the information myself|
+|Required for MaaS|USAGE INFORMATION=conditional|
+|Comments|A transport operator could like to send real-time usage instructions (e.g., “please unlock the bike now using the QR-code”) to the User through the MaaS-provider interface. |
+|||
+|**2.8**||
+|Who|As a MAAS PROVIDER|
+|What|I want to patch my USER through to the HELPDESK of the TRANSPORT OPERATOR in case of issues|
+|Why|To deliver the best support possible|
+|Required for MaaS|HELPDESK=yes|
+|Comments|A Transport Operator can give specific support about the asset in case of issues. A direct link between User and Transport Operator is required, the MaaS Provider can facilitate this link through their service. As a reference, insurance companies offer similar assistance, where a neutral helpdesk can take on the ‘image’ of the insurance provider that manages the specific contract of the User.|
+|||
+|**2.9**||
+|Who|As a MAAS PROVIDER|
+|What|I want to be able to CANCEL/MODIFY a transaction or booking |
+|Why|To inform the TRANSPORT OPERATOR about any changes|
+|Required for MaaS|CANCEL=yes<br>MODIFY=yes|
+|Comments|MaaS providers need to be able to cancel or modify transactions or bookings on behalf of their users.|
+|||
+|**2.10**||
+|Who|As a MAAS PROVIDER|
+|What|I want to know if my USER can share a journey or booking with a USER from another MAAS PROVIDER|
+|Why|To efficiently make use of available transportation through carpooling or ridesharing|
+|Required for MaaS|No|
+|Comments|This allows higher occupancy of available assets through ridesharing and carpooling|
+|||
+|**2.11**||
+|Who|As a MAAS PROVIDER|
+|What|I want to receive information on public transport USER stops and line information|
+|Why|To plan an efficient route for my USER and give the necessary SUPPORT along the journey|
+|Required for MaaS|No|
+|Comments|For planning purposes, e.g., information on kerbs, ramps, lights, displays, linetype and transport operator|
+
+**Part 3: From a Transport Operator perspective**
+|Item|description|
+|---|---|
+|**3.1**||
+|Who|As a TRANSPORT OPERATOR |
+|What|I want to know from when to when (TIME T1 to TIME T2) the USER wants to use my assets|
+|Why|To define if this fits my offer of assets|
+|Required for MaaS|TIME T1(START TIME/DAY)=conditional<br>TIME T2(END TIME/DAY)=conditional|
+|Comments|This is optional, only required in case of usage restrictions of the Transport Operator or to implement the option to book an asset beforehand (long-term).|
+|||
+|**3.2**||
+|Who|As a TRANSPORT OPERATOR |
+|What|I want to know the DESTINATION of the USER|
+|Why|To determine if my assets are suitable or available|
+|Required for MaaS|DESTINATION=conditional|
+|Comments|The destination is not always relevant, but some shared bikes need to be brought back to their specific station or zone or even if a one way trip is possible, to a specific zone or station at destination location|
+|||
+|**3.3**||
+|Who|As a TRANSPORT OPERATOR |
+|What|I want to know if the USER has the right USER COMPETENCE|
+|Why|To determine if the USER is allowed to use my assets|
+|Required for MaaS|USER COMPETENCE=yes<br>Existing API’s <br>Not available/necessary in GBFS, use other MaaS-API specs.|
+|Comments|E.g., the user should have a driving license, correct contact details, a membership etc. This could be a liability issue that needs to be covered with insurance providers.|
+|||
+|**3.4**||
+|Who|As a TRANSPORT OPERATOR |
+|What|I want to know if the USER complies with my USER CONDITIONS before starting a trip|
+|Why|To determine if the USER is allowed to use my assets|
+|Required for MaaS|USER CONDITIONS=yes|
+|Comments|E.g., user is not on a blacklist, registered member|
+|||
+|**3.5**||
+|Who|As a TRANSPORT OPERATOR |
+|What|I want to give a RATING and see other ratings of a USER|
+|Why|To leave my feedback about and determine if USER can use my asset|
+|Required for MaaS|RATING=optional|
+|Comments|A transport operator might want to rate a user or determine if a user is allowed to use an asset based on their rating|
+|||
+|**3.6**||
+|Who|As a TRANSPORT OPERATOR 
+|What|I want to be able to receive USER AUTHENTICATION
+|Why|To confirm the identity of the USER using my asset
+|Required for MaaS|USER AUTHENTICATION=yes
+|Comments|Authentication provides the transport operator with a confirmation of a user’s identity, profile or token.
+|||
+|**3.7**||
+|Who|As a TRANSPORT OPERATOR |
+|What|I want to be able to notify the MaaS provider to CONTACT the USER|
+|Why|In case of problems, emergencies or other issues|
+|Required for MaaS|CONTACT=yes|
+|Comments|A transport operator can give specific support about the asset in case of issues. A direct link between user and transport operator is required, the MaaS Provider can facilitate this link through their service (see also item 2.8).|
+|||
+|**3.8**||
+|Who|As a TRANSPORT OPERATOR|
+|What|I want to be able to CANCEL/MODIFY a transaction or booking|
+|Why|To inform the MAAS PROVIDER about any changes|
+|Required for MaaS|CANCEL=yes<br>MODIFY=yes|
+|Comments|Transport operators need to be able to cancel or modify transactions or bookings in case an asset is unavailable or delayed.|
+
