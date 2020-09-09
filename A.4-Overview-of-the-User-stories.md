@@ -10,7 +10,7 @@ Overview of the User stories used as parameters for the MaaS functionalities app
 |Required for MaaS|Yes = mandatory<br>Conditional = mandatory for some operators<br>Optional = mandatory for no operators|
 |User|Competence = is the user able<br>Conditions = is the user compliant<br>Authentication = confirmation of identity/profile/token|
 
-**Part 1: From a USER perspective **
+**Part 1: From a USER perspective**
 |Item|description|
 |---|---|
 |**1.1**||
@@ -47,42 +47,20 @@ Why|To determine how expensive my trip will be|
 |Why|In case the asset I want to use has a problem/damage/issue|
 |Required for MaaS|REPORT=yes|
 |Comments|Maybe this doesn’t have to be available in an API, but needs to be covered by B2B arrangements. A User want the MaaS Provider to solve any issues, as this is their travel interface. A booking should only be made if an asset has no known technical issues, a transport operator should facilitate this.|
-
-Item	1.6
-Who	As a USER
-What	I want to be able to select an asset based on COMPETENCES of the vehicle
-Why	To fit with the criteria for my trip
-Required for MaaS	COMPETENCES=yes
-Comments	E.g., selection of number of seats, type of vehicle, range, fuel type etc.
-•	Proposals:
-o	No of passengers
-o	Propulsion (e.g., hydrogen)
-o	Vehicle class
-o	Brand
-o	Type
-o	Bicycle type (men, women, tandem)
-o	Steering wheel on left or right
-o	Colour
-o	State of charge (%)
-o	Exclusive yes/no (in case of ridesharing)
-o	Type of access/key
-o	Towing hook
-o	Airconditioning
-o	Cabrio
-o	Child’s seat
-o	Winter tires
-o	Allowed to travel abroad
-o	Pets allowed
-o	Smoking allowed
-o	Underground parking allowed
-o	Easy accessibility to location (lift, escalator) 
-
-Item	1.7
-Who	As a USER
-What	I want to receive SUPPORT during my trip
-Why	In case I want to be guided along my travel, get additional suggestions or need any kind of support.
-Required for MaaS	SUPPORT=yes
-Comments	Added in v0.9
+|||
+|**1.6**||
+|Who	|As a USER|
+|What	|I want to be able to select an asset based on COMPETENCES of the vehicle|
+|Why	|To fit with the criteria for my trip|
+|Required for MaaS|COMPETENCES=yes|
+|Comments|E.g., selection of number of seats, type of vehicle, range, fuel type etc.<br>-Proposals:<br>-No of passengers<br>-Propulsion (e.g., hydrogen)<br>-Vehicle class<br>-Brand<br>-Type<br>-Bicycle type (men, women, tandem)<br>-Steering wheel on left or right<br>-Colour<br>-State of charge (%)<br>-Exclusive yes/no (in case of ridesharing)<br>-Type of access/key<br>-Towing hook<br>-Airconditioning<br>-Cabrio<br>-Child’s seat<br>-Winter tires<br>-Allowed to travel abroad<br>-Pets allowed<br>-Smoking allowed<br>-Underground parking allowed<br>-Easy accessibility to location (lift, escalator)|
+|||
+|**1.7**||
+|Who|As a USER|
+|What|I want to receive SUPPORT during my trip|
+|Why|In case I want to be guided along my travel, get additional suggestions or need any kind of support.|
+|Required for MaaS|SUPPORT=yes|
+|Comments|Added in v0.9|
 
 **Part 2: From a MaaS Provider perspective**
 |Item|description|
