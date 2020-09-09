@@ -1,4 +1,4 @@
-The following additions to GBFS have been proposed by the TOMP-WG to the GBFS community. The acceptance of these suggestions and future phasing is still to be defined. A national GBFS+ standard can be implemented to speed up developments in the Netherlands.
+The following additions to GBFS have been proposed by the TOMP-WG to the GBFS community. The acceptance of these suggestions and future phasing is still to be defined. A national **GBFS+** standard can be implemented to speed up developments in the Netherlands.
 
 **1. Deep links, Add rental_url to free bikes and stations**<br>
 There is already a change-requests (from others) for an extension of the standard, covering exactly our wishes. So we include request #25 in GBFS+, which enables deep links.
