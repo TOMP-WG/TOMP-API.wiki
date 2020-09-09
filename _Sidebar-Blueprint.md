@@ -1,6 +1,6 @@
 ## Blueprint index
 [[Introduction]]<br>
-[[Scope of the TOMP API]]
+[[Scope of the TOMP API]]<br>
 [[Process Flows]]<br>
 [[API Authentication]]<br>
 [[Operational view of the API]]<br>
