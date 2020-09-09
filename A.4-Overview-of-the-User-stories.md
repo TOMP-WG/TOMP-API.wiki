@@ -26,4 +26,62 @@ Overview of the User stories used as parameters for the MaaS functionalities app
 Why|To determine how expensive my trip will be|
 |Required for MaaS|PRICING=yes|
 |Comments||	
+|||
+|**1.3**||
+|Who|As a USER|
+|What|I want to receive a single INVOICE for my entire trip|
+|Why|To simplify my cost overview|
+|Required for MaaS|INVOICE=yes|
+|Comments||
+|||
+|**1.4**||
+|Who|As a USER|
+|What|I want to give a RATING and see other ratings of a transport operator|
+|Why|To leave my feedback or determine if I want to use a certain transport operator|
+|Required for MaaS|RATING=optional|
+|Comments||
+|||
+|**1.5**||
+|Who|As a USER|
+|What|I want to be able to REPORT an issue|
+|Why|In case the asset I want to use has a problem/damage/issue|
+|Required for MaaS|REPORT=yes|
+|Comments|Maybe this doesn’t have to be available in an API, but needs to be covered by B2B arrangements. A User want the MaaS Provider to solve any issues, as this is their travel interface. A booking should only be made if an asset has no known technical issues, a transport operator should facilitate this.|
 
+Item	1.6
+Who	As a USER
+What	I want to be able to select an asset based on COMPETENCES of the vehicle
+Why	To fit with the criteria for my trip
+Required for MaaS	COMPETENCES=yes
+Comments	E.g., selection of number of seats, type of vehicle, range, fuel type etc.
+•	Proposals:
+o	No of passengers
+o	Propulsion (e.g., hydrogen)
+o	Vehicle class
+o	Brand
+o	Type
+o	Bicycle type (men, women, tandem)
+o	Steering wheel on left or right
+o	Colour
+o	State of charge (%)
+o	Exclusive yes/no (in case of ridesharing)
+o	Type of access/key
+o	Towing hook
+o	Airconditioning
+o	Cabrio
+o	Child’s seat
+o	Winter tires
+o	Allowed to travel abroad
+o	Pets allowed
+o	Smoking allowed
+o	Underground parking allowed
+o	Easy accessibility to location (lift, escalator) 
+
+Item	1.7
+Who	As a USER
+What	I want to receive SUPPORT during my trip
+Why	In case I want to be guided along my travel, get additional suggestions or need any kind of support.
+Required for MaaS	SUPPORT=yes
+Comments	Added in v0.9
+
+**Part 2: From a MaaS Provider perspective**
