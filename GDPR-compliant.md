@@ -1,0 +1,18 @@
+In the endpoint /operator/available-assets it's possible to list collections of assets (e.g. per type or per station). It's not necessary to add the real assets in these collections, in most cases reporting the number of available assets per collection will do.
+
+```
+[
+  {
+    "id": "id_x",
+    "nrAvailable": 29,
+    "sharedProperties": {"name": "yellow bikes", "colour": "yellow"}
+  }
+  , 
+  {
+    "id": "id_7",
+    "nrAvailable": 3,
+    "sharedProperties": {"name": "brown bikes", "colour": "brown"}
+  }
+]
+```
+But, if you want to facilitate displaying your assets on a map, you must of course should assets and their location. This is non-GDPR compliant if you use every time the same id or name for the same asset. Therefore you need to assign a new id to this asset after every trip. 
