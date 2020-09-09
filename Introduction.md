@@ -32,7 +32,9 @@ The digital version of the API is available for consultation at [Swaggerhub](htt
 [[Booking]]<br>
 [[Trip Execution]]<br>
 [[Payment blueprint]]<br>
-[[Support]]
+[[Support]]<br>
+[[Reference implementations]]<br>
+[[GBFS+ recommendations]]
 
 ## Blueprint appendices
 [[A.1 List of terms and definitions]]<br>
