@@ -38,4 +38,5 @@ The digital version of the API is available for consultation at [Swaggerhub](htt
 [[A.2 Passenger characteristics dictionary]]<br>
 [[A.3 APIs available on the transportation ecosystem]]<br>
 [[A.4 Overview of the User stories]]<br>
-[[A.5 – Authors, collaborators and stakeholders involved]]
+[[A.5 – Authors, collaborators and stakeholders involved]]<br>
+[[A.6 TOMP API software architects \& developers and collaborators]]
