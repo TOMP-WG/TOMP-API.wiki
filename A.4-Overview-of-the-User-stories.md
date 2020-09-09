@@ -11,16 +11,16 @@ Overview of the User stories used as parameters for the MaaS functionalities app
 |User|Competence = is the user able<br>Conditions = is the user compliant<br>Authentication = confirmation of identity/profile/token|
 
 ****Part 1: From a USER perspective ****
-|Item|1.1|
+|Item|description|
 |---|---|
+|**1.1**||
 |Who|As a USER|
 |What|I want to depart from STARTLOCATION and arrive at DESTINATION|
 |Why|To define from where to where I need mobility services for my trip|
 |Required for MaaS|STARTLOCATION=yes<br>DESTINATION=conditional|
 |Comments|Some transport operators require the asset to be brought back to a specific station or zone. This requires knowledge about the desired destination or trip (single, return, multi-leg).|
-
-|Item|1.2|
-|---|---|
+|||
+|**1.2**||
 |Who|As a USER|
 |What|I want to know the PRICING of my trip|
 Why|To determine how expensive my trip will be|
