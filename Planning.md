@@ -14,7 +14,7 @@ Fig. 5: Operational view of the Registration & Planning modules
 
 
 ## Calls ##
-### Init ###
+
 The planning phase is quite simple with respect to the API: the Transport Operators (TO's or TSP's) can be asked what assets they have available. This can be done using a request with fields like: from location, to location, timestamp to start, timestamp to end, the amount of travellers and their (dis)abilities.
 
 The TO should return the available asset types and per asset type the physical assets (if applicable).
