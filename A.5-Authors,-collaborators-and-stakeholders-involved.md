@@ -10,7 +10,7 @@ Jef Heyse – Radiuz<br>
 Jens Kjærby Frandsen – Donkey Republic
 Kushagra Sharma – Radiuz
 Marijn Roverts – PON<br>
-Martijn van der Linder - <br/>
+Martijn van der Linden - Mobiliteitsfabriek<br/>
 Mitchel Smedts – Roolit
 Perry Kruin – Emotion<br>
 Peter van Brakel – 9292<br>
