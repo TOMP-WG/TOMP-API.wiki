@@ -7,11 +7,11 @@ Eddy Borremans – Nazza<br>
 Edwin van den Belt – DAT.Mobility<br>
 J. Roberto Reyes García – University of Twente<br>
 Jef Heyse – Radiuz<br>
-Jens Kjærby Frandsen – Donkey Republic
-Kushagra Sharma – Radiuz
+Jens Kjærby Frandsen – Donkey Republic<br>
+Kushagra Sharma – Radiuz<br>
 Marijn Roverts – PON<br>
 Martijn van der Linden - Mobiliteitsfabriek<br/>
-Mitchel Smedts – Roolit
+Mitchel Smedts – Roolit<br>
 Perry Kruin – Emotion<br>
 Peter van Brakel – 9292<br>
 Pim van der Toolen – TURNN<br>
