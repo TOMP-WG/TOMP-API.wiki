@@ -10,7 +10,6 @@
 [[Payment blueprint]]<br>
 [[Support]]<br>
 [[Reference implementations]]<br>
-[[GBFS+ recommendations]]<br>
 [[Technical Specifications]]<br>
 [[To-do’s and risks]]
 
