@@ -1,1 +1,1 @@
-Self-description process description.
+Self-description process explanation. -> Bon & Edwin.
