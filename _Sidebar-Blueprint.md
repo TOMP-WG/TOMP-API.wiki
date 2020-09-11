@@ -4,7 +4,8 @@
 [[Process Flows]]<br>
 > [[API Authentication]]<br>
 > [[Operational view of the API]]<br>
-> [[Privacy, Registration and Planning]]]<br>
+> [[Privacy & Registration]]<br>
+> [[Planning]]<br>
 > [[Booking]]<br>
 > [[Trip Execution]]<br>
 > [[Payment blueprint]]<br>
