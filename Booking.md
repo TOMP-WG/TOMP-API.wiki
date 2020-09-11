@@ -24,7 +24,7 @@ Table 3. Transition states of the Booking process
 |Additional States|C|Cancelled|	If the asset confirmation is cancelled by the MP (which could also happen upon request from the User), the Booking State changes to **CANCELLED**, and the corresponding terms and conditions for cancellations between TOs and MPs apply. If the asset confirmation is cancelled by the TO (in case of a broken-down vehicle, late return etc.), the booking state changes to **CANCELLED**, and the corresponding terms and conditions for cancellations between TOs and MPs apply.|
 |	|CC|Conditional-Confirmed|Optional booking state for parties acting as a _“broker”_ between TOs and MPs. This state supports a postponed commitment by the broker (which would act as a TO) and originated by its sub-TOs. The **CONDITIONAL-CONFIRMED** state can be set by the TO to inform that a reservation it’s not yet completely confirmed. Whenever the subcontractor confirms, the booking state will change to CONFIRMED. The **CONDITIONAL-CONFIRMED** stated is also limited by a time-to-postponed-commitment, if the time has expired, the booking state will become EXPIRED.|
 
-# Flows #
+# Booking transactions #
 In a transactional way we have to book all the legs/assets in the booking phase. <br>
 The first step is that the end user will select a route to take. The MP will have to post a call to the 
 ​/bookings-options end point to let the TO's know that this he's intending to book this asset for the requested leg.
