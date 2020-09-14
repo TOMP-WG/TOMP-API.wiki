@@ -2,12 +2,12 @@ This section shows examples of parties and transport operators that have adopted
 
 ### Working on implementation and/or realization:
 
-[Logo's of TOMP partners](https://github.com/TOMP-WG/website/blob/master/wiki/images/blueprint_cooperating.png?raw=true)
+![Logo's of TOMP partners](https://github.com/TOMP-WG/website/blob/master/wiki/images/blueprint_cooperating.png?raw=true)
 
 ### Implemented by 
 
-[Logo's of TOMP implementors](https://github.com/TOMP-WG/website/blob/master/wiki/images/blueprint_implementing.png?raw=true)
+![Logo's of TOMP implementors](https://github.com/TOMP-WG/website/blob/master/wiki/images/blueprint_implementing.png?raw=true)
 
 ### Powered by 
 
-[TOMP logo](https://github.com/TOMP-WG/website/blob/master/wiki/images/TOMP%20WG%20grey.png?raw=true)
+![TOMP logo](https://github.com/TOMP-WG/website/blob/master/wiki/images/TOMP%20WG%20grey.png?raw=true)
