@@ -19,14 +19,13 @@ Table 3. Transition states of the Booking process
 |	|Confirmed|	If a User confirms the selection of a given option, the asset (or asset type) is requested from the MP to the TO and the Booking State changes to either CONFIRMED (in case the “authentication” and payment conditions are met) or to REJECTED (in case the “authentication” and/or “payment” conditions haven’t been met).|
 |	|Rejected|	|
 |Trip Execution|Started|Once the confirmed asset is in use, the Booking State is changed to **STARTED**.|
-|	|Paused|If a User wants to pause a ride (fe. park a bike) the Booking Stage can be changed to **PAUSED**.|
 |	|Finished|Once the asset is returned, the leg is considered completed and the booking state is changed to **FINISHED**.|
 |Additional States|Cancelled|	If the asset confirmation is cancelled by the MP (which could also happen upon request from the User), the Booking State changes to **CANCELLED**, and the corresponding terms and conditions for cancellations between TOs and MPs apply. If the asset confirmation is cancelled by the TO (in case of a broken-down vehicle, late return etc.), the booking state changes to **CANCELLED**, and the corresponding terms and conditions for cancellations between TOs and MPs apply.|
 |	|Conditional-Confirmed|Optional booking state for parties acting as a _“broker”_ between TOs and MPs. This state supports a postponed commitment by the broker (which would act as a TO) and originated by its sub-TOs. The **CONDITIONAL-CONFIRMED** state can be set by the TO to inform that a reservation it’s not yet completely confirmed. Whenever the subcontractor confirms, the booking state will change to CONFIRMED. The **CONDITIONAL-CONFIRMED** stated is also limited by a time-to-postponed-commitment, if the time has expired, the booking state will become EXPIRED.|
 
-# Booking transactions
+# Booking operations
 
-![STD Booking](https://user-images.githubusercontent.com/10400054/65247421-a9f62d80-daf0-11e9-966d-9a78add67a65.png)
+![STD Booking](https://github.com/TOMP-WG/website/blob/master/wiki/images/bookingphase_states.png)
 
 The first step in making a booking is for the MP to post a call to the _​/bookings-options_ end point to let the TO's know that this he's intending to book this asset for the requested leg.
 
