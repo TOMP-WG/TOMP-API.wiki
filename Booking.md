@@ -118,4 +118,6 @@ During the planning phase the TO can send a 'conditionPostponedCommit'. The MP s
 
 ### Booking module overview 
 ![Operational view of booking module](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki%20_F6_Booking_module.jpg)
-Fig. 6: Operational view of the Booking module
+_Fig. 6: Operational view of the Booking module_
+
+<< [[ Planning ]]  -  [[ Trip Execution ]] >>
