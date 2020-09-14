@@ -26,4 +26,6 @@ Trip Execution states
 |U|Issue|An issue has arisen during the trip execution, reported by the user through the MP to the TO.|
 
 ![Trip Execution](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F7_Trip%20Execution.png)
-Fig. 7: Operational view of the Trip Execution module
+_Fig. 7: Operational view of the Trip Execution module_
+
+<< [[ Booking ]]  -  [[ Payment blueprint ]] >>
