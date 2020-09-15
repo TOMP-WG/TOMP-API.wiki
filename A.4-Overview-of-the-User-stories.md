@@ -1,4 +1,5 @@
-Overview of the User stories used as parameters for the MaaS functionalities applicable to the TOMP API
+To facilitate the definition of parameters and values that are required for full interoperability in MaaS, user stories have been defined from three different perspectives: the User, Transport Operator (TO) and MaaS Provider (MP).
+By using these three perspectives, the chances are increased that all necessary functionalities for MaaS are taken into account. These functionalities can then be related to the necessary interface specifications between the TO and MP. This document does not set up any requirements for the human-machine-interface (HMI) between Users and MPs.
 
 **Definitions within the User Stories**
 |Definition|Meaning|
