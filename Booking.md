@@ -25,7 +25,7 @@ Table 3. Transition states of the Booking process
 
 # Booking operations
 
-![STD Booking](https://github.com/TOMP-WG/website/blob/master/wiki/images/bookingphase_states.png)
+![STD Booking](https://github.com/TOMP-WG/website/blob/master/wiki/images/bookingphase-states.png)
 
 The first step in making a booking is for the MP to post a call to the _​/bookings-options_ end point to let the TO's know that this he's intending to book this asset for the requested leg.
 
