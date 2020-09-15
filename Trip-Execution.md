@@ -8,7 +8,7 @@ Table 4. Functions between the MaaS Provider and Transport Operators within the 
 |Trip Execution|Monitor trip <> monitor use of asset|2.7|POST /legs/{id}/progress|
 |Trip Execution|Forward exit request > grant / reject exit|2.6|PUT /legs/{id}/events - FINISH|
 |Trip Execution|Generate Trip Summary > Provide Leg Summary|1.3|GET /legs/{id}|
-|Trip Execution|Manage Review / Feedback <> Review / Feedback with respect to user|1.4; 2.8; 3.5|POST /bookings/{id}/notifications|
+|Trip Execution|Manage Review / Feedback <> Review / Feedback with respect to user|1.4; 2.8; 3.5|POST /bookings/{id}/notifications (TO can post this)|
 |Trip Execution|Trip support (optional)	|2.8; 3.7	|POST /support|
 
 In addition, Table 5 describes the transition states that take place during the Trip Execution process. All these states are helpful to understand the steps and actions within the process of executing a trip. The Trip Execution states are also indicated in the operational flow presented in **Fig. 7.**
