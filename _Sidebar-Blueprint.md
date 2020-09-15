@@ -12,7 +12,6 @@
 -[[Payment blueprint]]<br/>
 -[[Support]]<br/>
 [[Meta-Information]]<br/>
-[[Self-describing-endpoint]]<br/>
 [[Reference implementations]]<br/>
 [[Technical Specifications]]<br/>
 [[To-do’s and risks]]
