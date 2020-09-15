@@ -1,8 +1,6 @@
-Self-description process explanation. -> Bon & Edwin.
+The TOMP API contains a self-describing endpoint (/operator/meta). This endpoint contains information about the endpoints that are implemented and series of ‘process identifiers’, describing how the process flow around these endpoints should be. Alternatives like HATEOAS don’t cover the required functionality. These [Process Identifiers](https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers) are described on Github, in the Wiki.
 
-Huh? What do you mean, self-describing? 
-The TOMP API is already an API, it should specify exactly the interface between TO (Transport Operators) and MP (MaaS Provider)? Ah. Yes. But it the technical swagger file, describing the API, contains the complete superset of all interface methods. Not every method is needed for each TO and/or MP. That’s one reason why the self-describing endpoint /operators/meta is needed.
+For example, in the planning module, there is the process identifier ‘ASSET_BASED’, telling that the TO provides nearby assets to end users in the near future. It supports the scenario pick-up-and-go. The MP cannot reserve assets from this TO as long they don’t provide ‘PLANNING_BASED’ as well.
 
-The other reason is that TOs are quite different. One TO (e.g. like bike operators) want you – as MP – to do a Bluetooth scan to find their assets, other TOs require an instant planning-booking and opening the lock, some provide access codes on PDF, others require deep links. There are a lot of varieties in the spectrum of TOs. We can make the interface really interoperable by using process identifiers (‘care labels’), telling how the TO wants to be treated.
-
-Summarizing, to establish a real interoperable eco system, we need this ability: the self-describing interface. First to specify what the TO has implemented (the subset of methods) and secondly, how the TO wants to be handled.
+But in combination with ‘ASSET_BASED’, the MP must supply a reference to the asset. When the TO requires the identifier ‘QR_SCAN’, the reference to the asset can be gained by the MP using a QR scan.
+There are a quite a few process identifiers, making it possible to describe the process of the TO. The list of process identifiers on Github is leading, but new identifiers will be introduced in the future, together with new releases of the swagger file. 
