@@ -3,14 +3,13 @@ The Trip Execution module offers all functionalities for the User during the tri
 Table 4. Functions between the MaaS Provider and Transport Operators within the Trip Execution process
 |Category|Function|User Story<br>(See Appendix A.4)|Reference|
 |---|---|---|---|
-|Trip Execution|Forward location request > provide location|	1.1; 2.1|Asset availability and competences > free_asset_status [from GBFS]|
-|||New proposal: GET/legs/{id}/progress |
-|Trip Execution|Forward access request > grant / reject access 	|2.6; 3.6|	New proposal: PUT/legs/{id}/events|
-|Trip Execution|Monitor trip <> monitor use of asset|2.7|New proposal: POST/legs/{id}/progress|
-|Trip Execution|Forward exit request > grant / reject exit|2.6|New proposal: PUT/legs/{id}/events|
-|Trip Execution|Generate Trip Summary > Provide Leg Summary|1.3|New proposal: GET/legs/{id}|
-|Trip Execution|Manage Review / Feedback <> Review / Feedback with respect to user|1.4; 2.8; 3.5|New proposal: POST/bookings/{id}/notifications|
-|Trip Execution|Trip support (optional)	|2.8; 3.7	|New proposal: POST/bookings/{id}/notifications|
+|Trip Execution|Forward location request > provide location|	1.1; 2.1|Asset availability and competences >  GET /legs/{id}/progress|
+|Trip Execution|Forward access request > grant / reject access 	|2.6; 3.6|PUT /legs/{id}/events - PREPARE and SET_IN_USE|
+|Trip Execution|Monitor trip <> monitor use of asset|2.7|POST /legs/{id}/progress|
+|Trip Execution|Forward exit request > grant / reject exit|2.6|PUT /legs/{id}/events - FINISH|
+|Trip Execution|Generate Trip Summary > Provide Leg Summary|1.3|GET /legs/{id}|
+|Trip Execution|Manage Review / Feedback <> Review / Feedback with respect to user|1.4; 2.8; 3.5|POST /bookings/{id}/notifications|
+|Trip Execution|Trip support (optional)	|2.8; 3.7	|POST /support|
 
 In addition, Table 5 describes the transition states that take place during the Trip Execution process. All these states are helpful to understand the steps and actions within the process of executing a trip. The Trip Execution states are also indicated in the operational flow presented in **Fig. 7.**
 
