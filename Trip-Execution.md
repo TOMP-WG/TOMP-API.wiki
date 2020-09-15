@@ -17,7 +17,7 @@ Table 5. Transition states of the Trip Execution process
 Trip Execution states
 |#|State|Description|
 |---|---|---|
-|1|Preparing|	When an asset is not being used yet by the user, but is being prepared (e.g., a taxi is coming towards the user, or a rental car is being cleaned before start of the rental).|
+|1|Preparing|	When an asset is not being used yet by the user, but is being prepared (e.g., a taxi is coming towards the user, or a rental car is being cleaned before start of the rental). Also often used to request access information.|
 |2|In use|The user has started to use the asset. This can be acknowledged or confirmed either by the TO or MP, depending on the type of asset.|
 |3|Paused|	If possible, an asset that is in use can be paused in order to apply a lower rate (e.g., when parked). |
 |4|Finishing|	When the asset is no longer being used by the user, but the Trip execution is not yet finished (e.g., during verification of damages, cleaning of asset, payment check). At this time the user could have continued with another leg of their trip.|
