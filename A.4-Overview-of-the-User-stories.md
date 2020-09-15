@@ -17,8 +17,9 @@ By using these three perspectives, the chances are increased that all necessary 
 
 ## Part 1: From a USER perspective
 
-| Item | 1.1 |
+| **Definition** | **Meaning** |
 | --- | --- |
+| Item | 1.1 |
 | Who | As a USER |
 | What | I want to depart from STARTLOCATION and arrive at DESTINATION |
 | Why | To define from where to where I need mobility services for my trip |
@@ -97,6 +98,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | Comments | Added in v0.9 |
 
 ## Part 2: From a MaaS Provider perspective
+| **Definition** | **Meaning** |
 | --- | --- |
 | Item | 2.1 |
 | Who | As a MAAS PROVIDER |
@@ -187,6 +189,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | Comments | For planning purposes, e.g., information on kerbs, ramps, lights, displays, linetype and transport operator |
 
 ## Part 3: From a Transport Operator perspective
+| **Definition** | **Meaning** |
 | --- | --- |
 | Item | 3.1 |
 | Who | As a TRANSPORT OPERATOR |
