@@ -17,7 +17,7 @@ Table 3. Transition states of the Booking process
 |	|Released|If a User decides to go for other options than the one(s) narrowed down, the PENDING state can be cancelled by the MP. The Booking State is changed to **RELEASED**. This frees up the asset for other Users.|
 |	|Expired|	If the expiry time for the PENDING state is reached (as defined in the time-to-live in the availability confirmation), because the User has not (yet) made a selection, the booking state changes to **EXPIRED** and the corresponding asset(s) are no longer 'frozen' for the specific request and the asset is released for other Users.|
 |	|Confirmed|	If a User confirms the selection of a given option, the asset (or asset type) is requested from the MP to the TO and the Booking State changes to either CONFIRMED (in case the “authentication” and payment conditions are met) or to REJECTED (in case the “authentication” and/or “payment” conditions haven’t been met).|
-|	|Rejected|Not implemented in scheme	|
+|	|Rejected|The conditions for a booking have not been met and the TO rejects the booking that has allready been committed. Only valid when bookings were returned in a conditional_confirmed state, see scheme below.	|
 |Trip Execution|Started|Once the confirmed asset is in use, the Booking State is changed to **STARTED**.|
 |	|Finished|Once the asset is returned, the leg is considered completed and the booking state is changed to **FINISHED**.|
 |Additional States|Cancelled|	If the asset confirmation is cancelled by the MP (which could also happen upon request from the User), the Booking State changes to **CANCELLED**, and the corresponding terms and conditions for cancellations between TOs and MPs apply. If the asset confirmation is cancelled by the TO (in case of a broken-down vehicle, late return etc.), the booking state changes to **CANCELLED**, and the corresponding terms and conditions for cancellations between TOs and MPs apply.|
@@ -110,9 +110,9 @@ So, the route is booked, the user can be informed everything is OK. The trip can
 In case the user is changing her/his mind, the booking can be cancelled by sending a cancel-event to https://exampleTO.com/bookings/{id}/events/. 
 
 ## Postponed commit
-During the planning phase the TO can send a '[conditionPostponedCommit](https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/0.9.0#/conditionPostponedCommit)'. The MP should keep this in mind, the process flow of these legs is quite different. The returned booked leg is in state 'CONDITIONAL_CONFIRMED' and will later on be committed or denied, using the /booking/{id}/events endpoint.
+During the planning phase the TO can send a '[conditionPostponedCommit](https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/0.9.0#/conditionPostponedCommit)'. The MP should keep this in mind as the process flow of these legs is quite different. The returned booked leg is in state 'CONDITIONAL_CONFIRMED' and will later on be committed or cancelled, using the /booking/{id}/events endpoint, when the conditions for the leg have either been met or are rejected.
 
-![With postponed commit](https://user-images.githubusercontent.com/10400054/71815358-7deec000-307f-11ea-9cfd-2dbd4fa4d8c8.png)
+![With postponed commit](https://github.com/TOMP-WG/website/blob/master/wiki/images/bookingphase-postponed.png)
 
 
 ### Booking module overview 
