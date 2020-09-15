@@ -6,6 +6,7 @@ By using these three perspectives, the chances are increased that all necessary 
 ## Definitions within the User Stories
 
 | **Definition** | **Meaning** |
+| --- | --- |
 | API | Application Programming Interface, using REST-APIs as architectural style |
 | User | Customer wanting to make a journey |
 | Maas Provider | Provider of travel advice, information, booking and invoicing |
@@ -15,7 +16,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | User | Competence = is the user ableConditions = is the user compliantAuthentication = confirmation of identity/profile/token |
 
 ## Part 1: From a USER perspective
-
+| --- | --- |
 | Item | 1.1 |
 | Who | As a USER |
 | What | I want to depart from STARTLOCATION and arrive at DESTINATION |
@@ -84,8 +85,7 @@ By using these three perspectives, the chances are increased that all necessary 
   - Pets allowed
   - Smoking allowed
   - Underground parking allowed
-  - Easy accessibility to location (lift, escalator)
- |
+  - Easy accessibility to location (lift, escalator)|
 |||
 | Item | 1.7 |
 | Who | As a USER |
@@ -96,6 +96,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | Comments | Added in v0.9 |
 
 ## Part 2: From a MaaS Provider perspective
+| --- | --- |
 | Item | 2.1 |
 | Who | As a MAAS PROVIDER |
 | What | I want to know which travel means are available around STARTLOCATION which allow to reach DESTINATION |
@@ -118,7 +119,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | Why | To define the travel options to the USER |
 | Required for MaaS | ACCEPTABLE DISTANCE=optionalLOCATION X=optional |
 | Existing API description | GBFS+ |
-| Comments | A user can have a preference for maximum distance he/she wants to walk to reach a bicycle. Proposed standard value = 500 meters |
+| Comments | A user can have a preference for maximum distance he/she wants to walk to reach a bicycle. Proposed standard value = 500 meters|
 |||
 | Item | 2.4 |
 | Who | As a MAAS PROVIDER |
@@ -134,7 +135,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | Why | To book an asset beforehand |
 | Required for MaaS | BOOKING=conditional |
 | Existing API description | MaaS-API |
-| Comments | This could also be done without a USER requesting a booking. In this case the booking risk lies with the MAAS PROVIDER instead of the TRANSPORT OPERATOR. In this case, the TO&#39;s own clients might not have access to the assets if the MP books everything in advance. |
+| Comments | This could also be done without a USER requesting a booking. In this case the booking risk lies with the MAAS PROVIDER instead of the TRANSPORT OPERATOR. In this case, the TO&#39;s own clients might not have access to the assets if the MP books everything in advance.|
 |||
 | Item | 2.6 |
 | Who | As a MAAS PROVIDER |
@@ -185,7 +186,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | Comments | For planning purposes, e.g., information on kerbs, ramps, lights, displays, linetype and transport operator |
 
 ## Part 3: From a Transport Operator perspective
-
+| --- | --- |
 | Item | 3.1 |
 | Who | As a TRANSPORT OPERATOR |
 | What | I want to know from when to when (TIME T1 to TIME T2) the USERwants to use my assets |
