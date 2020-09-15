@@ -1,19 +1,20 @@
 ## Blueprint index
-[[Introduction]]<br>
-[[Scope of the TOMP API]]<br>
+[[Introduction]]<br/>
+[[Scope of the TOMP API]]<br/>
 [[User stories]]<br/>
-[[Process Flows]]<br>
--[[API Authentication]]<br>
--[[Operational view of the API]]<br>
--[[Privacy and Registration]]<br>
--[[Planning]]<br>
--[[Booking]]<br>
--[[Trip Execution]]<br>
--[[Payment blueprint]]<br>
--[[Support]]<br>
+[[Process Flows]]<br/>
+-[[API Authentication]]<br/>
+-[[Operational view of the API]]<br/>
+-[[Privacy and Registration]]<br/>
+-[[Planning]]<br/>
+-[[Booking]]<br/>
+-[[Trip Execution]]<br/>
+-[[Payment blueprint]]<br/>
+-[[Support]]<br/>
 [[Meta-Information]]<br/>
-[[Reference implementations]]<br>
-[[Technical Specifications]]<br>
+[[Self-describing-endpoint]]<br/>
+[[Reference implementations]]<br/>
+[[Technical Specifications]]<br/>
 [[To-do’s and risks]]
 
 ## Blueprint appendices
