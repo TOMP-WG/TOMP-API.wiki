@@ -65,30 +65,8 @@ By using these three perspectives, the chances are increased that all necessary 
 | Why | To fit with the criteria for my trip |
 | Required for MaaS | COMPETENCES=yes |
 | Existing API description | GBFS+ |
-| Comments | E.g., selection of number of seats, type of vehicle, range, fuel type etc. 
-- Proposals:
-  - No of passengers
-  - Propulsion (e.g., hydrogen)
-  - Vehicle class
-  - Brand
-  - Type
-  - Bicycle type (men, women, tandem)
-  - Steering wheel on left or right
-  - Colour
-  - State of charge (%)
-  - Exclusive yes/no (in case of ridesharing)
-  - Type of access/key
-  - Towing hook
-  - Airconditioning
-  - Cabrio
-  - Child&#39;s seat
-  - Winter tires
-  - Allowed to travel abroad
-  - Pets allowed
-  - Smoking allowed
-  - Underground parking allowed
-  - Easy accessibility to location (lift, escalator)|
-|||
+| Comments | E.g., selection of number of seats, type of vehicle, range, fuel type etc. <br>- Proposals: <br>  - No of passengers <br>  - Propulsion (e.g., hydrogen) <br>  - Vehicle class <br>  - Brand <br>  - Type <br>  - Bicycle type (men, women, tandem) <br>  - Steering wheel on left or right <br>  - Colour <br>  - State of charge (%) <br>  - Exclusive yes/no (in case of ridesharing) <br>  - Type of access/key <br>  - Towing hook <br>  - Airconditioning <br>  - Cabrio <br>  - Child&#39;s seat <br>  - Winter tires <br>  - Allowed to travel abroad <br>  - Pets allowed <br>  - Smoking allowed <br>  - Underground parking allowed <br>  - Easy accessibility to location (lift, escalator)|
+| | |
 | Item | 1.7 |
 | Who | As a USER |
 | What | I want to receive SUPPORT during my trip |
