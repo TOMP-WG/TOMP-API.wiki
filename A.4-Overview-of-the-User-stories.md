@@ -20,7 +20,7 @@ By using these three perspectives, the chances are increased that all necessary 
 |Why|To define from where to where I need mobility services for my trip|
 |Required for MaaS|STARTLOCATION=yes<br>DESTINATION=conditional|
 |Comments|Some transport operators require the asset to be brought back to a specific station or zone. This requires knowledge about the desired destination or trip (single, return, multi-leg).|
-
+|||
 |**1.2**||
 |Who|As a USER|
 |What|I want to know the PRICING of my trip|
