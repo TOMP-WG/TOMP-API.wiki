@@ -16,8 +16,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | User | Competence = is the user ableConditions = is the user compliantAuthentication = confirmation of identity/profile/token |
 
 ## Part 1: From a USER perspective
-| --- | --- |
+
 | Item | 1.1 |
+| --- | --- |
 | Who | As a USER |
 | What | I want to depart from STARTLOCATION and arrive at DESTINATION |
 | Why | To define from where to where I need mobility services for my trip |
