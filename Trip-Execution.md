@@ -3,7 +3,7 @@ The Trip Execution module offers all functionalities for the User during the tri
 Table 4. Functions between the MaaS Provider and Transport Operators within the Trip Execution process
 |Category|Function|User Story<br>(See Appendix A.4)|Reference|
 |---|---|---|---|
-|Trip Execution|Forward location request > provide location|	1.1; 2.1|Asset availability and competences >  GET /legs/{id}/progress|
+|Trip Execution|Forward location request > provide location|	1.1; 2.1|Asset availability and competences >  GET /legs/{id}/available-assets|
 |Trip Execution|Forward access request > grant / reject access 	|2.6; 3.6|PUT /legs/{id}/events - PREPARE and SET_IN_USE|
 |Trip Execution|Monitor trip <> monitor use of asset|2.7|POST /legs/{id}/progress|
 |Trip Execution|Forward exit request > grant / reject exit|2.6|PUT /legs/{id}/events - FINISH|
