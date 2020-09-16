@@ -1,7 +1,8 @@
 
 # Technical Specifications
 
-The technical working group suggests to implement this interface using REST-APIs. Other quality specifications are:
+The technical working group suggests implementing this interface using REST-APIs.  
+Other quality specifications are:
 
 |Criteria|Value|
 |---|---|
