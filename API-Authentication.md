@@ -1,10 +1,12 @@
+# API Authentication
+
 The TOMP-WG is currently exploring different forms of authentication, the final standard has **not** been decided yet.
 
 Fig. 3 below shows that the API features authentication for each call to allow secure communication and exchange of information between MPs and TOs.
 
 
 ![Authentication](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F3_API_calls_authentication.png)
-Fig. 3: API calls and authentication
+_Fig. 3: API calls and authentication_
 
 MaaS Provider authentication and authorization should take place following the process below:
 * Authorization code – The most common flow, mostly used for server-side and mobile web applications. This flow is similar to how users sign up into a web application using their Facebook or Google account.
