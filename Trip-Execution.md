@@ -4,7 +4,7 @@
 The Trip Execution module offers all functionalities for the User during the trip. This includes breakdown into different legs, access to the asset, ending a leg and monitoring a trip. When all legs are concluded, summaries of the specific legs are exchanged to offer the User a complete overview of the executed trip. Table 4 presents the functions between the MPs and TOs within this process, which relate to the User stories presented earlier in §4.
 
 _Table 4. Functions between the MaaS Provider and Transport Operators within the Trip Execution process_
-|Function|User Story<br>(See Appendix A.4)|Reference|
+|Function|User Story  (See Appendix A.4)|Reference|
 |---|---|---|
 |Forward location request > provide location|	1.1; 2.1|Asset availability and competences >  GET /legs/{id}/available-assets|
 |Forward access request > grant / reject access 	|2.6; 3.6|PUT /legs/{id}/events - PREPARE and SET_IN_USE|
