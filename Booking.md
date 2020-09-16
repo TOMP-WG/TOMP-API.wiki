@@ -115,7 +115,7 @@ In case the user is changing her/his mind, the booking can be cancelled by sendi
 ## Postponed commit
 During the planning phase the TO can send a '[conditionPostponedCommit](https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/0.9.0#/conditionPostponedCommit)'. The MP should keep this in mind as the process flow of these legs is quite different. The returned booked leg is in state 'CONDITIONAL_CONFIRMED' and will later on be committed or cancelled, using the /booking/{id}/events endpoint, when the conditions for the leg have either been met or are rejected.
 
-![With postponed commit](https://github.com/TOMP-WG/website/blob/master/wiki/images/bookingphase-postponed.png)
+![With postponed commit](https://github.com/TOMP-WG/website/blob/master/wiki/images/bookingphase-postponed.png?raw=true)
 
 
 ### Booking module overview 
