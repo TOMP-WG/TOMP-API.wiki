@@ -25,7 +25,7 @@ https://github.com/efel85/TOMP-API/blob/master/documents/Woordenboek%20Reizigers
 ||HV-02|Belt - extension|
 ||HV-03|Seat - booster seat|
 ||HV-04|Seat - child seat category 1|
-|Additional requirement - transport|AV-01|Transportation – individual|
+|Additional requirement  - transport|AV-01|Transportation – individual|
 ||AV-02|Transportation - in (wheelchair) bus|
 ||AV-03|Transportation - last in / first out|
 ||AV-04|Transport – if passenger car, then in the front|
@@ -40,7 +40,7 @@ https://github.com/efel85/TOMP-API/blob/master/documents/Woordenboek%20Reizigers
 ||AB-02|Guidance - door-to-door|
 ||AB-03|Counselling - necessary / medical counsellor|
 ||AB-04|Guidance - variable companion
-|Additional requirement - extra passenger|AER-01|Shared travel – for free|
+|Additional requirement  - extra passenger|AER-01|Shared travel – for free|
 ||AER-02|Shared travel – reduced fee|
 ||AER-03|Housemate|
 |Characteristics|K-01|Characteristic - blind / visually impaired|
