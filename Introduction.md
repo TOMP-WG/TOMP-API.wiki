@@ -1,3 +1,4 @@
+
 # Introduction
 
 With Mobility as a Service (MaaS) travelers can plan, book, execute their trips using any available transport mode and pay for all of them via integrated apps. For MaaS to be successful, transport operators are required to share their transport services and availability of their assets in a digital form. To facilitate MaaS providers and thus enable the deployment of MaaS services, transport operators are also required to standardize the digital form to facilitate access to their information. The TOMP API (Transport Operator to MaaS Provider - Application Programming Interface) is a standardized and technical interface between MaaS providers and transport operators. 
