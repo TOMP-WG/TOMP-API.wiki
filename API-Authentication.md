@@ -5,7 +5,7 @@ The TOMP-WG is currently exploring different forms of authentication, the final 
 Fig. 3 below shows that the API features authentication for each call to allow secure communication and exchange of information between MPs and TOs.
 
 
-![Authentication](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F3_API_calls_authentication.png)
+![Authentication](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F3_API_calls_authentication.png?raw=true)
 _Fig. 3: API calls and authentication_
 
 MaaS Provider authentication and authorization should take place following the process below:
