@@ -1,3 +1,6 @@
+
+# Trip Execution
+
 The Trip Execution module offers all functionalities for the User during the trip. This includes breakdown into different legs, access to the asset, ending a leg and monitoring a trip. When all legs are concluded, summaries of the specific legs are exchanged to offer the User a complete overview of the executed trip. Table 4 presents the functions between the MPs and TOs within this process, which relate to the User stories presented earlier in §4.
 
 Table 4. Functions between the MaaS Provider and Transport Operators within the Trip Execution process
@@ -24,7 +27,7 @@ Trip Execution states
 |5|Finished|The asset has been returned and the trip/leg is confirmed to be finished.|
 |U|Issue|An issue has arisen during the trip execution, reported by the user through the MP to the TO.|
 
-![Trip Execution](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F7_Trip%20Execution.png)
+![Trip Execution](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F7_Trip%20Execution.png?raw=true)
 _Fig. 7: Operational view of the Trip Execution module_
 
 << [[ Booking ]]  -  [[ Payment blueprint ]] >>
