@@ -23,6 +23,8 @@ Ross Curzon-Butler – Cargoroo<br/>
 Ruud Mollema – Ministry of IenW<br/>
 Sonila Metushi – MaaS-Lab, a KNV initiatief<br/>
 Stefan Bollars – Innovactory<br/>
-Stephan Röösli – SBB/Digital Infrastructure for Mobility<br/>
-Steven Pauwels – Roolit<br/>
-Tjalle Groen – Taxistop<br/>
+Stephan Röösli – SBB/Digital Infrastructure for Mobility
+
+Steven Pauwels – Roolit
+
+Tjalle Groen – Taxistop
