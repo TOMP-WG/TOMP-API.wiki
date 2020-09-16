@@ -7,8 +7,8 @@ The scope of the Payment module is limited to the communication between TOs and 
 
 Currently, the payment module supports only reporting and requesting payments. The TO can enlist all the trip costs and ‘other costs’, like fines, extra usages etc. The MP can request the ‘journal items’ to find out how much has to be paid to the TO. In the journal items, there is also a precise description of the executed leg: distance, time etc. All different scenarios (prepaid, postpaid, subscription, deposits, fines, etc) can be implemented with the current setup.
 
-Table 6. Functions between the MPs and TOs within the Payment process
-Functions between MaaS-provider and Transport Operator
+_Table 6. Functions between the MPs and TOs within the Payment process_  
+**Functions between MaaS-provider and Transport Operator**
 
 |Category|Function|User Story<br>(See Appendix A.4)|Reference|
 |---|---|---|---|
@@ -17,14 +17,12 @@ Payment/PostPay|Request / receive payment <> Request / receive payment	|1.2; 1.3
 
 In addition, Table 7 describes the transition states that take place during the Payment process. These states are helpful to understand the steps and actions within the process of making a reservation. The booking states are also indicated in the operational flow presented in Fig. 8.
 
-_Table 7. Transition states of the Payment process_
-Payment states
+_Table 7. Transition states of the Payment process_  
+**Payment states**
 |#|	State|	Description|
 |---|---|---|
-|T|	To invoice|	TO requests payment from MP|
-|I|	Invoiced|	TO has confirmed payment from MP|
+|T|To invoice|TO requests payment from MP|
+|I|Invoiced|TO has confirmed payment from MP|
 
-
-![Payment module](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki%20F8_Payment.png)
-
+![Payment module](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki%20F8_Payment.png)  
 _Fig. 8: Operational view of the Payment module_
