@@ -4,7 +4,7 @@ With Mobility as a Service (MaaS) travelers can plan, book, execute their trips 
 
 Fig. 1 below depicts the concept of having a standard-based Application Programming Interface (API) from Transport Operators (TO) to or from MaaS Providers (MP). It allows all participating companies to communicate about planning, booking, execution, support, general information and payments of multimodal, end user specific trips. Using the TOMP API enhances the interoperability between parties in the MaaS ecosystem.
 
-![Fig. 1: The standard-based API for Transport Operators to/from MaaS providers](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F1_Standards_based_API.png)
+![Fig. 1: The standard-based API for Transport Operators to/from MaaS providers](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F1_Standards_based_API.png?raw=true)
 _Fig. 1: The standard-based API for Transport Operators to/from MaaS providers_
 _(Source: MaaS program of Dutch Ministry of Infrastructure and Water Management)_
 
