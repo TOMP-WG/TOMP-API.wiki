@@ -5,7 +5,7 @@ Together with the eMaaS project team from the University of Twente, process flow
 Functional Blocks
 The TOMP API is composed of 8 functional blocks. Fig. 2 below aims at giving a general overview of the different functional modules within the TOMP API.
 
-![Functional blocks of the TOMP API](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F2_functional_blocks.png)
+![Functional blocks of the TOMP API](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F2%20functional%20blocks.png)
 _Fig. 2: Functional blocks of the TOMP API_
 
 The different functions for the interface between MPs and TOs are described as follows: 
