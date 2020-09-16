@@ -14,12 +14,12 @@
 [[Meta-Information]]<br/>
 [[Reference implementations]]<br/>
 [[Technical Specifications]]<br/>
-[[To-do’s and risks]]
+[[To-dos and risks]]
 
 ## Blueprint appendices
-[[A.1 List of terms and definitions]]<br>
-[[A.2 Passenger characteristics dictionary]]<br>
-[[A.3 APIs available on the transportation ecosystem]]<br>
-[[A.4 Overview of the User stories]]<br>
+[[A1 List of terms and definitions]]<br>
+[[A2 Passenger characteristics dictionary]]<br>
+[[A3 APIs available on the transportation ecosystem]]<br>
+[[A4 Overview of the User stories]]<br>
 [[A5 Authors, Architects, collaborators and stakeholders involved]]<br>
 [[A6 Adoption and Implementation of the TOMP API]]
