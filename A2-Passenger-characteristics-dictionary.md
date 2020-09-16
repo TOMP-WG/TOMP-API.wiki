@@ -1,3 +1,4 @@
+
 # A.2 Passenger characteristics dictionary
 
 This appendix presents the main classification of the corresponding codes for passenger characteristics as defined in the (Dutch) dictionary of passenger characteristics (woordenboek reizigerskenmerken) by the Traffic and Transport Knowledge Platform (CROW-KpVV, 2019). By using these codes, it is possible to clearly establish what are the passengers’ needs to successfully complete a (multi-leg) journey. For a full description of the codes and terms please consult the original source at:
