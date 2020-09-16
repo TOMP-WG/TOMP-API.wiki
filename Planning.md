@@ -1,3 +1,5 @@
+# Planning
+
 Planning forms the exploration phase of a trip, where options are explored by the User through the MP. The MP has an archive of (semi-)static general information which is periodically retrieved from the TO. Thus, the MP can check real-time availability of assets to give different travel options to the User. Table 1 presents the functions between the MP and TOs within the planning process, which relate to the user stories presented earlier in §4 and to available API calls from similar API specifications.
 
 _Table 1. Functions between the MaaS Provider and Transport Operator within the planning process_
