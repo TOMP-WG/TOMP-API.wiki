@@ -3,29 +3,27 @@
 
 In alphabetical order : 
 
-Bon Bakermans – Ministry of Infrastructure and Water Management<br/>
-Brylie Christopher Oxley – MaaS Global<br/>
-Christiaan Rakowski – XXImo<br/>
-Eddy Borremans – Nazza<br/>
-Edwin van den Belt – DAT.Mobility<br/>
-J. Roberto Reyes García – University of Twente<br/>
-Jef Heyse – Radiuz<br/>
-Jens Kjærby Frandsen – Donkey Republic<br/>
-Kushagra Sharma – Radiuz<br/>
-Marijn Roverts – PON<br/>
-Martijn van der Linden - Mobiliteitsfabriek<br/>
-Mitchel Smedts – Roolit<br/>
-Perry Kruin – Emotion<br/>
-Peter van Brakel – 9292<br/>
-Pim van der Toolen – TURNN<br/>
-Rens Wagenbuur – Translink<br/>
-Robert Baart – Trevvel/Paxx<br/>
-Ross Curzon-Butler – Cargoroo<br/>
-Ruud Mollema – Ministry of IenW<br/>
-Sonila Metushi – MaaS-Lab, a KNV initiatief<br/>
-Stefan Bollars – Innovactory<br/>
-Stephan Röösli – SBB/Digital Infrastructure for Mobility
-
-Steven Pauwels – Roolit
-
-Tjalle Groen – Taxistop
+Bon Bakermans – Ministry of Infrastructure and Water Management  
+Brylie Christopher Oxley – MaaS Global  
+Christiaan Rakowski – XXImo  
+Eddy Borremans – Nazza  
+Edwin van den Belt – DAT.Mobility  
+J. Roberto Reyes García – University of Twente  
+Jef Heyse – Radiuz  
+Jens Kjærby Frandsen – Donkey Republic  
+Kushagra Sharma – Radiuz  
+Marijn Roverts – PON  
+Martijn van der Linden - Mobiliteitsfabriek  
+Mitchel Smedts – Roolit  
+Perry Kruin – Emotion  
+Peter van Brakel – 9292  
+Pim van der Toolen – TURNN  
+Rens Wagenbuur – Translink  
+Robert Baart – Trevvel/Paxx  
+Ross Curzon-Butler – Cargoroo  
+Ruud Mollema – Ministry of IenW  
+Sonila Metushi – MaaS-Lab, a KNV initiatief  
+Stefan Bollars – Innovactory  
+Stephan Röösli – SBB/Digital Infrastructure for Mobility  
+Steven Pauwels – Roolit  
+Tjalle Groen – Taxistop  
