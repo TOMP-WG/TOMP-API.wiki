@@ -1,3 +1,6 @@
+
+# Booking
+
 Booking is the phase where the User will commit to a certain travel option offered by the MaaS Provider (MP). This can be a result of the Planning phase, or in case Users know exactly which ticket or booking they want, the result of a new booking request directly. Table 2 presents the functions between MPs and TOs within this process, which relate to the user stories presented earlier in §4 and to available API calls from similar API specifications.
 
 Table 2. Functions between the MaaS Provider and Transport Operator within the booking process
@@ -25,7 +28,7 @@ Table 3. Transition states of the Booking process
 
 # Booking operations
 
-![STD Booking](https://github.com/TOMP-WG/website/blob/master/wiki/images/bookingphase-states.png)
+![STD Booking](https://github.com/TOMP-WG/website/blob/master/wiki/images/bookingphase-states.png?raw=true)
 
 The first step in making a booking is for the MP to post a call to the _​/bookings-options_ end point to let the TO's know that this he's intending to book this asset for the requested leg.
 
