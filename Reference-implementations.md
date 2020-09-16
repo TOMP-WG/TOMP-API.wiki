@@ -10,11 +10,10 @@ To facilitate a quick and smooth implementation, several examples, explanations 
 * [[How do I implement a parking facility (offstreet)]]
 * [[How do I implement a micromobility operator]]
 
-
 As a result, during the past few months several parties (both TOs and MPs) have started to implement the TOMP API. These implementations however, have been in most cases limited in scope and/or adaptations of the intended standard. On the other hand, none of the implementers has encountered major impediments with the implementation of the TOMP API.
 
 To have an overview of the latest implementations, the TOMP Working Group conducted an internal survey to explore the level of implementation among members of the group. A summary of the results of such survey are presented in the table below:
-| | | |
+|What|Type|Amount|
 |---|----|---|
 |Type of implementer|Bike Rental|3|
 ||Car Rental|4|
