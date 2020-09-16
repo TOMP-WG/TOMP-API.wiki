@@ -3,7 +3,7 @@
 
 The Trip Execution module offers all functionalities for the User during the trip. This includes breakdown into different legs, access to the asset, ending a leg and monitoring a trip. When all legs are concluded, summaries of the specific legs are exchanged to offer the User a complete overview of the executed trip. Table 4 presents the functions between the MPs and TOs within this process, which relate to the User stories presented earlier in §4.
 
-Table 4. Functions between the MaaS Provider and Transport Operators within the Trip Execution process
+_Table 4. Functions between the MaaS Provider and Transport Operators within the Trip Execution process_
 |Function|User Story<br>(See Appendix A.4)|Reference|
 |---|---|---|
 |Forward location request > provide location|	1.1; 2.1|Asset availability and competences >  GET /legs/{id}/available-assets|
@@ -16,7 +16,7 @@ Table 4. Functions between the MaaS Provider and Transport Operators within the 
 
 In addition, Table 5 describes the transition states that take place during the Trip Execution process. All these states are helpful to understand the steps and actions within the process of executing a trip. The Trip Execution states are also indicated in the operational flow presented in **Fig. 7.**
 
-Table 5. Transition states of the Trip Execution process
+_Table 5. Transition states of the Trip Execution process_
 Trip Execution states
 |#|State|Description|
 |---|---|---|
@@ -28,6 +28,7 @@ Trip Execution states
 |U|Issue|An issue has arisen during the trip execution, reported by the user through the MP to the TO.|
 
 ![Trip Execution](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F7_Trip%20Execution.png?raw=true)
+
 _Fig. 7: Operational view of the Trip Execution module_
 
 << [[ Booking ]]  -  [[ Payment blueprint ]] >>
