@@ -1,3 +1,6 @@
+
+# Payment blueprint
+
 merge met [[payment]]
 
 The scope of the Payment module is limited to the communication between TOs and MPs concerning settlement and clearing, not about ticketing or the actual payment process. The Payment module offers two alternative payment models that can also be used in conjunction: a prepayment model and a post-payment model. A prepayment model can be used to exchange payment information regarding fares for the legs booked, deposit, subscriptions, etc. A post-payment model can be used to exchange payment information after a trip has been completed regarding fares for the legs travelled, reimbursements, fines, etc. Table 6 presents the functions between MPs and TOs within this process, which relate to the User stories presented earlier in §4.
