@@ -122,4 +122,3 @@ During the planning phase the TO can send a '[conditionPostponedCommit](https://
 For reference only
 ![Operational view of booking module](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki%20_F6_Booking_module.jpg?raw=true)  
 _Fig. 6: Operational view of the Booking module_
-
