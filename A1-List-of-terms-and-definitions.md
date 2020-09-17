@@ -22,6 +22,7 @@ This appendix presents the terms and definitions that served as a reference for 
 |Multi-modal travel|	Travel using more than one travel mode.	||
 |Multimodal access|	A system that meets the needs of bicyclists, pedestrians, transit users, passenger vehicles, and other motor vehicle users. A system providing multimodal access integrates different transportation modes to allow co-existence and easy switching between modes	|California State Bicycle and Pedestrian Plan in Byars et al. (2017)|
 |Multimodal connectivity|The ease with which people can switch between modes on the same trip. For example, pedestrian and bicycling access to transit stops and stations|Byars et. al (2017)|
+|OSLO| Open Standards of Linking Organisations, a Fanders' initiative to enhance the exchange and traceability of data. | Blumauer, A. (2012)|
 |Passenger vehicle|A motor vehicle with at least four wheels, used for the transport of passengers, and comprising no more than eight seats in addition to the driver's seat.	|Organisation Internationale des Constructeurs d'Automobiles (OICA)|
 |Private transportation	|Transport services owned and operated by private entities, such as privately-owned shuttles	|Adapted from Byars, M., Wei, A., & Handy, S. (2017)|
 |Public transportation|	Transport services owned and operated by state, regional, or local public agencies.	|
@@ -43,6 +44,7 @@ This appendix presents the terms and definitions that served as a reference for 
 ### References
 |Reference| Description|Source |
 |---|---|---|
+|Blumauer, A (2012) | Linked Open Data: The Essentials – A quick start guide for decision makers | Retrieved from https://semantic-web.com/2012/01/20/linked-open-data-the-essentials-a-quick-start-guide-for-decision-makers/ | 
 |Byars, M., Wei, A., & Handy, S. (2017)	|Sustainable Transportation Terms: A Glossary | Retrieved from https://itspubs.ucdavis.edu/wp-content/themes/ucdavis/pubs/download_pdf.php?id=2759|
 |EC 1305/2014|COMMISSION REGULATION (EU) No 1305/2014 – Annex II, Glossary|Retrieved from https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32014R1305&from=EN|
 |EC 62/2006|COMMISSION REGULATION (EU) No 1305/2014 – Annex B, Glossary	|Retrieved from https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32006R0062&from=EN|
