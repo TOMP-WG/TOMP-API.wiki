@@ -5,6 +5,7 @@ With Mobility as a Service (MaaS) travellers can plan, book, execute their trips
 
 Figure 1 below depicts the concept of having a standard-based Application Programming Interface (API) from Transport Operators (TO) to or from MaaS Providers (MP). It allows all participating companies to communicate about planning, booking, execution, support, general information and payments of multimodal, end-user specific trips. Using the TOMP-API enhances the interoperability between parties in the MaaS ecosystem.
 
+
 ![Fig. 1: The standard-based API for Transport Operators to/from MaaS providers](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F1_Standards_based_API.png?raw=true)
 _Fig. 1: The standard-based API for Transport Operators to/from MaaS providers_
 _(Source: MaaS program of the Dutch Ministry of Infrastructure and Water Management)_
@@ -17,7 +18,7 @@ In this Blueprint for an API for TOs and MPs (the TOMP-API) we look into the nec
 
 
 ## Who is involved?
-This document has been written to consolidate the work of the Transport Operators and MaaS Providers - Working Group (TOMP-WG). The TOMP-WG is an initiative started in the Netherlands by the _Ministry of Infrastructure and Water Management_ in 2018. The goal of the group is to provide standardised APIs to facilitate the development of the MaaS ecosystem. Since 2020 the TOMP-WG has been moved to become an open-source foundation with an international scope. A list with all collaborators, companies and stakeholders involved in the current design and development of the TOMP-API is provided in the [Appendix](https://github.com/TOMP-WG/TOMP-API/wiki/A5-Authors%2C-Architects%2C-collaborators-and-stakeholders-involved). 
+This document has been written to consolidate the work of the Transport Operators and MaaS Providers - Working Group (TOMP-WG). The TOMP-WG is an initiative started in the Netherlands by the _Ministry of Infrastructure and Water Management_ in 2018. The goal of the group is to provide standardised APIs to facilitate the development of the MaaS ecosystem. TOMP is used as standard for the seven MaaS pilots in The Netherlands.  Since 2020 the TOMP-WG has been moved to become an open-source foundation with an international scope. A list with all collaborators, companies and stakeholders involved in the current design and development of the TOMP-API is provided in the [Appendix](https://github.com/TOMP-WG/TOMP-API/wiki/A5-Authors%2C-Architects%2C-collaborators-and-stakeholders-involved). 
 
 ## What is in this version?
 The first implementations of the TOMP-API took place in the last couple of months which allowed us to improve the API based on the lessons learned. The API is now capable of describing a full MaaS journey. Only minor changes have been added to this Dragonfly version. 
