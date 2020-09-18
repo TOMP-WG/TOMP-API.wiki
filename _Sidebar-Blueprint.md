@@ -3,7 +3,7 @@
 [[Scope of the TOMP API]]<br/>
 [[Process Flows]]<br/>
 -[[API Authentication]]<br/>
--[[Operational view of the API]]<br/>
+-[[Operator Information|Operator Information Module]]<br/>
 -[[Privacy and Registration]]<br/>
 -[[Planning]]<br/>
 -[[Booking]]<br/>
