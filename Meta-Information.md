@@ -7,3 +7,31 @@ For example, in the planning module, there is the process identifier ‘ASSET_BA
 
 But in combination with ‘ASSET_BASED’, the MP must supply a reference to the asset. When the TO requires the identifier ‘QR_SCAN’, the reference to the asset can be gained by the MP using a QR scan.
 There are a quite a few process identifiers, making it possible to describe the process of the TO. The list of process identifiers on Github is leading, but new identifiers will be introduced in the future, together with new releases of the swagger file. 
+
+This is an example response:
+```
+[
+  {
+    "version": "0.9.0",
+    "baseUrl": "https://dummy-bikes.org/",
+    "endpoints": [
+      {"method": "POST","path": "/planning-options/","status": "IMPLEMENTED"},
+      {"method": "POST","path": "/bookings/","status": "IMPLEMENTED"},
+      {"method": "POST","path": "/bookings/{id}/events","status": "IMPLEMENTED"},
+      {"method": "GET","path": "/bookings/{id}","status": "NOT_IMPLEMENTED"},
+      {"method": "PUT","path": "/bookings/{id}","status": "NOT_IMPLEMENTED"},
+      {"method": "GET","path": "/bookings/?state=","status": "NOT_IMPLEMENTED"},
+       .....
+     ],
+    "scenarios": [
+      "POSTPONED_COMMIT"
+    ],
+    "processIdentifiers": {
+      "planning": [ "ASSET_BASED", "QR_SCAN" ],
+      "booking": [ "ACCESS_CODE_DEEPLINK", "ACCESS_CODE_IN_COMMIT_EVENT"],
+      .....
+     ]
+   }
+  }
+]
+```
