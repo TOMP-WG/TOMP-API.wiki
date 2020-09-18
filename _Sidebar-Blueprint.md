@@ -10,7 +10,7 @@
     - [[Trip Execution Module|Trip Execution]]<br/>
     - [[Payment Module|Payment blueprint]]<br/>
     - [[Support Module|Support]]
-[[Meta-Information]]<br/>
+<br/>[[Meta-Information]]<br/>
 [[Reference implementations]]<br/>
 [[Technical Specifications]]<br/>
 [[To-dos and risks]]
