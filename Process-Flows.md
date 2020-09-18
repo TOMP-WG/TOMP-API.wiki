@@ -11,11 +11,11 @@ _Fig. 2: Functional blocks of the TOMP API_
 
 The different functions for the interface between MPs and TOs are described as follows: 
 
-* Operator Information/General Information: Gives static information on the operator according to the General Bikeshare Feed Specification+ (GBFS+) standard.
-* Privacy & Registration: Although the focus of the TOMP API is not on this block because it impacts not only TOs and MPs but the complete MaaS ecosystem, it is included here as a future point for investigation and possible integration in this API.
-* Planning: Gives information about availability, estimated travel time and costs.
-* Booking: Allows reservation of specific assets for a specific place, time and date.
-* Trip Execution: Allows access to the asset(s) and travel during the booked period.
+* [[Operator Information|Operator Information Module]] / General Information: Gives static information on the operator according to the General Bikeshare Feed Specification+ (GBFS+) standard.
+* [[Privacy and Registration]]: Although the focus of the TOMP API is not on this block because it impacts not only TOs and MPs but the complete MaaS ecosystem, it is included here as a future point for investigation and possible integration in this API.
+* [[Planning|Planning]]: Gives information about availability, estimated travel time and costs.
+*  [[Booking|Booking]]: Allows reservation of specific assets for a specific place, time and date.
+* [[Trip Execution Module|Trip Execution]]: Allows access to the asset(s) and travel during the booked period.
 * Payment: Allows settlement between TOs and MPs. Supports different business models (i.e., pay-as-you-go or subscription-based).
 * Support: Assists users in the solution of operational troubles encountered during any part of the process. Connects with optional support modules.
 * Asset Information: Is defined as a separate module that can be used by other modules to supplement API calls with specific asset information where applicable. Assets can be vehicles or for example infrastructural assets.
