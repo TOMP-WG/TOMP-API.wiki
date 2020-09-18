@@ -2,14 +2,14 @@
 [[Introduction]]<br/>
 [[Scope of the TOMP API]]<br/>
 [[Process Flows]]<br/>
--[[API|API Authentication]]<br/>
--[[Operator Information|Operator Information Module]]<br/>
--[[Privacy and Registration]]<br/>
--[[Planning]]<br/>
--[[Booking]]<br/>
--[[Trip Execution]]<br/>
--[[Payment blueprint]]<br/>
--[[Support]]<br/>
+    - [[Authentication|API Authentication]]<br/>
+    - [[Operator Information|Operator Information Module]]<br/>
+    - [[Privacy and Registration]]<br/>
+    - [[Planning Module|Planning]]<br/>
+    - [[Booking Module|Booking]]<br/>
+    - [[Trip Execution Module|Trip Execution]]<br/>
+    - [[Payment Module|Payment blueprint]]<br/>
+    - [[Support Module|Support]]
 [[Meta-Information]]<br/>
 [[Reference implementations]]<br/>
 [[Technical Specifications]]<br/>
