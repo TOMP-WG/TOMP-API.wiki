@@ -6,6 +6,6 @@ Changes in the API are inevitable since we are exploring a new field and knowled
 |TOMP 0.0.7|	January 2019|	Modules for planning and booking added|
 |TOMP 0.1.1|	October 2019|	Trip execution added and API was adjusted to a consistent and uniform REST format|
 |[TOMP 0.1.2](https://github.com/TOMP-WG/TOMP-API/blob/master/documents/200301%20-%20Blueprint%20for%20a%20TOMP%20API%20v1.2.pdf)|	March 2020|	Added license and first description of payment module|
-|TOMP 0.5.0|	May 2020|	All modules for MaaS journey including support and payment|
+|TOMP 0.5.0|	May 2020|	All modules for a complete MaaS journey including support and payment|
 |[TOMP 0.9.0 (Dragonfly)](https://github.com/TOMP-WG/TOMP-API/blob/master/documents/200715%20-%20Blueprint%20for%20a%20TOMP-API%20version%20Dragonfly.pdf)	|July 2020|	Added simplified object model in planning phase and a self-describing endpoint|
 |TOMP 1.0.0 (Dragonfly)	|September 2020|	Minor changes and feedback from first full implementations|
