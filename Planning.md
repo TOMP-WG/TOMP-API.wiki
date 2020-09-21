@@ -155,5 +155,3 @@ The result will contain id's now:
 }
 ```
 The MP can now give the routes to the end user. The end user can simply select a route and the MP can book the legs in the route for the end user, just by booking a provided trip using it's provided id, but that's in the next phase.
-
-<< [[ Privacy and Registration ]]  -  [[ Booking ]] >>
