@@ -118,9 +118,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | ACCEPTABLE DISTANCE=optionalLOCATION X=optional |
 | Existing API description | GBFS+ |
 | Comments | A user can have a preference for maximum distance he/she wants to walk to reach a bicycle. Proposed standard value = 500 meters|
+
 | **Definition** | **Meaning** |
 | --- | --- |
-
 | Item | 2.4 |
 | Who | As a MAAS PROVIDER |
 | What | I want to know the CONDITIONS of a transport operator |
@@ -128,7 +128,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | CONDITIONS=yes (but can be periodical) |
 | Existing API description | GBFS, MaaS-API |
 | Comments | E.g., business conditions, user conditions for the rental of the asset etc. These can be updated every week or month (t.b.d.), and do not necessarily have to be requested with each query |
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 2.5 |
 | Who | As a MAAS PROVIDER |
 | What | I want to be able to place a BOOKING with a TRANSPORT OPERATOR |
@@ -136,9 +138,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | BOOKING=conditional |
 | Existing API description | MaaS-API |
 | Comments | This could also be done without a USER requesting a booking. In this case the booking risk lies with the MAAS PROVIDER instead of the TRANSPORT OPERATOR. In this case, the TO&#39;s own clients might not have access to the assets if the MP books everything in advance.|
+
 | **Definition** | **Meaning** |
 | --- | --- |
-
 | Item | 2.6 |
 | Who | As a MAAS PROVIDER |
 | What | I want the USER to be able to OPEN/CLOSE/PAUSE the asset through my interface |
@@ -186,9 +188,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | No |
 | Existing API description ||
 | Comments | This allows higher occupancy of available assets through ridesharing and carpooling |
+
 | **Definition** | **Meaning** |
 | --- | --- |
-
 | Item | 2.11 |
 | Who | As a MAAS PROVIDER |
 | What | I want to receive information on public transport USERstops and line information |
