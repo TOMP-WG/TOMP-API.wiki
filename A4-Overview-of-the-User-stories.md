@@ -27,7 +27,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | STARTLOCATION=yesDESTINATION=conditional |
 | Existing API description | GBFSMaaS-API |
 | Comments | Some transport operators require the asset to be brought back to a specific station or zone. This requires knowledge about the desired destination or trip (single, return, multi-leg). |
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 1.2 |
 | Who | As a USER |
 | What | I want to know the PRICING of my trip |
@@ -35,7 +37,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | PRICING=yes |
 | Existing API description | GBFS |
 | Comments ||
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 1.3 |
 | Who | As a USER |
 | What | I want to receive a single INVOICE for my entire trip |
@@ -43,7 +47,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | INVOICE=yes |
 | Existing API description ||
 | Comments ||
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 1.4 |
 | Who | As a USER |
 | What | I want to give a RATING and see other ratings of a transport operator |
@@ -51,7 +57,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | RATING=optional |
 | Existing API description ||
 | Comments ||
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 1.5 |
 | Who | As a USER |
 | What | I want to be able to REPORT an issue |
@@ -59,7 +67,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | REPORT=yes |
 | Existing API description ||
 | Comments | Maybe this doesnt have to be available in an API, but needs to be covered by B2B arrangements. A User want the MaaS Provider to solve any issues, as this is their travel interface. A booking should only be made if an asset has no known technical issues, a transport operator should facilitate this. |
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 1.6 |
 | Who | As a USER |
 | What | I want to be able to select an asset based on COMPETENCES of the vehicle |
@@ -67,7 +77,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | COMPETENCES=yes |
 | Existing API description | GBFS+ |
 | Comments | E.g., selection of number of seats, type of vehicle, range, fuel type etc. <br>- Proposals: <br>  - No of passengers <br>  - Propulsion (e.g., hydrogen) <br>  - Vehicle class <br>  - Brand <br>  - Type <br>  - Bicycle type (men, women, tandem) <br>  - Steering wheel on left or right <br>  - Colour <br>  - State of charge (%) <br>  - Exclusive yes/no (in case of ridesharing) <br>  - Type of access/key <br>  - Towing hook <br>  - Airconditioning <br>  - Cabrio <br>  - Child&#39;s seat <br>  - Winter tires <br>  - Allowed to travel abroad <br>  - Pets allowed <br>  - Smoking allowed <br>  - Underground parking allowed <br>  - Easy accessibility to location (lift, escalator)|
-| | |
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 1.7 |
 | Who | As a USER |
 | What | I want to receive SUPPORT during my trip |
@@ -86,7 +98,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | STARTLOCATION=yesDESTINATION=conditional |
 | Existing API description | GBFS, MaaS-API |
 | Comments | The destination is not always relevant, but some assets need to be brought back to their specific station or zone or even if a one way trip is possible, to a specific zone or station at destination location |
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 2.2 |
 | Who | As a MAAS PROVIDER |
 | What | I want to know if the trip starts at STARTLOCATION and ends at DESTINATIONOr will end at the STARTLOCATION |
@@ -94,7 +108,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | STARTLOCATION=yesDESTINATION=conditional |
 | Existing API description | GBFS, MaaS-API |
 | Comments | Covered by user story 2.1The destination is not always relevant, but some shared bikes need to be brought back to their specific station or zone or even if a one way trip is possible, to a specific zone or station at destination location |
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 2.3 |
 | Who | As a MAAS PROVIDER |
 | What | I want to know the ACCEPTABLE DISTANCE for the USER from LOCATION X to STARTLOCATION |
@@ -102,7 +118,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | ACCEPTABLE DISTANCE=optionalLOCATION X=optional |
 | Existing API description | GBFS+ |
 | Comments | A user can have a preference for maximum distance he/she wants to walk to reach a bicycle. Proposed standard value = 500 meters|
-|||
+| **Definition** | **Meaning** |
+| --- | --- |
+
 | Item | 2.4 |
 | Who | As a MAAS PROVIDER |
 | What | I want to know the CONDITIONS of a transport operator |
@@ -118,7 +136,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | BOOKING=conditional |
 | Existing API description | MaaS-API |
 | Comments | This could also be done without a USER requesting a booking. In this case the booking risk lies with the MAAS PROVIDER instead of the TRANSPORT OPERATOR. In this case, the TO&#39;s own clients might not have access to the assets if the MP books everything in advance.|
-|||
+| **Definition** | **Meaning** |
+| --- | --- |
+
 | Item | 2.6 |
 | Who | As a MAAS PROVIDER |
 | What | I want the USER to be able to OPEN/CLOSE/PAUSE the asset through my interface |
@@ -126,7 +146,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | OPEN=conditionalCLOSE=conditionalPAUSE=optional |
 | Existing API description | GBFS+ |
 | Comments | Requires information on the locking systems of operators. Pausing is an optional function to allow different pricing models when asset is temporarily parked by user |
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 2.7 |
 | Who | As a MAAS PROVIDER |
 | What | I want to give my USER on-the-fly USAGE INFORMATION about the asset usage and the booking from the TRANSPORT OPERATOR |
@@ -134,7 +156,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | USAGE INFORMATION=conditional |
 | Existing API description ||
 | Comments | A transport operator could like to send real-time usage instructions (e.g., &quot;please unlock the bike now using the QR-code&quot;) to the User through the MaaS-provider interface. |
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 2.8 |
 | Who | As a MAAS PROVIDER |
 | What | I want to patch my USER through to the HELPDESK of the TRANSPORT OPERATOR in case of issues |
@@ -142,7 +166,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | HELPDESK=yes |
 | Existing API description ||
 | Comments | A Transport Operator can give specific support about the asset in case of issues. A direct link between User and Transport Operator is required, the MaaS Provider can facilitate this link through their service. As a reference, insurance companies offer similar assistance, where a neutral helpdesk can take on the &#39;image&#39; of the insurance provider that manages the specific contract of the User. |
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 2.9 |
 | Who | As a MAAS PROVIDER |
 | What | I want to be able to CANCEL/MODIFY a transaction or booking |
@@ -150,7 +176,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | CANCEL=yesMODIFY=yes |
 | Existing API description | MaaS-API |
 | Comments | MaaS providers need to be able to cancel or modify transactions or bookings on behalf of their users. |
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 2.10 |
 | Who | As a MAAS PROVIDER |
 | What | I want to know if my USER can share a journey or booking with a USER from another MAAS PROVIDER |
@@ -158,7 +186,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | No |
 | Existing API description ||
 | Comments | This allows higher occupancy of available assets through ridesharing and carpooling |
-|||
+| **Definition** | **Meaning** |
+| --- | --- |
+
 | Item | 2.11 |
 | Who | As a MAAS PROVIDER |
 | What | I want to receive information on public transport USERstops and line information |
@@ -177,7 +207,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | TIME T1(START TIME/DAY)=conditionalTIME T2(END TIME/DAY)=conditional |
 | Existing API description | GBFS, MaaS-API |
 | Comments | This is optional, only required in case of usage restrictions of the Transport Operator or to implement the option to book an asset beforehand (long-term). |
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 3.2 |
 | Who | As a TRANSPORT OPERATOR |
 | What | I want to know the DESTINATION of the USER |
@@ -185,7 +217,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | DESTINATION=conditional |
 | Existing API description | GBFS, MaaS-API |
 | Comments | The destination is not always relevant, but some shared bikes need to be brought back to their specific station or zone or even if a one way trip is possible, to a specific zone or station at destination location |
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 3.3 |
 | Who | As a TRANSPORT OPERATOR |
 | What | I want to know if the USER has the right USER COMPETENCE |
@@ -193,7 +227,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | USER COMPETENCE=yes |
 | Existing API description | Not available/necessary in GBFS, use other MaaS-API specs. |
 | Comments | E.g., the user should have a driving license, correct contact details, a membership etc. This could be a liability issue that needs to be covered with insurance providers. |
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 3.4 |
 | Who | As a TRANSPORT OPERATOR |
 | What | I want to know if the USER complies with my USER CONDITIONS before starting a trip |
@@ -201,7 +237,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | USER CONDITIONS=yes |
 | Existing API description ||
 | Comments | E.g., user is not on a blacklist, registered member |
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 3.5 |
 | Who | As a TRANSPORT OPERATOR |
 | What | I want to give a RATING and see other ratings of a USER |
@@ -209,7 +247,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | RATING=optional |
 | Existing API description ||
 | Comments | A transport operator might want to rate a user or determine if a user is allowed to use an asset based on their rating |
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 3.6 |
 | Who | As a TRANSPORT OPERATOR |
 | What | I want to be able to receive USER AUTHENTICATION |
@@ -217,7 +257,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | USER AUTHENTICATION=yes |
 | Existing API description | MaaS-API |
 | Comments | Authentication provides the transport operator with a confirmation of a user&#39;s identity, profile or token. |
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 3.7 |
 | Who | As a TRANSPORT OPERATOR |
 | What | I want to be able to notify the MaaS provider to CONTACT the USER |
@@ -225,7 +267,9 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | CONTACT=yes |
 | Existing API description ||
 | Comments | A transport operator can give specific support about the asset in case of issues. A direct link between user and transport operator is required, the MaaS Provider can facilitate this link through their service (see also item 2.8). |
-|||
+
+| **Definition** | **Meaning** |
+| --- | --- |
 | Item | 3.8 |
 | Who | As a TRANSPORT OPERATOR |
 | What | I want to be able to CANCEL/MODIFY a transaction or booking |
