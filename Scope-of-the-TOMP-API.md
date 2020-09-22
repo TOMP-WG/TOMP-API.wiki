@@ -10,7 +10,7 @@ TOMP facilitates the MaaS ecosystem by describing how the communication can be d
 * at least one clearing house (an independent party guaranteeing payment)
 
 Other items could come in handy, but are not required:
-* a ticket stock (to facilitate exchange of validation/access information),
+* a travel right stock (to facilitate exchange of validation/access information),
 * governance organizations (to control legislation)
 
 EU legislation requires its countries to implement a National Access Point, of witch the discovery service is a part. Setting up other services is left to the market.
