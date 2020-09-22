@@ -13,4 +13,4 @@ Other items could come in handy, but are not required:
 * a travel right stock (to facilitate exchange of validation/access information),
 * governance organizations (to control legislation)
 
-EU legislation requires its countries to implement a National Access Point, of witch the discovery service is a part. Setting up other services is left to the market.
+EU legislation requires its countries to implement a National Access Point, the discovery service is a part of it. Setting up other services is left to the market.
