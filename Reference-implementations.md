@@ -1,14 +1,8 @@
 
 # Reference implementations
 
-To facilitate a quick and smooth implementation, several examples, explanations and step-by-step guidelines are provided in the [TOMP API Wiki page](https://github.com/TOMP-WG/TOMP-API/wiki).
+To facilitate a quick and smooth implementation, several examples, explanations and step-by-step guidelines are provided in the TOMP API Wiki page.(https://github.com/TOMP-WG/TOMP-API/wiki).
 
-**Implementing operators**
-* [[How do I implement a taxi operator]]
-* [[How do I implement a bike operator]]
-* [[How do I implement a public transport operator]]
-* [[How do I implement a parking facility (offstreet)]]
-* [[How do I implement a micromobility operator]]
 
 As a result, during the past few months several parties (both TOs and MPs) have started to implement the TOMP API. These implementations however, have been in most cases limited in scope and/or adaptations of the intended standard. On the other hand, none of the implementers has encountered major impediments with the implementation of the TOMP API.
 
