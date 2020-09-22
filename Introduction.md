@@ -25,5 +25,5 @@ The first implementations of the TOMP-API took place in the last couple of month
 
 These results are especially reflected in a simplified object model in the planning phase (flattened the object structure of the leg) and a new endpoint with self-describing facilities was created. This last one is needed for (inter)national scale-up, to be informed of what the addressed TO is capable of. 
 
-The digital version of the API is available for consultation at [Swaggerhub](https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/0.9.0).
+The digital version of the API is available for consultation at [Swaggerhub](https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/).
 
