@@ -18,14 +18,14 @@ _Fig. 5: Operational view of the Registration & Planning modules_
 
 ## Calls ##
 
-The planning phase is quite simple with respect to the API: the Transport Operators (TO's or TSP's) can be asked what assets they have available. This can be done using a request with fields like: from location, to location, timestamp to start, timestamp to end, the amount of travellers and their (dis)abilities.
+The planning phase is quite simple with respect to the API: the Transport Operators (TOs) can be asked what assets they have available. This can be done using a request with fields like: from location, to location, timestamp to start, timestamp to end, the amount of travellers and their (dis)abilities.
 
 The TO should return the available asset types and per asset type the physical assets (if applicable).
 Some examples:
 - you (TO) have 3 bikes. There is a request for 8 persons in the area you're serving. You can or deliver 3 results (if they are all available) or deliver none. That's up to you.
 - you (TO) have an awful lot of cars. There is a request for 5 persons to travel. You can decide to deliver per available car, even if they don't have the capacity to transport 5 persons. You let the MP (MaaS Provider) create the best possible solution for the customer. The only thing you've got to take into account, is the (dis)ability list.
-(TO-DO: provide more examples)
 
+The planning comes in 2 flavours: with or without booking intent. If you (MP) are just investigating the options the TO can deliver, use the 'without booking intent' way. When you (MP) have constructed a trip (consisting out of multiple legs), you have to "prereserve" the legs by calling the 'planning with booking intent'. The TO has to respond with a leg they can fulfill (or otherwise none), including an Id that will be used throughout the process.
 
 ### Routing ###
 The MP (MaaS Provider) can (optional!) call this endpoint on the TO's side to ask for the available assets during the routing phase:
