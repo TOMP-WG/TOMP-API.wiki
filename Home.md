@@ -44,18 +44,41 @@ TOMP-API is licensed under the Apache License 2.0, an open source license. Contr
 * https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/
 
 ## Updates
+1.0.0 - Dragonfly (to be released 31/09/2020)  
+**Feature requests**
+* #200 Added product description  
+* #209 Being able to request a payment/journal-entry on a booking basis 
+* #221 Add availability at a particular station/hub and calendar per station/hub
+* #222 Extended endpoint legs-event with 503-retry after for temporary malfunctioning.
+* #234 GDPR aspect: Rotation of asset ID after rental
+* #218 Added sequence diagrams
+
+**Change requests**
+* #215 subscription endpoint doesn't need complex request body
+* #231 rename field "properties" in Asset; it is a keyword
+
+**Bugs**
+* #219 claim extra cost shouldn't be a PATCH
+* #228 too many fields in booking object
+* #239 Reintroduce REJECTED state as booking state  
+
 0.9.0 - Release Candidate Dragonfly<br>
-We've taken the lessons learned so far and applied them in the API. Also used reviews to make it better. Major changes: support module has been reviewed (#146), some simplification (#176) and a new endpoint to facilitate a self describing API (#180).
-* #147 [FEATURE REQUEST] Using a single url for multiple organizations
-* #167 [FEATURE REQUEST] conditionRequireBookingData lacks name
-* #176 [CHANGE-REQUEST] PlanningOptions has duplicate items and in general could use a cleanup
-* #144 [CHANGE-REQUEST] renaming "provide-ids" in /planning-options
-* #186 [BUG] Example timestamp is in seconds, not in milliseconds
-* #159 [FEATURE REQUEST] Use ISO 8601 (RFC3339) timestamps in JSON body
-* #146 [CHANGE-REQUEST] Support endpoint refactoring
-* #134 [CHANGE-REQUEST] Restructure error object duplicate / #163 [FEATURE REQUEST] Specify errors WT1
-* #165 [BUG]: mandatory fields
-* #180 [FEATURE REQUEST] Self describing facilities 
+We've taken the lessons learned so far and applied them in the API. Also used reviews to make it better. Major changes: support module has been reviewed (#146), some simplification (#176) and a new endpoint to facilitate a self describing API (#180).  
+**Feature requests**
+* #147 Using a single url for multiple organizations
+* #167 conditionRequireBookingData lacks name  
+* #159 Use ISO 8601 (RFC3339) timestamps in JSON body
+* #180 Self describing facilities   
+
+**Change requests**
+* #176 PlanningOptions has duplicate items and in general could use a cleanup
+* #144 renaming "provide-ids" in /planning-options
+* #146 Support endpoint refactoring
+* #134 Restructure error object duplicate / #163 [FEATURE REQUEST] Specify errors WT1  
+
+**Bugs**
+* #186 Example timestamp is in seconds, not in milliseconds
+* #165 mandatory fields  
 
 0.5.0 _Breaking changes_<br>
 * #136 Standardized API error breaking change request
