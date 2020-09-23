@@ -13,7 +13,7 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [[Frequently Asked Questions]]
 
 ## Implementation - how to's (Q&A)
-* [[How do I start a TO?]]
+* [[How do I start a TO]]
 * [[Semantic versioning in the TOMP API]]
 * [[Simple Operator information]]
 * [[Planning phase - multiple assets with one booking]]
