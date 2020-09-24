@@ -44,7 +44,7 @@ TOMP-API is licensed under the Apache License 2.0, an open source license. Contr
 * https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/
 
 ## Updates
-1.0.0 - Dragonfly (to be released 31/09/2020)  
+1.0.0 - Dragonfly (to be released 30/09/2020)  
 **Feature requests**
 * #200 Added product description  
 * #209 Being able to request a payment/journal-entry on a booking basis 
