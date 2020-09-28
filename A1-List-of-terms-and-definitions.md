@@ -4,18 +4,23 @@
 This appendix presents the terms and definitions that served as a reference for the development of the functionalities covered by the TOMP API.
 
 |TERM|DEFINITION|SOURCE|
-| --- | -------- | --- |
-|Availability|The ability of an asset to perform a required function under given conditions at a given instant in time, or over a given time interval, assuming that the required external resources are provided.|Adapted from UNISIG (2016)|
-|Booking|The process of making a reservation for space on a means of transport for the movement of people or goods.|Adapted from EC 1305/2014|
-|Booking Process|The process involving those steps necessary to make a reservation, possibly including: -Query of  route <br/>-Select preferred option  <br>-Request reservation <br/>-Accept terms and conditions (incl. payment) <br>-Get reservation confirmation|TOMP WG (2019)|
+| --- | ------- | ---- |
+|Availability|The ability of an asset to perform a required function under given conditions at a given instant in time, or over a given time interval, assuming that the required external resources are provided.| Adapted from UNISIG (2016)|
+|Booking|The process of making a reservation for space on a means of transport for the movement of people or goods.| Adapted from EC 1305/2014|
+|Booking Process|The process involving those steps necessary to make a reservation, possibly including: | TOMP WG (2019) |
+| | - Query of  route | |
+| | - Select preferred option  | |
+| | - Request reservation | |
+| | - Accept terms and conditions (incl. payment) | |
+| | - Get reservation confirmation| |
 |Booking State|The situation at a particular time during the booking process.	|TOMP WG (2019)|
-|- Started	|User requested the usage or reservation of an asset(s) or a seat(s). 	|TOMP WG (2019)|
-|- Pending	|The requested seat(s) or asset(s) is/are temporary reserved for the user. Reservation is pending for payment.|TOMP WG (2019)|	
-|- Released	|If a User decides to go for other options than the one(s) narrowed down, the PENDING state can be cancelled by the MP. Then the booking state is changed to RELEASED.|TOMP WG (2019)|	
-|- Confirmed|	Reservation has been paid and the seat(s) or vehicle(s) has/have been granted for the user |TOMP WG (2019)|	
-|- Cancelled	|The reservations have been cancelled by one of the parties involved	|TOMP WG (2019)|
-|- Changed|	If a reservation needs to be changed after it has been CONFIRMED by the User or TO (e.g., a different asset has been assigned, different starting time), the MP will indicate it to the other party and the booking state will change to CHANGED.|TOMP WG (2019)|	
-|- Finished|	Reservation period has ended and the utilization of the asset or seat is no longer valid.|TOMP WG (2019)|	
+|	| - Started: User requested the usage or reservation of an asset(s) or a seat(s). 	|TOMP WG (2019)|
+|	| - Pending: The requested seat(s) or asset(s) is/are temporary reserved for the user. Reservation is pending for payment.|TOMP WG (2019)|	
+|	| - Released: If a User decides to go for other options than the one(s) narrowed down, the PENDING state can be cancelled by the MP. Then the booking state is changed to RELEASED.|TOMP WG (2019)|	
+|| - Confirmed: Reservation has been paid and the seat(s) or vehicle(s) has/have been granted for the user |TOMP WG (2019)|	
+|	| - Cancelled: The reservations have been cancelled by one of the parties involved	|TOMP WG (2019)|
+| | - Changed: If a reservation needs to be changed after it has been CONFIRMED by the User or TO (e.g., a different asset has been assigned, different starting time), the MP will indicate it to the other party and the booking state will change to CHANGED.|TOMP WG (2019)|	
+| | - Finished: Reservation period has ended and the utilization of the asset or seat is no longer valid.|TOMP WG (2019)|	
 |(passenger) Journey|	A collection of segments which satisfies transportation of a passenger for a given origin and destination.|IATA (2018)|
 |Mass transit|	Large-scale public transportation with high carrying capacities, such as buses, subways, and trains.	|Byars, M., Wei, A., & Handy, S. (2017)|
 |Motor vehicle|	A road vehicle propelled by an engine or motor (internal combustion engine, or electric motor, or some combination of the two) and used for the transportation of passengers, property, or freight	||
@@ -30,7 +35,7 @@ This appendix presents the terms and definitions that served as a reference for 
 |Reservation	|The allotment in advance of seating or sleeping accommodation for a passenger or of space or weight capacity for baggage, cargo or mail. This term is also applied to hotel, car and other types of travel services.	|IATA (2018)|
 |Rideshare|When a driver, or a passenger, shares an open seat(s) in a vehicle with one or more passengers that have similar travel paths and schedules. Traditional forms of ridesharing include carpooling and vanpooling and current use includes sharing space in a ride sourced vehicle.	|Byars et. al (2017)|
 |Ride sourcing|	A rideshare service that connects passengers to drivers, typically through a digital application and typically for a fee. Drivers and companies work for-profit and typically offer rides that are not incidental to their own trips.||	
-|Shared Mobility|When a transportation mode, such as an automobile or bicycle, is used by more than one person either for moving a person or personal goods. Mode-usage typically occurs at the same time, but may also refer to sequential use, i.e. a leasing a shared bicycle. Although it can reduce miles travelled per person, it may or may not be efficient in terms of the mode used or emissions per person.<br><br>This includes public transit options, car sharing; personal vehicle sharing (peer-to-peer car-sharing and fractional ownership); car-pooling; van-pooling; ride-splitting, bike-sharing; scooter sharing; shuttle services; micro-transit; ridesharing; e-Hail (taxis); shuttle services; neighbourhood jitneys; ride-sourcing; transportation network companies; ride-hailing; paratransit; and more. It can also include courier network services or flexible goods delivery, which provide for-hire delivery services using an online application or platform (such as a website or smartphone app) to connect couriers using their personal vehicles, bicycles, or scooters with freight (e.g., packages, food), and commercial delivery vehicles providing flexible goods movement.||
+|Shared Mobility|When a transportation mode, such as an automobile or bicycle, is used by more than one person either for moving a person or personal goods. Mode-usage typically occurs at the same time, but may also refer to sequential use, i.e. a leasing a shared bicycle. Although it can reduce miles travelled per person, it may or may not be efficient in terms of the mode used or emissions per person. This includes public transit options, car sharing; personal vehicle sharing (peer-to-peer car-sharing and fractional ownership); car-pooling; van-pooling; ride-splitting, bike-sharing; scooter sharing; shuttle services; micro-transit; ridesharing; e-Hail (taxis); shuttle services; neighbourhood jitneys; ride-sourcing; transportation network companies; ride-hailing; paratransit; and more. It can also include courier network services or flexible goods delivery, which provide for-hire delivery services using an online application or platform (such as a website or smartphone app) to connect couriers using their personal vehicles, bicycles, or scooters with freight (e.g., packages, food), and commercial delivery vehicles providing flexible goods movement.||
 |Station|Location or facility where air or surface transportation originates, stops and/or terminates, and where passengers and/or cargo can be taken on or off.||
 |Traffic|The vehicles, pedestrians, ships, or planes moving through an area or along a route.	||
 |Transport|Take or carry (people or goods) from one place to another by means of a vehicle, aircraft, or ship.	|Oxford Dictionary|
