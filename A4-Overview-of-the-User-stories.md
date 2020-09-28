@@ -100,12 +100,10 @@ By using these three perspectives, the chances are increased that all necessary 
 | Who | As a MAAS PROVIDER |
 | What | I want to know which travel means are available around STARTLOCATION which allow reaching DESTINATION |
 | Why | To give travel advice to the USER |
-| Required for MaaS | STARTLOCATION = yes, DESTINATION = conditional |
+| RequiredForMaaS | STARTLOCATION = yes, DESTINATION = conditional |
 | Existing API description | GBFS, MaaS-API |
 | Comments | The destination is not always relevant, but some assets need to be brought back to their specific station or zone or even if a one way trip is possible, to a specific zone or station at destination location |
-
-| **Definition** | **Meaning** |
-| --- | --- |
+| | |
 | Item | 2.2 |
 | Who | As a MAAS PROVIDER |
 | What | I want to know if the trip starts at STARTLOCATION and ends at DESTINATIONOr will end at the STARTLOCATION |
@@ -182,7 +180,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | Who | As a MAAS PROVIDER |
 | What | I want to receive information on public transport USERstops and line information |
 | Why | To plan an efficient route for my USER and give the necessary SUPPORT along the journey |
-| Required for MaaS | No |
+| RequiredForMaaS  | No |
 | Existing API description ||
 | Comments | For planning purposes, e.g., information on kerbs, ramps, lights, displays, line type and transport operator |
 
@@ -251,6 +249,6 @@ By using these three perspectives, the chances are increased that all necessary 
 | Who | As a TRANSPORT OPERATOR |
 | What | I want to be able to CANCEL/MODIFY a transaction or booking |
 | Why | To inform the MAAS PROVIDER about any changes |
-| Required for MaaS | CANCEL = yes, MODIFY = yes |
+| RequiredForMaaS  | CANCEL = yes, MODIFY = yes |
 | Existing API description | MaaS-API |
 | Comments | Transport operators need to be able to cancel or modify transactions or bookings in case an asset is unavailable or delayed. |
