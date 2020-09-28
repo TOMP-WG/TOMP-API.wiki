@@ -13,7 +13,7 @@
     - [[Support Module|Support]]  
 [[Meta-Information]]<br/>
 [[Reference implementations]]  
-[[To-dos and risks]]
+[[To-dos and risks]]  
 [[Technical Specifications]]  
 ## Blueprint appendices
 [[A1 List of terms and definitions]]<br>
