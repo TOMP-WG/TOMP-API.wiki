@@ -11,7 +11,7 @@ Planning forms the exploration phase of a trip, where options are explored by th
 _Table 1. Functions between the MaaS Provider and Transport Operator within the planning process_
 
 
-![Registration and Planning Modules](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F5b_planning.png?raw=true)  
+![Registration and Planning Modules](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F5b_planning.jpg?raw=true)  
 _Fig. 5: Operational view of the Registration & Planning modules_
 
 
