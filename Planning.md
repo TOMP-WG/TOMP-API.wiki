@@ -5,14 +5,15 @@ Planning forms the exploration phase of a trip, where options are explored by th
 
 _Table 1. Functions between the MaaS Provider and Transport Operator within the planning process_
 
-|Function|User Story; see [Appendix A.4](https://github.com/TOMP-WG/TOMP-API/wiki/A.4-Overview-of-the-User-stories) |Reference|
+|Function|User Story; see Appendix A.4 |Reference|
 |---|---|---|
 |Update static operator information > provide static operator information|1.2; 1.6; 2.1; 2.2; 2.3; 2.4; 3.4|General Information [from GBFS]|
 |Check availability of trips > Verify availability and temporarily reserve asset|1.1; 1.2; 2.1; 2.2; 2.3; 3.2|Asset availability and competences [from GBFS and amended]|
 
 
 
-![Registration and Planning Modules](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F5_Operational_view_Registration_planning_2.png?raw=true)
+
+![Registration and Planning Modules](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F5_Operational_view_Registration_planning_2.png?raw=true)  
 _Fig. 5: Operational view of the Registration & Planning modules_
 
 
