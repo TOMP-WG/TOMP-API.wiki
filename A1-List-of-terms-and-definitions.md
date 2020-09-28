@@ -7,27 +7,22 @@ This appendix presents the terms and definitions that served as a reference for 
 | --- | ------- | ---- |
 |Availability|The ability of an asset to perform a required function under given conditions at a given instant in time, or over a given time interval, assuming that the required external resources are provided.| Adapted from UNISIG (2016)|
 |Booking|The process of making a reservation for space on a means of transport for the movement of people or goods.| Adapted from EC 1305/2014|
-|Booking Process|The process involving those steps necessary to make a reservation, possibly including: | TOMP WG (2019) |
-| | - Query of  route | |
-| | - Select preferred option  | |
-| | - Request reservation | |
-| | - Accept terms and conditions (incl. payment) | |
-| | - Get reservation confirmation| |
+|Booking Process|The process involving those steps necessary to make a reservation, possibly including: <br/>- Query of  route <br/> - Select preferred option <br/> - Request reservation <br/>  - Accept terms and conditions (incl. payment) <br/> - Get reservation confirmation| TOMP WG (2019) |
 |Booking State|The situation at a particular time during the booking process.	|TOMP WG (2019)|
-|	| - Started: User requested the usage or reservation of an asset(s) or a seat(s). 	|TOMP WG (2019)|
-|	| - Pending: The requested seat(s) or asset(s) is/are temporary reserved for the user. Reservation is pending for payment.|TOMP WG (2019)|	
-|	| - Released: If a User decides to go for other options than the one(s) narrowed down, the PENDING state can be cancelled by the MP. Then the booking state is changed to RELEASED.|TOMP WG (2019)|	
-|| - Confirmed: Reservation has been paid and the seat(s) or vehicle(s) has/have been granted for the user |TOMP WG (2019)|	
-|	| - Cancelled: The reservations have been cancelled by one of the parties involved	|TOMP WG (2019)|
-| | - Changed: If a reservation needs to be changed after it has been CONFIRMED by the User or TO (e.g., a different asset has been assigned, different starting time), the MP will indicate it to the other party and the booking state will change to CHANGED.|TOMP WG (2019)|	
-| | - Finished: Reservation period has ended and the utilization of the asset or seat is no longer valid.|TOMP WG (2019)|	
+|	| **Started**: User requested the usage or reservation of an asset(s) or a seat(s). 	|TOMP WG (2019)|
+|	| **Pending**: The requested seat(s) or asset(s) is/are temporary reserved for the user. Reservation is pending for payment.|TOMP WG (2019)|	
+|	| **Released**: If a User decides to go for other options than the one(s) narrowed down, the PENDING state can be cancelled by the MP. Then the booking state is changed to RELEASED.|TOMP WG (2019)|	
+|| **Confirmed**: Reservation has been paid and the seat(s) or vehicle(s) has/have been granted for the user |TOMP WG (2019)|	
+|	| **Cancelled**: The reservations have been cancelled by one of the parties involved	|TOMP WG (2019)|
+| | **Changed**: If a reservation needs to be changed after it has been CONFIRMED by the User or TO (e.g., a different asset has been assigned, different starting time), the MP will indicate it to the other party and the booking state will change to CHANGED.|TOMP WG (2019)|	
+| | **Finished**: Reservation period has ended and the utilization of the asset or seat is no longer valid.|TOMP WG (2019)|	
 |(passenger) Journey|	A collection of segments which satisfies transportation of a passenger for a given origin and destination.|IATA (2018)|
 |Mass transit|	Large-scale public transportation with high carrying capacities, such as buses, subways, and trains.	|Byars, M., Wei, A., & Handy, S. (2017)|
 |Motor vehicle|	A road vehicle propelled by an engine or motor (internal combustion engine, or electric motor, or some combination of the two) and used for the transportation of passengers, property, or freight	||
 |Multi-modal travel|	Travel using more than one travel mode.	||
 |Multimodal access|	A system that meets the needs of bicyclists, pedestrians, transit users, passenger vehicles, and other motor vehicle users. A system providing multimodal access integrates different transportation modes to allow co-existence and easy switching between modes	|California State Bicycle and Pedestrian Plan in Byars et al. (2017)|
 |Multimodal connectivity|The ease with which people can switch between modes on the same trip. For example, pedestrian and bicycling access to transit stops and stations|Byars et. al (2017)|
-|OSLO| Open Standards of Linking Organisations, a Fanders' initiative to enhance the exchange and traceability of data. | Blumauer, A. (2012)|
+|OSLO| Open Standards of Linking Organisations, a Flanders' initiative to enhance the exchange and traceability of data. | Blumauer, A. (2012)|
 |Passenger vehicle|A motor vehicle with at least four wheels, used for the transport of passengers, and comprising no more than eight seats in addition to the driver's seat.	|Organisation Internationale des Constructeurs d'Automobiles (OICA)|
 |Private transportation	|Transport services owned and operated by private entities, such as privately-owned shuttles	|Adapted from Byars, M., Wei, A., & Handy, S. (2017)|
 |Public transportation|	Transport services owned and operated by state, regional, or local public agencies.	|
@@ -49,11 +44,11 @@ This appendix presents the terms and definitions that served as a reference for 
 ### References
 |Reference| Description|Source |
 |---|---|---|
-|Blumauer, A (2012) | Linked Open Data: The Essentials – A quick start guide for decision makers | Retrieved from https://semantic-web.com/2012/01/20/linked-open-data-the-essentials-a-quick-start-guide-for-decision-makers/ | 
+|Blumauer, A (2012) | Linked Open Data: The Essentials – A quick start guide for decision-makers | Retrieved from https://semantic-web.com/2012/01/20/linked-open-data-the-essentials-a-quick-start-guide-for-decision-makers/ | 
 |Byars, M., Wei, A., & Handy, S. (2017)	|Sustainable Transportation Terms: A Glossary | Retrieved from https://itspubs.ucdavis.edu/wp-content/themes/ucdavis/pubs/download_pdf.php?id=2759|
 |EC 1305/2014|COMMISSION REGULATION (EU) No 1305/2014 – Annex II, Glossary|Retrieved from https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32014R1305&from=EN|
 |EC 62/2006|COMMISSION REGULATION (EU) No 1305/2014 – Annex B, Glossary	|Retrieved from https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32006R0062&from=EN|
-|IATA (2007)|International Air Transport Association (IATA) — Ticketing Handbook 39th Ed.|Retrieved from https://www.travelready.org/PDF%20Files/IATA%20-%20Ticketing%20Handbook.pdf|
+|IATA (2007)|International Air Transport Association (IATA) — Ticketing Handbook 39th Ed.| Retrieved from https://www.travelready.org/PDF%20Files/IATA%20-%20Ticketing%20Handbook.pdf|
 |IATA (2018)|International Air Transport Association (IATA) — Passenger Glossary of Terms|Retrieved from https://www.iata.org/whatwedo/passenger/Documents/IATA-Passenger-Glossary-of-Terms.xlsx|
 |OICA|	OICA statistics web page	|Retrieved from http://oica.net/wp-content/uploads/stats-definition1.pdf|
 |Oxford Dictionary |	Online	|https://www.lexico.com. Accessed on 30 July 2019|
