@@ -4,16 +4,16 @@
 Booking is the phase where the User will commit to a certain travel option offered by the MaaS Provider (MP). This can be a result of the Planning phase, or in case Users know exactly which ticket or booking they want, the result of a new booking request directly. Table 2 presents the functions between MPs and TOs within this process, which relate to the user stories presented earlier in §4 and to available API calls from similar API specifications.
 
 Table 2. Functions between the MaaS Provider and Transport Operator within the booking process
-|Category|Function|User Story  See [Appendix A.4](https://github.com/TOMP-WG/TOMP-API/wiki/A.4-Overview-of-the-User-stories)|Reference|
+|Category|Function|User Story See Appendix A.4 |Reference|
 |---|---|---|---|
-|Booking|Make booking request > Process booking|1.6; 2.5; 3.1; 3.2|Booking > [POST/bookings/](https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/0.9.0#/booking/post_bookings_) |
-|Booking|Provide User Authentication > Request User Authentication|3.3; 3.4; 3.6|Components/securityschemes [from MaaS Alliance API]|
-|Booking|Cancel / Modify Booking |1.5; 2.9; 3.8|Booking > [PUT /bookings/{ID}](https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/0.9.0#/booking/put_bookings__id_)|
+|Booking|Make booking request > Process booking|1.6; 2.5; 3.1; 3.2|Booking > POST/bookings/ |
+|Booking|Provide User Authentication > Request User Authentication|3.3; 3.4; 3.6|Components/securityschemes [from MaaS Alliance API] |
+|Booking|Cancel / Modify Booking |1.5; 2.9; 3.8|Booking > [PUT /bookings/{ID}]|
 
 In addition, Table 3 describes the transition states that take place during the Booking process. All these states are helpful to understand the steps and actions within the process of making a reservation. The Booking states are also indicated in the operational flow presented in Fig. 6.
 
 Table 3. Transition states of the Booking process
-|Phase|[State](https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/0.9.0#/bookingState)||
+|Phase|State||
 |---|---|---|
 |Planning|Availability check|In the planning phase, a MP can check the real-time **availability of assets** from a TO. In this way, a MP can offer their Users an overview of which assets and options are currently available following the User's request (for a specific mode, a specific location or other User conditions). A time-to-live can optionally be added to the response to show the User how long the information will be valid for. Just before presenting the results to the user add `provideIds = true` to get booking ids.|
 |Booking|Pending|Once the User has narrowed down their selection, the MP can send a booking request to the TO for a specific asset (or asset type) selection, using the id provided in the previous step. This creates a booking with the state **PENDING** and temporarily 'freezes' an asset while the User is finalizing the selection (i.e., while the User is having to choose multiple options for multiple legs of a journey). A time-to-live in the availability confirmation response is mandatory.|
