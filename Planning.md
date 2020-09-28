@@ -68,7 +68,8 @@ This information can be used to a) give more accurate prices (age), b) return on
 
 On the other hand, if a TO requires personal information (like driver license) and it's not provided in the planning call, the TO can put in the result a condition: 'conditionRequireBookingData'. The MP should provide the requested data with the booking, otherwise the TO can reject the booking.
 
-The 'planning-options' call can be made to all known TO's. They should respond very quickly on this request. <br> Therefore it's advisable to implement this with with simple conditions (like operating area, opening times). <br>
+The 'planning-options' call can be made to all known TO's. They should respond very quickly on this request.  
+Therefore it's advisable to implement this with with simple conditions (like operating area, opening times).  
 This is an example response. It says that there is one bike available for the requested leg:
 ```http
 {
@@ -122,11 +123,11 @@ This is an example response. It says that there is one bike available for the re
   ]
 }
 ```
-If the TO is offering specific assets, the physical asset should be returned. Or if the startTime (or endTime) is in the near future, in that case it would also be wise to give physical assets directly (if applicable, it's not usual to return scheduled assets like busses or trains). <br>
+If the TO is offering specific assets, the physical asset should be returned. Or if the startTime (or endTime) is in the near future, in that case it would also be wise to give physical assets directly (if applicable, it's not usual to return scheduled assets like busses or trains).  
 In case for a 'upfront planning' the result normally will be containing 'asset types'. The physical asset can be attached (if needed/wanted) later on in the process.
-<br>
+  
 #### Conditions
-In the response are 'conditions'. These are conditions the TO is requesting. These conditions can like be 'conditionReturnArea', 'conditionPostponedCommit', 'conditionDeposit', ... In the results there can be references to these conditions (so they don't need to be repeated).<br>
+In the response are 'conditions'. These are conditions the TO is requesting. These conditions can like be 'conditionReturnArea', 'conditionPostponedCommit', 'conditionDeposit', ... In the results there can be references to these conditions (so they don't need to be repeated).  
 #### Fare
 We've chosen to add a [[Fare construction]]. Instead of just supplying an exact or estimated amount of money, we supply the 'calculation rules'. This can be a fixed price, but also scaled prices.
 
