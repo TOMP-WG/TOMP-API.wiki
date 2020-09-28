@@ -7,7 +7,7 @@ This appendix presents the terms and definitions that served as a reference for 
 | --- | -------- | --- |
 |Availability|The ability of an asset to perform a required function under given conditions at a given instant in time, or over a given time interval, assuming that the required external resources are provided.|Adapted from UNISIG (2016)|
 |Booking|The process of making a reservation for space on a means of transport for the movement of people or goods.|Adapted from EC 1305/2014|
-|Booking Process|The process involving those steps necessary to make a reservation, possibly including: -Query of  route <br>-Select preferred option  <br>-Request reservation <br>-Accept terms and conditions (incl. payment) <br>-Get reservation confirmation|TOMP WG (2019)|
+|Booking Process|The process involving those steps necessary to make a reservation, possibly including: -Query of  route <br/>-Select preferred option  <br>-Request reservation <br/>-Accept terms and conditions (incl. payment) <br>-Get reservation confirmation|TOMP WG (2019)|
 |Booking State|The situation at a particular time during the booking process.	|TOMP WG (2019)|
 |- Started	|User requested the usage or reservation of an asset(s) or a seat(s). 	|TOMP WG (2019)|
 |- Pending	|The requested seat(s) or asset(s) is/are temporary reserved for the user. Reservation is pending for payment.|TOMP WG (2019)|	
