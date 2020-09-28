@@ -8,10 +8,10 @@ Currently, the payment module supports only reporting and requesting payments. T
 
 **Functions between MaaS-provider and Transport Operator**
 
-|Category|Function|User Story<br>(See Appendix A.4)|
-|---|---|---|---|
+| Category | Function | User Story (See Appendix A.4 )|
+|---|---|---|
 |Payment/PrePay|Request / receive payment <> Request / receive payment	|1.2; 1.3|
-Payment/PostPay|Request / receive payment <> Request / receive payment	|1.2; 1.3|
+|Payment/PostPay|Request / receive payment <> Request / receive payment	|1.2; 1.3|
 
 _Table 6. Functions between the MPs and TOs within the Payment process_  
 
