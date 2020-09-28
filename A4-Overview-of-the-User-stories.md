@@ -45,8 +45,8 @@ By using these three perspectives, the chances are increased that all necessary 
 | What | I want to receive a single INVOICE for my entire trip |
 | Why | To simplify my cost overview |
 | Required for MaaS | INVOICE = yes |
-| Existing API description ||
-| Comments ||
+| Existing API description | |
+| Comments | |
 
 
 | **Definition** | **Meaning** |
@@ -56,19 +56,19 @@ By using these three perspectives, the chances are increased that all necessary 
 | What | I want to give a RATING and see other ratings of a transport operator |
 | Why | To leave my feedback or determine if I want to use a certain transport operator |
 | Required for MaaS | RATING = optional |
-| Existing API description ||
-| Comments ||
+| Existing API description | |
+| Comments | |
 
 
-| **Definition** | **Meaning** |
-| --- | --- |
+| ** Definition** | **Meaning** |
+| ----------- | --- |
 | Item | 1.5 |
 | Who | As a USER |
 | What | I want to be able to REPORT an issue |
 | Why | In case the asset I want to use has a problem/damage/issue |
 | Required for MaaS | REPORT = yes |
-| Existing API description ||
-| Comments | Maybe this doesn't have to be available in an API, but needs to be covered by B2B arrangements. A User wants the MaaS Provider to solve any issues, as this is their travel interface. A booking should only be made if an asset has no known technical issues, a transport operator should facilitate this. |
+| Existing API description | |
+| Comments | Maybe this doesn't have to be available in an API but needs to be covered by B2B arrangements.  A User wants the MaaS Provider to solve any issues, as this is their travel interface.  A booking should only be made if an asset has no known technical issues, a transport operator should facilitate this. |
 
 
 | **Definition** | **Meaning** |
@@ -101,7 +101,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | Item | 1.7 |
 | Who | As a USER |
 | What | I want to receive SUPPORT during my trip |
-| Why | In case I want to be guided along my travel, get additional suggestions or need any kind of support. |
+| Why | In case I want to be guided along with my travel, get additional suggestions or need any kind of support. |
 | Required for MaaS | SUPPORT = yes |
 | Existing API description ||
 | Comments | Added in v0.9 |
@@ -288,7 +288,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | Why | In case of problems, emergencies or other issues |
 | Required for MaaS | CONTACT = yes |
 | Existing API description ||
-| Comments | A transport operator can give specific support about the asset in case of issues. A direct link between user and transport operator is required, the MaaS Provider can facilitate this link through their service (see also item 2.8). |
+| Comments | A transport operator can give specific support about the asset in case of issues.  A direct link between user and transport operator is required, the MaaS Provider can facilitate this link through their service (see also item 2.8). |
 
 | **Definition** | **Meaning** |
 | --- | --- |
