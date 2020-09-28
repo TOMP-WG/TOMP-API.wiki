@@ -9,21 +9,22 @@ Figure 1 below depicts the concept of having a standard-based Application Progra
 ![Fig. 1: The standard-based API for Transport Operators to/from MaaS providers](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki_F1_Standards_based_API.png?raw=true)
 _Fig. 1: The standard-based API for Transport Operators to/from MaaS providers_
 _(Source: MaaS program of the Dutch Ministry of Infrastructure and Water Management)_
-
+<br/><br/>
 ## Goal of the blueprint
 In this Blueprint for an API for TOs and MPs (the TOMP-API) we look into the necessary functional requirements for the interoperability between transport operators and MaaS Providers. The goal of this document is to:
 * Define the necessary scope for full interoperability between TOs for the deployment of MaaS services, always keeping the customer journey in mind to determine which API calls are needed between TOs and MPs.
 * Define the necessary parameters and values to fulfil this scope.
 * Define the available parameters in various already available APIs and propose amendments where applicable.
-
+<br/><br/>
 
 ## Who is involved?
 This document has been written to consolidate the work of the Transport Operators and MaaS Providers - Working Group (TOMP-WG). The TOMP-WG is an initiative started in the Netherlands by the _Ministry of Infrastructure and Water Management_ in 2018. The goal of the group is to provide standardised APIs to facilitate the development of the MaaS ecosystem. TOMP is used as standard for the seven MaaS pilots in The Netherlands.  Since 2020 the TOMP-WG has been moved to become an open-source foundation with an international scope. A list with all collaborators, companies and stakeholders involved in the current design and development of the TOMP-API is provided in the [Appendix](https://github.com/TOMP-WG/TOMP-API/wiki/A5-Authors%2C-Architects%2C-collaborators-and-stakeholders-involved). 
+<br/><br/>
 
 ## What is in this version?
 The first implementations of the TOMP-API took place in the last couple of months which allowed us to improve the API based on the lessons learned. The API is now capable of describing a full MaaS journey. Only minor changes have been added to this Dragonfly version. 
 
 These results are especially reflected in a simplified object model in the planning phase (flattened the object structure of the leg) and a new endpoint with self-describing facilities was created. This last one is needed for (inter)national scale-up, to be informed of what the addressed TO is capable of. 
 
-The digital version of the API is available for consultation at [Swaggerhub](https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/).
+The digital version of the API is available for consultation at Swaggerhub : https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/.
 
