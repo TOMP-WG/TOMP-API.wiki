@@ -13,4 +13,4 @@ This section shows examples of parties and transport operators that have adopted
 
 ### Powered by 
 
-![TOMP logo](https://github.com/TOMP-WG/website/blob/master/wiki/images/TOMP%20WG%20grey.png?raw=true)
+![TOMP logo](https://github.com/TOMP-WG/website/blob/master/wiki/images/tompwg_logo.jpg?raw=true)
