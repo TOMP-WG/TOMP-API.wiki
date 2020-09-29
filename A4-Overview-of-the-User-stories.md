@@ -29,7 +29,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | STARTLOCATION = yes, DESTINATION = conditional |
 | Existing API description | GBFSMaaS-API |
 | Comments | Some transport operators require the asset to be brought back to a specific station or zone. This requires knowledge about the desired destination or trip (single, return, multi-leg). |
-| &nbsp;| |
+| | |
 | Item | 1.2 |
 | Who | As a USER |
 | What | I want to know the PRICING of my trip |
@@ -37,7 +37,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | PRICING = yes |
 | Existing API description | GBFS |
 | Comments ||
-| &nbsp;| |
+| | |
 | Item | 1.3 |
 | Who | As a USER |
 | What | I want to receive a single INVOICE for my entire trip |
@@ -45,7 +45,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | INVOICE = yes |
 | Existing API description | |
 | Comments | |
-| &nbsp;| |
+| | |
 | Item | 1.4 |
 | Who | As a USER |
 | What | I want to give a RATING and see other ratings of a transport operator |
@@ -53,7 +53,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | RATING = optional |
 | Existing API description | |
 | Comments | |
-| &nbsp;| |
+| | |
 | Item | 1.5 |
 | Who | As a USER |
 | What | I want to be able to REPORT an issue |
@@ -61,7 +61,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | REPORT = yes |
 | Existing API-description | |
 | Comments | Maybe this doesn't have to be available in an API but needs to be covered by B2B arrangements.<br/> A User wants the MaaS Provider to solve any issues, as this is their travel interface.<br/> A booking should only be made if an asset has no known technical issues, a transport operator should facilitate this. |
-| &nbsp;| |
+| | |
 | Item | 1.6 |
 | Who | As a USER |
 | What | I want to be able to select an asset-based on COMPETENCES of the vehicle |
@@ -69,7 +69,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | COMPETENCES = yes |
 | Existing API description | GBFS+ |
 | Comments | E.g., selection of the number of seats, type of vehicle, range, fuel type etc. |
-| &nbsp;| |
+| | |
 | Item | 1.7 |
 | Who | As a USER |
 | What | I want to receive SUPPORT during my trip |
