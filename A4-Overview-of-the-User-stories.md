@@ -229,9 +229,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | Required for MaaS | RATING = optional |
 | Existing API description ||
 | Comments | A transport operator might want to rate a user or determine if a user is allowed to use an asset-based on their rating |
-
-| **Definition** | **Meaning** |
-| --- | --- |
+| | |
 | Item | 3.6 |
 | Who | As a TRANSPORT OPERATOR |
 | What | I want to be able to receive USER AUTHENTICATION |
