@@ -1,7 +1,7 @@
 
 # A.1 List of terms and definitions
 
-This appendix presents the terms and definitions that served as a reference for the development of the functionalities covered by the TOMP API.
+This appendix presents the terms and definitions that served as a reference for the development of the functionalities covered by the TOMP-API.
 
 |TERM|DEFINITION|SOURCE|
 | --- | ------- | ---- |
