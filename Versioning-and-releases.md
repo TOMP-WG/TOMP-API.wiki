@@ -11,4 +11,4 @@ Changes in the API are inevitable since we are exploring a new field and knowled
 |TOMP 0.9.0 <br/> (prerelease Dragonfly)| July 2020|	Added simplified object model in planning phase and a self-describing endpoint|
 |TOMP 1.0.0 <br/>(Dragonfly)	|September 2020|	Minor changes and feedback from first full implementations|
 
-_Table 1. Overview of all TOMP API releases_
+_Table 1. Overview of all TOMP-API releases_
