@@ -1,18 +1,19 @@
 
 # Booking
 
-Booking is the phase where the User will commit to a certain travel option offered by the MaaS Provider (MP). This can be a result of the Planning phase, or in case Users know exactly which ticket or booking they want, the result of a new booking request directly. Table 2 presents the functions between MPs and TOs within this process, which relate to the user stories presented earlier in §4 and to available API calls from similar API specifications.
+Booking is the phase where the User will commit to a certain travel option offered by the MaaS Provider (MP). This can be a result of the Planning phase, or in case Users know exactly which ticket or booking they want, the result of a new booking request directly. Table 3 presents the functions between MPs and TOs within this process, which relate to the user stories presented earlier in §4 and to available API calls from similar API specifications.
 
-Table 2. Functions between the MaaS Provider and Transport Operator within the booking process
+
 |Category|Function|User Story See Appendix A.4 |Reference|
 |---|---|---|---|
 |Booking|Make booking request > Process booking|1.6; 2.5; 3.1; 3.2|Booking > POST/bookings/ |
 |Booking|Provide User Authentication > Request User Authentication|3.3; 3.4; 3.6|Components/securityschemes [from MaaS Alliance API] |
 |Booking|Cancel / Modify Booking |1.5; 2.9; 3.8|Booking > PUT /bookings/{id}|
 
-In addition, Table 3 describes the transition states that take place during the Booking process. All these states are helpful to understand the steps and actions within the process of making a reservation. The Booking states are also indicated in the operational flow presented in Fig. 6.
+_Table 3. Functions between the MaaS Provider and Transport Operator within the booking process_
 
-Table 3. Transition states of the Booking process
+In addition, Table 4 describes the transition states that take place during the Booking process. All these states are helpful to understand the steps and actions within the process of making a reservation. The Booking states are also indicated in the operational flow presented in Fig. 6.
+
 |Phase|State||
 |---|---|---|
 |Planning|Availability check|In the planning phase, a MP can check the real-time **availability of assets** from a TO. In this way, a MP can offer their Users an overview of which assets and options are currently available following the User's request (for a specific mode, a specific location or other User conditions). A time-to-live can optionally be added to the response to show the User how long the information will be valid for. Just before presenting the results to the user add `booking-intent = true` to get booking ids.|
@@ -25,6 +26,8 @@ Table 3. Transition states of the Booking process
 |	|Finished|Once the asset is returned, the leg is considered completed and the booking state is changed to **FINISHED**.|
 |Additional States|Cancelled|	If the asset confirmation is cancelled by the MP (which could also happen upon request from the User), the Booking State changes to **CANCELLED**, and the corresponding terms and conditions for cancellations between TOs and MPs apply. If the asset confirmation is cancelled by the TO (in case of a broken-down vehicle, late return etc.), the booking state changes to **CANCELLED**, and the corresponding terms and conditions for cancellations between TOs and MPs apply.|
 |	|Conditional_Confirmed|Booking state for TOs that cannot immediately confirm a booking (due to e.g. planning issues). The **CONDITIONAL-CONFIRMED** state can be set by the TO to inform that a reservation it’s not yet completely confirmed. Whenever the subcontractor confirms, the booking state will change to CONFIRMED. The **CONDITIONAL_CONFIRMED** state is also limited by a time-to-postponed-commitment, if the time has expired, the booking state will become EXPIRED.|
+
+_Table 4. Transition states of the Booking process_
 
 # Booking operations
 
