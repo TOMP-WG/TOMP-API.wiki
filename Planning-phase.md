@@ -43,7 +43,7 @@ POST https://exampleTO.com​/plannings/?booking-intent=false
       "requirements": []
     }
 ```
-This information can be used to a) give more accurate prices (age), b) return only the assets that are appropriate for the travellers (license-check or (discount) cards). The requirements can be provided per user.
+This information can be used to a) give more accurate prices (based on age), b) return only the assets that are appropriate for the travellers (license-check or (discount) cards). The requirements can be provided per user.
 
 On the other hand, if a TO requires personal information (like driver license) and it's not provided in the planning call, the TO can put in the result a condition: 'conditionRequireBookingData'. The MP should provide the requested data with the booking, otherwise the TO can reject the booking.
 
