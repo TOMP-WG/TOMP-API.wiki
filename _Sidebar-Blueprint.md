@@ -21,4 +21,4 @@
 [[A3 APIs available on the transportation ecosystem]]<br>
 [[A4 Overview of the User stories]]<br>
 [[A5 Authors, Architects, collaborators and stakeholders involved]]<br>
-[[A6 Adoption and Implementation of the TOMP API]]<br/>
+[[A6 Adoption and Implementation of the TOMP-API]]<br/>
