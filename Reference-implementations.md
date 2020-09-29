@@ -4,9 +4,10 @@
 To facilitate a quick and smooth implementation, several examples, explanations and step-by-step guidelines are provided in the TOMP API Wiki page (https://github.com/TOMP-WG/TOMP-API/wiki).
 
 
-As a result, during the past few months, several parties (both TOs and MPs) have started to implement the TOMP API. These implementations however, have been in most cases limited in scope and/or adaptations of the intended standard. On the other hand, none of the implementers has encountered major impediments with the implementation of the TOMP API.
+As a result, during the past few months, several parties (both TOs and MPs) have started to implement the TOMP API. These implementations however have been in most cases limited in scope and/or adaptations of the intended standard. On the other hand, none of the implementers has encountered major impediments with the implementation of the TOMP API.
 
-To have an overview of the latest implementations, the TOMP Working Group conducted an internal survey to explore the level of implementation among members of the group. A summary of the results of this survey is presented in the table below:
+To have an overview of the latest implementations, the TOMP Working Group conducted an internal survey to explore the level of implementation among members of the group. A summary of the results of this survey is presented in table 9 below:
+
 |What|Type|Amount|
 |---|----|---|
 |Type of implementer|Bike Rental|3|
@@ -24,3 +25,5 @@ To have an overview of the latest implementations, the TOMP Working Group conduc
 ||Unclear|10%|
 |Security|Custom|70%|
 ||None|30%|
+
+_Table 9. Implementation survey results._
