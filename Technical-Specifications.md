@@ -13,3 +13,4 @@ Other quality specifications are:
 |Pagination of API-responses|t.b.d. after testing of v. 1.1/1.2|
 |Rate limiting|t.b.d. after testing of v. 1.1/1.2|
 
+_Table 10. Quality specifications, specific for the TOMP API_
