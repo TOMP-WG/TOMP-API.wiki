@@ -1,4 +1,4 @@
-The planning phase is quite simple with respect to the API: the Transport Operators (TO's or TSP's) can be asked what assets they have available. This can be done using a request with fields like: from location, to location, timestamp to start, timestamp to end, the amount of travellers and their (dis)abilities.
+The planning phase is quite simple with respect to the API: the Transport Operators (TOs) can be asked what assets they have available. This can be done using a request with fields like: from location, to location, timestamp to start, timestamp to end, the amount of travellers and their (dis)abilities.
 
 The TO should return the available asset types and per asset type the physical assets (if applicable).
 Some examples:
@@ -47,7 +47,7 @@ This information can be used to a) give more accurate prices (based on age), b) 
 
 On the other hand, if a TO requires personal information (like driver license) and it's not provided in the planning call, the TO can put in the result a condition: 'conditionRequireBookingData'. The MP should provide the requested data with the booking, otherwise the TO can reject the booking.
 
-The 'planning-options' call can be made to all known TO's. They should respond very quickly on this request. <br> Therefore it's advisable to implement this with with simple conditions (like operating area, opening times). <br>
+The 'planning-options' call can be made to all known TOs. They should respond very quickly on this request. <br> Therefore it's advisable to implement this with with simple conditions (like operating area, opening times). <br>
 This is an example response. It says that there is one bike available for the requested leg:
 ```http
 {
@@ -110,7 +110,7 @@ In the response are 'conditions'. These are conditions the TO is requesting. The
 We've chosen to add a [[Fare construction]]. Instead of just supplying an exact or estimated amount of money, we supply the 'calculation rules'. This can be a fixed price, but also scaled prices.
 
 ### Just before giving options to the end user ###
-After the MP has constructed a route, possibly containing multiple legs, the MP must call the TO's once again to provide id's per option. These ID's can be used to communicate between MP and TO:
+After the MP has constructed a route, possibly containing multiple legs, the MP must call the TOs once again to provide IDs per option. These IDs can be used to communicate between MP and TO:
 ```http
 POST https://exampleTO.com​/plannings/?bookingIntent=true
 {
@@ -134,4 +134,4 @@ The result will contain id's now:
   ]
 }
 ```
-The MP can now give the routes to the end user. The end user can simply select a route and the MP can book the legs in the route for the end user, just by booking a provided trip using it's provided id, but that's in the next phase.
+The MP can now give the routes to the end user. The end user can simply select a route and the MP can book the legs in the route for the end user, just by booking a provided trip using its provided ID, but that's in the next phase.
