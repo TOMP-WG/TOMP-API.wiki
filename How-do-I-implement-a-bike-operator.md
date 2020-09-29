@@ -10,7 +10,7 @@ Operator information<br>
 
 Planning<br>
 * If the user wants to book it, he can click on it, this fires a /planning-options/, fill in the planning-check the property "useAssets" with the id of the asset from the bluetooth device. Don't forget to set the property "provideIds" to true.
-* the TO has to return only this asset as planning option (of course, it might be several times in the results, for several reasons, like with/without ensurance etc).
+* the TO has to return only this asset as planning option (of course, it might be several times in the results, for several reasons, like with/without insurance etc).
 
 Booking<br>
 * normal way, no specific items
