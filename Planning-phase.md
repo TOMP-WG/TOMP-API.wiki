@@ -105,7 +105,7 @@ If the TO is offering specific assets, the physical asset should be returned. Or
 In case for a 'upfront planning' the result normally will be containing 'asset types'. The physical asset can be attached (if needed/wanted) later on in the process.
 <br>
 #### Conditions
-In the response are 'conditions'. These are conditions the TO is requesting. These conditions can like be 'conditionReturnArea', 'conditionPostponedCommit', 'conditionDeposit', ... In the results there can be references to these conditions (so they don't need to be repeated).<br>
+In the response are 'conditions'. These are conditions the TO is requesting. These conditions can like be 'conditionReturnArea', 'conditionPostponedCommit', 'conditionDeposit', ... <br>
 #### Fare
 We've chosen to add a [[Fare construction]]. Instead of just supplying an exact or estimated amount of money, we supply the 'calculation rules'. This can be a fixed price, but also scaled prices.
 
