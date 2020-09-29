@@ -52,7 +52,7 @@ https://github.com/efel85/TOMP-API/blob/master/documents/Woordenboek%20Reizigers
 ||ZR-04|Public transport stop at max 500 meters|
 ||ZR-05|Public transport stop at max 1000 meters|
 ||ZR-06|public transport stop at (variable) meters|
-||ZR-07|Public transport stop: required - accessible by motor|
+||ZR-07|Public transport stop: required - motorically accessible|
 ||ZR-08|Public transport stop: required - non-visual|
 ||ZR-09|Transfers: max 0 times|
 ||ZR-10|Transfers: max 1 times|
