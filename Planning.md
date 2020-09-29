@@ -66,7 +66,7 @@ This information can be used to a) give more accurate prices (age), b) return on
 
 On the other hand, if a TO requires personal information (like driver license) and it's not provided in the planning call, the TO can put in the result a condition: 'conditionRequireBookingData'. The MP should provide the requested data with the booking, otherwise the TO can reject the booking.
 
-The 'planning-options' call can be made to all known TO's. They should respond very quickly on this request.  
+The 'planning-options' call can be made to all known TOs. They should respond very quickly on this request.  
 Therefore it's advisable to implement this with simple conditions (like operating area, opening times).  
 This is an example response. It says that there is one bike available for the requested leg:
 ```http
@@ -130,7 +130,7 @@ In the response are 'conditions'. These are conditions the TO is requesting. The
 We've chosen to add a [[Fare construction]]. Instead of just supplying an exact or estimated amount of money, we supply the 'calculation rules'. This can be a fixed price, but also scaled prices.
 
 ### Just before giving options to the end-user ###
-After the MP has constructed a route, possibly containing multiple legs, the MP must call the TO's once again to provide id's per option. These ID's can be used to communicate between MP and TO:
+After the MP has constructed a route, possibly containing multiple legs, the MP must call the TOs once again to provide id's per option. These IDs can be used to communicate between MP and TO:
 ```http
 POST https://exampleTO.com​/plannings/?bookingIntent=true
 {
