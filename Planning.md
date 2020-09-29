@@ -26,6 +26,7 @@ Some examples:
 
 The planning comes in 2 flavours: with or without booking intent. If you (MP) are just investigating the options the TO can deliver, use the 'without booking intent' way. When you (MP) have constructed a trip (consisting out of multiple legs), you have to "prereserve" the legs by calling the 'planning with booking intent'. The TO has to respond with a leg they can fulfil (otherwise none), including an ID that can be used throughout the process.
 
+<br/><br/>
 ### Routing ###
 The MP (MaaS Provider) can (optional!) call this endpoint on the TO's side to ask for the available assets during the routing phase:
 ```http
