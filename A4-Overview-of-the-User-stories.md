@@ -231,7 +231,8 @@ By using these three perspectives, the chances are increased that all necessary 
 | Comments | A transport operator might want to rate a user or determine if a user is allowed to use an asset-based on their rating |
 
 | **Definition** | **Meaning** |
-| | |
+| --- | --- |
+| Item | 3.6 |
 | Who | As a TRANSPORT OPERATOR |
 | What | I want to be able to receive USER AUTHENTICATION |
 | Why | To confirm the identity of the USER using my asset |
