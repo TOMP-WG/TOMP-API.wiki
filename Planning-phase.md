@@ -123,7 +123,7 @@ POST https://exampleTO.com​/plannings/?bookingIntent=true
   "users": [ ... ]
 }
 ```
-The result will contain id's now:
+The result will contain IDs now:
 ```http
 {
   "legOptions": [
