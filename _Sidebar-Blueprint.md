@@ -9,7 +9,7 @@
     - [[Planning Module|Planning]]<br/>
     - [[Booking Module|Booking]]<br/>
     - [[Trip Execution Module|Trip Execution]]<br/>
-    - [[Payment Module|Payment blueprint]]<br/>
+    - [[Payment Module|Payment module]]<br/>
     - [[Support Module|Support]]  
 [[Meta-Information]]<br/>
 [[Reference implementations]]  
