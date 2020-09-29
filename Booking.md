@@ -99,10 +99,7 @@ The result will be a booking object, in state COMFIRMED. The webhook in the book
   "meta": []
 }
 ```
-
-In case of an expired or cancelled booking option, the TO can send a POST booking-option to the MP (as described in the API) or -in case a webhook is provided- call the webhook for these operations. The MP can also call the TO to cancel the booking-option.
-
-In case of assets that will be opened offline, the 'token' should provide the information to open the asset.  
+In case of assets that will be opened offline, the 'token' should provide the information to open the asset. 
 
 So, the route is booked, the user can be informed everything is OK. The trip can be made. Look at the next section: trip execution.
 
