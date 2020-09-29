@@ -1,7 +1,7 @@
 
 # Meta Information
 
-The TOMP API contains a self-describing endpoint (/operator/meta). This endpoint contains information about the endpoints that are implemented and a series of ‘process identifiers’, describing how the process flow around these endpoints should be. Alternatives like HATEOAS don’t cover the required functionality. These Process Identifiers are described in the wiki on Github (https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers).
+The TOMP-API contains a self-describing endpoint (/operator/meta). This endpoint contains information about the endpoints that are implemented and a series of ‘process identifiers’, describing how the process flow around these endpoints should be. Alternatives like HATEOAS don’t cover the required functionality. These Process Identifiers are described in the wiki on Github (https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers).
 
 For example, in the planning module, there is the process identifier ‘ASSET_BASED’, telling that the TO provides nearby assets to end-users in the near future. It supports the pick-up-and-go scenario. The MP cannot reserve assets from this TO as long they don’t provide ‘PLANNING_BASED’ as well.
 
