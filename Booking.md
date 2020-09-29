@@ -30,7 +30,7 @@ Table 3. Transition states of the Booking process
 
 ![STD Booking](https://github.com/TOMP-WG/website/blob/master/wiki/images/bookingphase-states.png?raw=true)
 
-The first step in making a booking is for the MP to post a call to the _​/bookings-options_ end point to let the TO's know that this he's intending to book this asset for the requested leg.
+The first step in making a booking is for the MP to post a call to the _​/bookings-options_ end point to let the TO's know that he's intending to book this asset for the requested leg.
 
 If the TO requested extra data (using the conditionRequireBookingData), this data should also be included in the posted fields, like the customer data in the example below.
 
@@ -65,13 +65,10 @@ The example result below is a booking object in the state PENDING:
       "meta": []
     }
   },
-  "webhook": "https://myMSP.com/booking/746ac-48792bb-746dac3/events",
   "meta": []
 }
 ```
-The optional webhook is intended for communicating state changes like expires or cancels to the MP. If there is no webhook property, the TO should call the end points in the API to communicate with the MP.
-
-After sending the request to all required TO's - and they all responded with a confirmation, the MP will have to send a POST request with the operation 'COMMIT' in it to change the booking-option into a real booking.
+After sending the request to all required TOs - and they all responded with a confirmation, the MP will have to send a POST request with the operation 'COMMIT' in it to change the booking-option into a real booking.
 
 ```http
 POST https://exampleTO.com/booking/{id}/events/
@@ -99,7 +96,6 @@ The result will be a booking object, in state COMFIRMED. The webhook in the book
       "meta": []
     }
   },
-  "webhook": "https://myMSP.com/booking/746ac-48792bb-746dac3/events",
   "meta": []
 }
 ```
