@@ -11,6 +11,6 @@ In this section, you will find an overview of some parties and transport operato
 
 ![Logo's of TOMP implementors](https://github.com/TOMP-WG/website/blob/master/wiki/images/blueprint_implementing.png?raw=true)
 
-### Powered by;
+### Powered by:
 
 ![TOMP logo](https://github.com/TOMP-WG/website/blob/master/wiki/images/tompwg_logo.jpg?raw=true)
