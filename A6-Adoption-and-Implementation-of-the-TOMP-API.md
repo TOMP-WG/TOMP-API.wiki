@@ -5,11 +5,11 @@ In this section, you will find an overview of some parties and transport operato
 
 ### Working on implementation and/or realization:
 
-![Logo's of TOMP partners](https://github.com/TOMP-WG/website/blob/master/wiki/images/blueprint_cooperating.png?raw=true)
+![Logo's of TOMP partners](https://github.com/TOMP-WG/website/blob/master/wiki/images/blueprint_cooperating.jpg?raw=true)
 
 ### Implemented by: 
 
-![Logo's of TOMP implementors](https://github.com/TOMP-WG/website/blob/master/wiki/images/blueprint_implementing.png?raw=true)
+![Logo's of TOMP implementors](https://github.com/TOMP-WG/website/blob/master/wiki/images/blueprint_implementing.jpg?raw=true)
 
 ### Powered by:
 
