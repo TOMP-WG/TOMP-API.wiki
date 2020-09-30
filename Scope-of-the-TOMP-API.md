@@ -12,5 +12,8 @@ TOMP facilitates the MaaS ecosystem by describing how the communication can be d
 Other items could come in handy, but are not required:
 * a travel right stock (to facilitate exchange of validation/access information),
 * governance organizations (to control legislation)
+* personal data stores
+
+These ecosystem facilities are not yet in place, but will be there in the (near) future. The discovery service is under investigation for development now, the authentication is a needed and the TOMP parties are trying to agree on one way of authentication. In Belgium the personal data stores are under development nowadays. In other words, in the upcoming months the first contours of the ecosystem will show.
 
 EU legislation requires its countries to implement a National Access Point, the discovery service is a part of it. Setting up other services is left to the market.
