@@ -28,3 +28,5 @@ _Table 8. Transition states of the Payment process_
 
 ![Payment module](https://github.com/TOMP-WG/website/blob/master/wiki/images/Wiki%20F8_Payment.png?raw=true)  
 _Fig. 8: Operational view of the Payment module_
+
+In the near future usable clearing houses will be constructed in the ecosystem (by the market). TOs and MPs can use these clearing houses for frequent payments.
