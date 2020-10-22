@@ -5,8 +5,8 @@ The latest released version is Dragonfly - 1.0.0. The OpenApi (former: swagger) 
 * [[Roadmap]]
 * [[Semantic versioning|Semantic versioning in the TOMP API]]
 * [[Changes per version|Changes]]
-* [[Contribution|A6 Adoption and Implementation of the TOMP API]] ([[short descriptions per organisation|Contribution]])
-* [[Participants]]
+* [[Contribution]]
+* [[Participants|A6 Adoption and Implementation of the TOMP API]] ([[short descriptions per organisation|Participants]]
 
 # Default process
 Base sequence diagram how MP should handle a TO <inline>  
