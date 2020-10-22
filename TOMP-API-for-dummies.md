@@ -9,7 +9,14 @@ The latest released version is Dragonfly - 1.0.0. The OpenApi (former: swagger) 
 * [[Participants]]
 
 # Default process
-Base sequence diagram how MP should handle a TO <inline>
+Base sequence diagram how MP should handle a TO <inline>  
+* [[Planning phase]]
+* [[Booking phase]]
+* [[Trip execution phase - start]]
+* [[Trip execution phase - on route]]
+* [[Trip execution phase - end]]
+* [[Operator information]]
+* [[Payment]]
 
 # TO - operator information
 * [[Meta Information]]
