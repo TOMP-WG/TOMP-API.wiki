@@ -64,7 +64,7 @@ POST https://exampleMP.com/legs/746ac-48792bb-746dac3/events
 ```
 After starting the leg with the end user on board, we have to send 
 ```https
-POST https://exampleTO.com/legs/746ac-48792bb-746dac3/events/
+POST https://exampleMP.com/legs/746ac-48792bb-746dac3/events/
 {
   "operation": "SET_IN_USE",
   "asset": {
