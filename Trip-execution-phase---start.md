@@ -48,7 +48,7 @@ POST https://exampleTO.com/leg/746ac-48792bb-746dac3/events
 The TO can have assets that have to be prepared before they can be used by the end user. For instance a taxi operator or a bike parked in a carousel. Let's say we're a taxi operator. We've scheduled the leg and our taxi driver is leaving the garage. <br>
 We have to inform the MP (and thereby also the end user):
 ```https
-POST https://exampleTO.com/legs/746ac-48792bb-746dac3/events
+POST https://exampleMP.com/legs/746ac-48792bb-746dac3/events
 {
   "operation": "PREPARE",
   "asset": {
