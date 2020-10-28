@@ -12,7 +12,7 @@ This is an example response:
 ```
 [
   {
-    "version": "0.9.0",
+    "version": "1.0.0",
     "baseUrl": "https://dummy-bikes.org/",
     "endpoints": [
       {"method": "POST","path": "/planning-options/","status": "IMPLEMENTED"},
