@@ -10,12 +10,19 @@ The latest released version is Dragonfly - 1.0.0. The OpenApi (former: swagger) 
 
 # Default process
 Base sequence diagram how MP should handle a TO <inline>  
+> The planning phase actually consists out of 1 endpoint, but has 2 modi: one for the routing (returns options, without registrating anything) and one for getting offers (creates offers that can be booked, with a generated id for the complete life cycle). Completely controlled by one query parameter: bookingIntent.
 * [[Planning phase]]
+> The booking is a transactional process. One of the offers of the planning phase is booked (using the generated id). After all the TOs have responded positively to the bookings, each TO has to be confirmed by a commit.
 * [[Booking phase]]
+> Starting a booked 'leg' is dependant of the type of transport ('modality'). A taxi company will send start information indirectly to the end user, while opening a bike will be initiated by the end user. 
 * [[Trip execution phase - start]]
+> While using the asset, there are all kinds of events possible. E.g. the end user can pause the asset.
 * [[Trip execution phase - on route]]
+> The leg ends, the asset has to be returned, closed etc.
 * [[Trip execution phase - end]]
+> Information about the operator. Where does it operatie, what are its opening hours. Most of these endpoints contain static data, except for the available-assets.
 * [[Operator information]]
+> To get an overview of the payments, this module offers an endpoint, but also to report the non-fare based payments (like fines).
 * [[Payment]]
 
 # TO - operator information
