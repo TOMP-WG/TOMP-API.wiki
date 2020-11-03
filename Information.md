@@ -2,7 +2,7 @@ The information endpoint contains a lot of general information about the TO (or 
 | field | required | description |
 | --- | :----- | :------ |
 | systemId | * | identifier for this transport system. This should be globally unique (even between different systems). This Id should be provided by the eco system |
-| language | * | array of supported languages. All requests in this API contain a header field requesting a response in a certain language. Specify here the allowed languages |
+| language | * | array of supported languages. All requests in this API contain a header field (`Content-Language`) requesting a response in a certain language. Specify here the allowed languages |
 | name | * | Full name of the system to be displayed to customers, match Content-Language |
 | shortName | | Optional abbreviation for a system |
 | operator | | Name of the operator of the system, match Content-Language |
