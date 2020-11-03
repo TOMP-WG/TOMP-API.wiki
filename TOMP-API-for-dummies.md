@@ -9,8 +9,10 @@ The latest released version is Dragonfly - 1.0.0. The OpenApi (former: swagger) 
 * [[Participants|A6 Adoption and Implementation of the TOMP API]] ([[short descriptions per organisation|Participants]])
 
 # Default process
-
 ![Default planned trip](https://github.com/TOMP-WG/website/blob/master/wiki/images/planned%20trip.png)  
+  
+[[Operator information]]  
+> Information about the operator. Where does it operatie, what are its opening hours. Most of these endpoints contain static data, except for the available-assets.  
 
 [[Planning phase]]  
 > The planning phase actually consists out of 1 endpoint, but has 2 modi: one for the routing (returns options, without registrating anything) and one for getting offers (creates offers that can be booked, with a generated id for the complete life cycle). Completely controlled by one query parameter: bookingIntent.  
@@ -26,9 +28,6 @@ The latest released version is Dragonfly - 1.0.0. The OpenApi (former: swagger) 
 
 [[Trip execution phase - end]]  
 > The leg ends, the asset has to be returned, closed etc.  
-
-[[Operator information]]  
-> Information about the operator. Where does it operatie, what are its opening hours. Most of these endpoints contain static data, except for the available-assets.  
 
 [[Payment]]  
 > To get an overview of the payments, this module offers an endpoint, but also to report the non-fare based payments (like fines).  
