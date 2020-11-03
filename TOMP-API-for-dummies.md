@@ -12,7 +12,7 @@ The latest released version is Dragonfly - 1.0.0. The OpenApi (former: swagger) 
 ![Default planned trip](https://github.com/TOMP-WG/website/blob/master/wiki/images/planned%20trip.png)  
   
 [[Operator information]]  
-> Information about the operator. Where does it operatie, what are its opening hours. Most of these endpoints contain static data, except for the available-assets.  
+> Information about the operator. Where does it operate, what are its opening hours. Most of these endpoints contain static data, except for the available-assets.  
 
 [[Planning phase]]  
 > The planning phase actually consists out of 1 endpoint, but has 2 modi: one for the routing (returns options, without registrating anything) and one for getting offers (creates offers that can be booked, with a generated id for the complete life cycle). Completely controlled by one query parameter: bookingIntent.  
