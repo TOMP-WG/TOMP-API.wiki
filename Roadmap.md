@@ -1,0 +1,16 @@
+The TOMP WG consists out of 4 sub work groups. Each work group has it's own roadmap, but these consist mostly out of internal milestones. For the API itself these are the milestones we want to reach for:
+
+```
+2020 Q3: version 1.0 - released. Milestone 'Dragonfly'. First implementations have been done.  
+ 
+2020 Q4: version 1.1, containing changes with respect to GBFS 2.0  
+
+2021:    version 1.2, containing the first changes to cope with a MaaS ecosystem - discovery service.  
+       - Operator module extension, possibly with 'terms and conditions' and 'known cards/memberships'  
+
+2021:    version 1.3, changes to cope with MaaS ecosystem - clearing house ?  
+
+mid 2021: version 2.0, version 'Elephant', MaaS ecosystem compliant.  
+
+```
+Each API version can also contain extra functionality, but until the release of 'Elephant' we try to avoid breaking changes and they will be backward compatible with the initial release of 'Dragonfly' (1.0).
