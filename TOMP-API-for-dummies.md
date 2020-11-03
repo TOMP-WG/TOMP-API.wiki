@@ -53,6 +53,9 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 [[Pricing information]]
 > Published pricing plans.
 
+[[Available assets]]
+> The only 'realtime' endpoint in this module. Provides information about classes of assets (like 'Men\'s bike' or 'e-bike')
+
 [[Travel conditions]]
 > This section will be implemented in v1.2. Should contain 'terms and conditions' for the TO.
 
