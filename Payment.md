@@ -19,12 +19,7 @@ The payment phase is for now pretty simple: the MP should pay frequently the mad
 ## What’s now in the API?
 
 * Planning
-  - For the ‘simple leg’ result there is a ‘pricing’ field, containing a fare object. (explained later)
-    - Fare: to describe the fare to pay (e.g., in advance, after the trip)
-  - For the ‘composite leg’ result there is also a ‘pricing’ field, containing the fare for the all the legs underneath.
-    - Simple leg: from a to b
-    - Composite: 1) multiple legs (i.e., with overlays); 2) for brokering purposes
-    - It’s also possible to show the separate prices per part, but the pricing of the whole is the one that counts.
+  - Fare: to describe the fare to pay (e.g., in advance, after the trip)
   - The fare object can be:
     - An indication of the price you have to pay (fixed, e.g., taxi)
     - An agreed price (fixed, e.g., train)
