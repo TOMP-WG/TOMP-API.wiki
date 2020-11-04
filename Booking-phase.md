@@ -1,4 +1,8 @@
-# General #
+
+* [[Cope with ‘Postponed commit’]]
+* [[Providing access data]]
+* [[Cope with Bluetooth|Booking Bluetooth]]
+
 The booking phase is more complex: in a transactional way we have to book all the legs/assets.<br>
 The first step is that the end user will select a route to take. The MP will have to post a call to the 
 ​/bookings-options end point to let the TO's know that this he's intending to book this asset for the requested leg.
