@@ -1,4 +1,5 @@
-## Operator information
+The __Operator information module__ provides more or less static data about the operator, its regions, stations, opening hours, pricing and 'terms and conditions' (since version 1.1). The most important endpoints are described here.
+
 [[Meta Information]]
 > Meta information contains per version the implemented endpoints, the supported scenarios and the [[process identifiers|processIdentifiers]]. This endpoint is introduced for interoperability reasons.
 
