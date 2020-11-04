@@ -11,7 +11,7 @@ There are also a few specific requirements you can possibly have to deal with:
 * [[Requiring specific data]] (like addresses, licenses, phone numbers) for booking
 * [[Return area]]
 * [[Postponed commit]]
-
+  
 __Old page__  
 The TO should return the available asset types and per asset type the physical assets (if applicable).
 Some examples:
