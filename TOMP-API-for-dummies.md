@@ -21,7 +21,7 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 ## Planning phase
 > The planning phase actually consists out of 1 endpoint, but has 2 modi: one for the routing (returns options, without registrating anything) and one for getting offers (creates offers that can be booked, with a generated id for the complete life cycle). Completely controlled by one query parameter: booking-intent. [[more...|Planning phase]]  
 
-[Booking phase](https://github.com/TOMP-WG/TOMP-API/wiki/TOMP-API-for-dummies#booking---to-scenarios)
+## Booking phase
 > The booking is a transactional process. One of the offers of the planning phase is booked (using the generated id). After all the TOs have responded positively to the bookings, each TO has to be confirmed by a commit. [[more...|Booking phase]]  
 
 [[Trip execution phase - start]]  
