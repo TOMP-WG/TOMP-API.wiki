@@ -15,7 +15,7 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 
 ![Default planned trip](https://github.com/TOMP-WG/website/blob/master/wiki/images/planned%20trip.png) 
 
-[Operator information](https://github.com/TOMP-WG/TOMP-API/wiki/TOMP-API-for-dummies#operator-information) 
+## Operator information
 > Information about the operator. Where does it operate, what are its opening hours. Most of these endpoints contain static data, except for the available-assets. [[more...|Operator information]]  
 
 [Planning phase](https://github.com/TOMP-WG/TOMP-API/wiki/TOMP-API-for-dummies#planning---to-scenarios) 
