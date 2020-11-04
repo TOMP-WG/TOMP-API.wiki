@@ -7,6 +7,7 @@ Within the planning phase we destinguish 3 'scenarios':
 
 There are also a few specific requirements you can possibly have to deal with:
 * [[Requiring specific data]] (like addresses, licenses, phone numbers) for booking
+* [[Conditions]]
 * [[Cope with Bluetooth|Planning Bluetooth]]
 
 __Old page__  
