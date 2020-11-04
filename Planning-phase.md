@@ -1,14 +1,14 @@
 The planning phase is quite simple with respect to the API: the Transport Operators (TOs) can be asked what assets they have available. This can be done using a request with fields like: from location, to location, timestamp to start, timestamp to end, the amount of travellers and their (dis)abilities.
 
 Within the planning phase we destinguish 3 'scenarios': 
-* [[Asset based]] : without long term reservation, book and open asset to use
+* [[Asset based]] : without long term reservation, book and open asset to use (e.g. using Bluetooth)
 * [[Planning based]]: long term reservation, assign physical asset later on
 * [[Map based]]: using a map to depict all the available assets to book one
 
 There are also a few specific requirements you can possibly have to deal with:
 * [[Requiring specific data]] (like addresses, licenses, phone numbers) for booking
-* [[Conditions]]
-* [[Cope with Bluetooth|Planning Bluetooth]]
+* [[Return area]]
+* [[Postponed commit]]
 
 __Old page__  
 The TO should return the available asset types and per asset type the physical assets (if applicable).
