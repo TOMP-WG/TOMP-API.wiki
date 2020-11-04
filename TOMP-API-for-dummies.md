@@ -24,17 +24,18 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 ## Booking phase
 > The booking is a transactional process. One of the offers of the planning phase is booked (using the generated id). After all the TOs have responded positively to the bookings, each TO has to be confirmed by a commit. [[more...|Booking phase]]  
 
-[[Trip execution phase - start]]  
-> Starting a booked 'leg' is dependant of the type of transport ('modality'). A taxi company will send start information indirectly to the end user, while opening a bike will be initiated by the end user.   
+## Trip execution phase 
+### Start
+> Starting a booked 'leg' is dependant of the type of transport ('modality'). A taxi company will send start information indirectly to the end user, while opening a bike will be initiated by the end user. [[more...|Trip execution phase - start]]  
 
-[[Trip execution phase - on route]]  
-> While using the asset, there are all kinds of events possible. E.g. the end user can pause the asset.  
+### En route
+> While using the asset, there are all kinds of events possible. E.g. the end user can pause the asset. [[more...|Trip execution phase - on route]]  
 
-[[Trip execution phase - end]]  
-> The leg ends, the asset has to be returned, closed etc.  
+### End
+> The leg ends, the asset has to be returned, closed etc. [[more...|Trip execution phase - end]]  
 
-[[Payment]]  
-> To get an overview of the payments, this module offers an endpoint, but also to report the non-fare based payments (like fines).  
+## Payment
+> To get an overview of the payments, this module offers an endpoint, but also to report the non-fare based payments (like fines). [[more...|Payment]]
 
 # Asset types
 * [[Bike]]
