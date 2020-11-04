@@ -1,4 +1,6 @@
-The planning phase is quite simple with respect to the API: the Transport Operators (TOs) can be asked what assets they have available. This can be done using a request with fields like: from location, to location, timestamp to start, timestamp to end, the amount of travellers and their (dis)abilities.
+The planning phase is quite simple with respect to the API: the Transport Operators (TOs) can be asked what assets they have available. This can be done using a request with fields like: from location, to location, timestamp to start, timestamp to end, the amount of travellers and their (dis)abilities.  
+
+> The planning endpoint has 2 flavours: one for quick searches (booking-intent=false) and one for creating offers (booking-intent=true). The first one is optional, but the TO should take into account that this flavour can be used a lot. Therefore it is not needed to be very accurate; the booking-intent=true should be accurate.
 
 Within the planning phase we destinguish 3 'scenarios': 
 * [[Asset based]] : without long term reservation, book and open asset to use (e.g. using Bluetooth)
