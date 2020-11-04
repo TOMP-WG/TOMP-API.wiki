@@ -5,8 +5,7 @@ The booking phase is more complex: in a transactional way the MP has to book all
 * [[Providing access data]]
 
 ## Default booking workflow
-If the TO requires personal data (using the conditionRequireBookingData), it must be supplied. The result should also contain the requested fields.
-
+The MP wants to book the selected leg from the planning phase. 
 ```http
 POST https://exampleTO.com/bookings/
 {
