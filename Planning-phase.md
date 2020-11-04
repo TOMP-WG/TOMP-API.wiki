@@ -9,7 +9,7 @@ There are also a few specific requirements you can possibly have to deal with:
 * [[Requiring specific data]] (like addresses, licenses, phone numbers) for booking
 * [[Cope with Bluetooth|Planning Bluetooth]]
 
-__Old page__
+__Old page__  
 The TO should return the available asset types and per asset type the physical assets (if applicable).
 Some examples:
 - you (TO) have 3 bikes. There is a request for 8 persons in the area you're serving. You can or deliver 3 results (if they are all available) or deliver none. That's up to you.
