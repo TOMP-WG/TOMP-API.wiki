@@ -12,7 +12,7 @@ POST https://exampleTO.com​/plannings/?booking-intent=false
 }
 ```
 
-__Request__
+## Request
 | field | required | description |
 | ----- | -------- | ----------- | 
 | from  | * | place, containing at least a lon/lat, but can contain a lot more information |
@@ -26,7 +26,7 @@ __Request__
 | userGroups | | array of IDs of user groups. These IDs are not public and only known to the MP and the specific TO |
 | useAssetTypes	| | array of IDs of the asset types. see [[Available assets]]. Assets that can be assigned later on in the trip execution (ASSIGN_ASSET) |
 
-__Response__
+## Response
 | field | required | description | 
 | ----- | -------- | ----------- | 
 | validUntil | * | The time until which the presented options are (likely) available |
