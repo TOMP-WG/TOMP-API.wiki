@@ -36,20 +36,6 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 [[Payment]]  
 > To get an overview of the payments, this module offers an endpoint, but also to report the non-fare based payments (like fines).  
 
-# Modules
-## Booking - TO scenarios
-* [[Cope with ‘Postponed commit’]]
-* [[Providing access data]]
-* [[Cope with Bluetooth|Booking Bluetooth]]
-## Trip execution - TO scenarios
-* [[How to open assets]]
-* [[How to assign assets to a leg]]
-* [[How to send information to end user]]
-* [[How to send information to asset controller (e.g. taxi driver)]]
-* [[ETA / progress]]
-* [[TO controlled legs]]
-## Payment
-
 # Asset types
 * [[Bike]]
 * [[Moped]]
