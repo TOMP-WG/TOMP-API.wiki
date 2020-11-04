@@ -10,7 +10,7 @@ If the TO requires personal data (using the conditionRequireBookingData), it mus
 ```http
 POST https://exampleTO.com/bookings/
 {
-  "id": "746ac-48792bb-746dac3", ** this is the ID provided in the planning phase **
+  "id": "746ac-48792bb-746dac3", <= this is the ID provided in the planning phase
   ...  
 }
 ```
