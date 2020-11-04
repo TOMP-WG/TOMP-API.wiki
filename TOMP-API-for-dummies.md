@@ -43,12 +43,13 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 # Points of attention
 ## Per modalities
 * [[Bike|How do I implement a bike operator]]
-* [[Moped]]
+* [[Taxi|How do I implement a taxi operator]]
+* [[Moped|How do I implement a micromobility operator]]
 * [[(Shared) car]]
-* [[Train]]
-* [[Metro]]
-* [[Bus]]
-* [[Parking facility]]
+* [[Train|How do I implement a public transport operator]]
+* [[Metro|How do I implement a public transport operator]]
+* [[Bus|How do I implement a public transport operator]]
+* [[Parking facility|How do I implement a parking facility (offstreet)]]
 
 ## Other
 * [[Specifying locations]]
