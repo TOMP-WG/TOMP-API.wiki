@@ -39,7 +39,7 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 
 # Points of attention
 ## Per modalities
-* [[Bike]]
+* [[Bike|How do I implement a bike operator]]
 * [[Moped]]
 * [[(Shared) car]]
 * [[Train]]
