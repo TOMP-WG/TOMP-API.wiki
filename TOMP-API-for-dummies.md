@@ -34,6 +34,9 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 ### End
 > The leg ends, the asset has to be returned, closed etc. [[more...|Trip execution phase - end]]  
 
+## Support
+> During the trip execution, incidents or accidents may happen. To handle these kind of situations, the support module is added. [[more...|Support]]
+
 ## Payment
 > To get an overview of the payments, this module offers an endpoint, but also to report the non-fare based payments (like fines). [[more...|Payment]]
 
