@@ -1,13 +1,11 @@
-
+The booking phase is more complex: in a transactional way the MP has to book all the legs/assets at (different) TOs.
+* [[Default booking workflow|Booking phase#Default booking workflow]]
 * [[Cope with ‘Postponed commit’]]
+* [[Cope with 'Required data']]
 * [[Providing access data]]
-* [[Cope with Bluetooth|Booking Bluetooth]]
 
-The booking phase is more complex: in a transactional way we have to book all the legs/assets.<br>
-The first step is that the end user will select a route to take. The MP will have to post a call to the 
-​/bookings-options end point to let the TO's know that this he's intending to book this asset for the requested leg.
-
-If the TO requested extra personal data (using the conditionRequireBookingData), the result should also contain the requested fields.
+## Default booking workflow
+If the TO requires personal data (using the conditionRequireBookingData), it must be supplied. The result should also contain the requested fields.
 
 ```http
 POST https://exampleTO.com/bookings/
@@ -32,20 +30,10 @@ The result can be (=booking object):
     "phone": "string"
   },
   "state": "PENDING", ** this is a new booking in state pending **
-  "terms": "some text",
-  "token": {
-    "validityDuration": {
-      "from": 1546336800,
-      "to": 1546336800,
-      "meta": []
-    }
-  },
-  "webhook": "https://myMSP.com/booking/746ac-48792bb-746dac3/events",
-  "meta": []
+  ...
 }
 ```
-The webhook is optionally provided to send e.g. expires or cancels to the MP. If there is no webhook property, the TO should call the end points in this API to communicate with the MP.
-
+  
 After sending the request to all needed TO's - and they all responded positively, the MP will have to send a POST request with the operation 'COMMIT' in it to change the booking-option into a real booking.
 
 ```http
@@ -54,28 +42,13 @@ POST https://exampleTO.com/booking/{id}/events/
   "operation": "COMMIT"
 }
 ```
-The result will be a booking object, in state COMFIRMED. The webhook in the booking object can be used to communicate from TO to MP about the asset or booked leg.
-
+The result will be a booking object, in state COMFIRMED.  
 ```
 {
   "id": "746ac-48792bb-746dac3",
-  "customer": {
-    "id": 123456,
-    "firstName": "John",
-    "lastName": "Doe",
-    "phone": "string"
-  },
+  ...
   "state": "CONFIRMED", ** this is a confirmed booking **
-  "terms": "some text",
-  "token": {
-    "validityDuration": {
-      "from": 1546336800,
-      "to": 1546336800,
-      "meta": []
-    }
-  },
-  "webhook": "https://myMSP.com/booking/746ac-48792bb-746dac3/events",
-  "meta": []
+  ...
 }
 ```
 
