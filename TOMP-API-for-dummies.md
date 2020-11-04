@@ -13,7 +13,7 @@ The actual workflow of the TOMP API is simple. The scenario for a __planned trip
 
 If the end user __doesn't want to plan__ ("pick up and go"), the actual activity diagram stays the same, the only thing that changes is that the planning doesn't need to look for availability, but can directly request a asset with booking-intent, providing the asset it wants to use.  
 
-![Default planned trip](https://github.com/TOMP-WG/website/blob/master/wiki/images/planned%20trip.png) 
+<img align="right" src="https://github.com/TOMP-WG/website/blob/master/wiki/images/planned%20trip.png">
 
 ## Operator information
 > Information about the operator. Where does it operate, what are its opening hours. Most of these endpoints contain static data, except for the available-assets. [[more...|Operator information]]  
@@ -37,7 +37,8 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 ## Payment
 > To get an overview of the payments, this module offers an endpoint, but also to report the non-fare based payments (like fines). [[more...|Payment]]
 
-# Asset types
+# Points of attention
+## Per modalities
 * [[Bike]]
 * [[Moped]]
 * [[(Shared) car]]
@@ -46,12 +47,12 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 * [[Bus]]
 * [[Parking facility]]
 
-# Points of attention
+## Other
 * [[Specifying locations]]
 * [[GDPR]]
 * [[Multi-leg results]]
 
-# Eco system relations
+## Eco system relations
 * [[Discovery service]]
 * [[Clearing house]]
 * [[Personal Data Store]]
