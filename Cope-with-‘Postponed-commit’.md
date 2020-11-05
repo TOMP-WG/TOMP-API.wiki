@@ -4,8 +4,7 @@ __Step 1:__ The MP wants to book the selected leg from the planning phase, but s
 ```http
 POST https://exampleTO.com/bookings/
 {
-  "id": "746ac-48792bb-746dac3", <= this is the ID provided in the planning phase
-  ...  
+  "id": "746ac-48792bb-746dac3", // provided in planning phase
 }
 ```
 The result must be a booking in PENDING state, unless it is rejected by the TO for some reason.
