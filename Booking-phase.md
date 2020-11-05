@@ -5,7 +5,7 @@ The booking phase is more complex: in a transactional way the MP has to book all
 * [[Providing access data]]
 
 ## Default booking workflow
-The MP wants to book the selected leg from the planning phase. 
+__Step 1:__ The MP wants to book the selected leg from the planning phase. 
 ```http
 POST https://exampleTO.com/bookings/
 {
@@ -22,10 +22,10 @@ The result must be a booking in PENDING state, unless it is rejected by the TO f
 }
 ```
   
-After sending the request to all needed TO's - and they all responded positively, the MP will have to send a POST request with the operation 'COMMIT' in it to change the booking-option into a real booking.
+__Step 2:__ After sending the request to all needed TO's - and they all responded positively, the MP will have to send a POST request with the operation 'COMMIT' in it to change the booking-option into a real booking.
 
 ```http
-POST https://exampleTO.com/bookings/{id}/events/
+POST https://exampleTO.com/bookings/746ac-48792bb-746dac3/events/
 {
   "operation": "COMMIT"
 }
@@ -38,5 +38,10 @@ The result will be a booking object, in state COMFIRMED. The leg is now committe
   ...
 }
 ```
-
-In case of an expired or cancelled booking option, the TO can send a POST booking to the MP (as described in the API). The MP can also call the TO to cancel the booking. In both cases it probably will have financial consequences.
+If any of the TOs responds negative (state: REJECTED), the other TOs have to be informed that the complete trip is cancelled. This must be done using the same endpoint again, only now with a `CANCEL` operation: 
+```http
+POST https://exampleTO.com/bookings/746ac-48792bb-746dac3/events/
+{
+  "operation": "CANCEL"
+}
+```
