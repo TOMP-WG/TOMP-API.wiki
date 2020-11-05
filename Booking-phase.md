@@ -12,6 +12,8 @@ The booking phase is more complex: in a transactional way the MP has to book all
 ## Provide tickets or access data
 > Some TOs provide tickets or access data directly in the booking process. Others might postpone this until the trip starts. But for these who want to provide it immediately, [[this|Providing access data]] information is needed.  
 
+<img align="right" src="https://github.com/TOMP-WG/website/blob/master/wiki/images/default-booking-process.png">
+
 ## Default booking workflow
 __Step 1:__ The MP wants to book the selected leg from the planning phase. 
 ```http
