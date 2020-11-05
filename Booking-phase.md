@@ -1,7 +1,7 @@
 The booking phase is more complex: in a transactional way the MP has to book all the legs/assets at (different) TOs.
 
 ## Default workflow
-> First, the default workflow for booking is described. This is generic for every booking. Book the offer from the [[Planning phase]], for each leg in the trip, and after that, commit all the legs. [[more...|Default booking workflow|Booking phase#Default booking workflow]]  
+> First, the default workflow for booking is described. This is generic for every booking. Book the offer from the [[Planning phase]], for each leg in the trip, and after that, commit all the legs. [[more...|Booking phase#Default booking workflow]]  
 
 ## No immediate confirmation
 > The generic flow will be changed a little to cope with TOs that cannot directly guarantee the leg ("Postponed commit scenario"). Instead of ending a booking in a `CONFIRMED` state, the state be `CONDITIONAL_CONFIRMED`. The MP has to wait for a `COMMIT` or a `DENY` from the TO side. [[more...|Cope with ‘Postponed commit’]]  
