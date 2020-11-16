@@ -11,6 +11,7 @@ See also [[Postponed commit in planning phase|Postponed commit]].
 
 ## Personal data for validation
 > The TO can request personal information for validation or to check it's terms and conditions. This can be done by returning a specific condition in the planning phase, this information has to be delivered in the booking. [[more...|Cope with 'Required data']]  
+See also [[Require data in planning phase|Requiring specific data]].  
 
 ## Provide tickets or access data
 > Some TOs provide tickets or access data directly in the booking process. Others might postpone this until the trip starts. But for these who want to provide it immediately, [[this|Providing access data]] information is needed.  
