@@ -7,6 +7,7 @@ The booking phase is more complex: in a transactional way the MP has to book all
 
 ## No immediate confirmation
 > The generic flow will be changed a little to cope with TOs that cannot directly guarantee the leg ("Postponed commit scenario"). Instead of ending a booking in a `CONFIRMED` state, the state be `CONDITIONAL_CONFIRMED`. The MP has to wait for a `COMMIT` or a `DENY` from the TO side. [[more...|Cope with ‘Postponed commit’]]  
+See also [[Postponed commit in planning phase|Postponed commit]].  
 
 ## Personal data for validation
 > The TO can request personal information for validation or to check it's terms and conditions. This can be done by returning a specific condition in the planning phase, this information has to be delivered in the booking. [[more...|Cope with 'Required data']]  
