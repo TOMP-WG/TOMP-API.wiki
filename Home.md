@@ -16,7 +16,6 @@ This WIKI contains the lastest version of the TOMP-API. To facilitate the implem
 * [[How do I start a TO]]
 * [[Semantic versioning in the TOMP API]]
 * [[Simple Operator information]]
-* [[Planning phase - multiple assets with one booking]]
 * [[Display all assets on a map and book one of them]]
 * [[Scan for bluetooth devices nearby and book one of them]]
 * [[Specify pick up or drop off locations]]
