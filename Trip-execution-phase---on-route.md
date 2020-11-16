@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki) > [[Trip execution phase|https://github.com/TOMP-WG/TOMP-API/wiki/#Trip execution phase]] > [[On route|Trip execution phase   on route]]
+
 After the asset is in use, the end user can travel. In some scenarios it is requested that the end user can pause and resume the trip.
 This can also be done by using the same end point for starting the leg.
 
