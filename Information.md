@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Operator information]] > [[Information]]  
+
 The information endpoint contains a lot of general information about the TO (or MP). If the TO operates in multiple regions, but the regions don't share this information, it might be wise to implement the TOMP API multiple times with different base urls.
 | field | required | description |
 | --- | :----- | :------ |
