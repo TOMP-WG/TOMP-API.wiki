@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki) > [[Modalities|https://github.com/TOMP-WG/TOMP-API/wiki#Per-modality]] >> [[Micro mobility|How do I implement a micromobility operator]]  
+
 **Q**: How to implement a Micro mobility operator?<br>
 _A_: There are several scenarios. At first you'll have the 'map-centric' scenario (click on available assets on the map), but there is also a 'i-want-an-asset-here-and-now' scenario and the 'i-m-in-front-of-an-asset' scenario. But you can also implement the 'upfront-booking' scenario. I'll describe them all.
 
