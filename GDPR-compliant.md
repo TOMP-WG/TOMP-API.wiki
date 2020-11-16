@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki) > [[GDPR|GDPR compliant]]  
+
 In the endpoint /operator/available-assets it's possible to list collections of assets (e.g. per type or per station). It's not necessary to add the real assets in these collections, in most cases reporting the number of available assets per collection will do for most scenarios, except for the map-oriented apps.
 
 ```
