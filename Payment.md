@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki) > [[Payment]]  
+
 The scope of the Payment module is limited to the communication between TOs and MPs concerning settlement and clearing, not about ticketing or the actual payment process.
 The payment phase is for now pretty simple: the MP should pay frequently the made trips to the TO. This is not in scope of the API. The only thing we provide is an endpoint, listing the journal-lines for each leg (the fare) or other items to pay (fines, etc.). 
 
@@ -14,21 +16,6 @@ The payment phase is for now pretty simple: the MP should pay frequently the mad
   - Travelled time
   - This way the internal consistency can be guaranteed (you can calculate the final price using these properties and the fare object). In some cases the travelled time or distance can be used to work with budgets.
 * Bank account (future usage)
-
-
-## What’s now in the API?
-
-* Planning
-  - Fare: to describe the fare to pay (e.g., in advance, after the trip)
-  - The fare object can be:
-    - An indication of the price you have to pay (fixed, e.g., taxi)
-    - An agreed price (fixed, e.g., train)
-    - An template how to calculate your price (at least some flex elements, like 0.50EUR per hour, e.g., bike rental or 0.85EUR per kilometre (taxi))
-* Booking
-  - Doesn’t contain any information about payment. It’s referencing to the planning part with supplied leg-id
-* Payment
-  - Request the amount to pay (per leg/extra claimed cost) from the other party. For instance, a MP can request the journal list from each separate TO over the last month.
-  - Claim extra costs (damage, loss, fines, etc.)
 
 ### In depth: the fare object
 * Fare consists of multiple ‘fare parts’
