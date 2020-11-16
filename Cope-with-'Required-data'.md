@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Booking phase]] > [[Cope with 'Required data']]
+
 If the TO requires personal data (using the conditionRequireBookingData), it must be supplied by the MP. The result should also contain the requested fields.
 
 ```http
