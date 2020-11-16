@@ -1,4 +1,4 @@
-[home](https://github.com/TOMP-WG/TOMP-API/wiki) > [[Clearing house]]
+[home](https://github.com/TOMP-WG/TOMP-API/wiki) > [[Ecosystem|https://github.com/TOMP-WG/TOMP-API/wiki#Eco system relations]] > [[Clearing house]]
 
 A clearing house is a role in a MaaS ecosystem. It will allow the transferral of money between MaaS participants, f.x. from MP to TO.  
 
