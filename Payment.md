@@ -17,6 +17,8 @@ The payment phase is for now pretty simple: the MP should pay frequently the mad
   - This way the internal consistency can be guaranteed (you can calculate the final price using these properties and the fare object). In some cases the travelled time or distance can be used to work with budgets.
 * Bank account (future usage)
 
+See also the [[Fare construction]]  
+
 ### In depth: the fare object
 * Fare consists of multiple ‘fare parts’
 * Each fare part has:
