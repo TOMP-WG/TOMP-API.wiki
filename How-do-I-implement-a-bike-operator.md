@@ -1,4 +1,4 @@
-[home](https://github.com/TOMP-WG/TOMP-API/wiki) > [[Modalities|https://github.com/TOMP-WG/TOMP-API/wiki#Per-modality]] >> [[Bike|How do I implement a bike operator]]  
+[home](https://github.com/TOMP-WG/TOMP-API/wiki) > [[Modalities|https://github.com/TOMP-WG/TOMP-API/wiki#Per-modality]] > [[Bike|How do I implement a bike operator]]  
 
 **Q**: How to implement a Bike operator?<br>
 _A_: There are several specific scenarios in the TOMP API for bike operators. I'll list them per module:
