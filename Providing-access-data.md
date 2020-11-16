@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Booking phase]] > [[Providing access data]]  
+
 Whenever the TO responds to POST /bookings/{id}/events or /legs/{id}/events, it can provide access information or ticket.  
 
 This can be done on various moments:
