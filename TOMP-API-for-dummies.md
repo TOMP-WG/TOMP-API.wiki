@@ -57,3 +57,6 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 ## Eco system relations
 * [[Discovery service]]
 * [[Clearing house]]
+* [[Personal data store]]
+* [[Authentication/Authorization]]
+* [[Digital contracts]]
