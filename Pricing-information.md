@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Operator information]] > [[Pricing information]] 
+
 The endpoint '/operator/pricing-plans' should return general information about the pricing options. TOs and MPs can of course agree on other prices. It is not mandatory that this endpoint returns the prices for the calling MP. The 'fare' object is described [[here|Fare-construction]].
 
 | field | required | description | 
