@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Planning phase]] > [[Requiring specific data]]  
+
 If the TO needs personal data to validate or to contact the traveler, it can be requested in the result of the planning. Therefore the 'conditions' are introduced.  
 
 In each leg conditions can be added in the 'conditions' field. The condition needed for this purpose is the 'conditionRequireBookingData', with an array of required fields. Each field corresponds with a field in the request of the POST /bookings/. If the TO demands a specific field, the MP __must__ supply this field in the booking request, otherwise the TO must deny the booking.  
