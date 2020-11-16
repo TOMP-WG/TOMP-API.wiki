@@ -1,4 +1,4 @@
-[home](https://github.com/TOMP-WG/TOMP-API/wiki) > [[Eco system|https://github.com/TOMP-WG/TOMP-API/wiki#Ecosystem relations]] > [[Discovery service]]  
+[home](https://github.com/TOMP-WG/TOMP-API/wiki) > [[Ecosystem|https://github.com/TOMP-WG/TOMP-API/wiki#Eco system relations]] > [[Discovery service]]  
 
 The discovery service is a role in a MaaS ecosystem, telling at least where everyone operates ('yellow pages'). This role can be fulfilled by a National Access Point (in Europe).  
 
