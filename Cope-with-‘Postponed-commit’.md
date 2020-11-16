@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Booking phase]] > [[Cope with ‘Postponed commit’]]
+
 <img align="right" src="https://github.com/TOMP-WG/website/blob/master/wiki/images/postponed-commit-booking-process.png">
 
 __Step 1:__ The MP wants to book the selected leg from the planning phase, but sends it to a TO with a 'postponed commit' scenario.
