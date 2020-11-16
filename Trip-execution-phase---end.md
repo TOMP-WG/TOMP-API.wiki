@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki) > [[Trip execution phase|https://github.com/TOMP-WG/TOMP-API/wiki/#Trip execution phase]] > [[End|Trip execution phase   end]]
+
 Whenever the leg is ended, the asset can be locked again by using the app. The app has to inform the MP that the trip is finished (offline scenario). The MP has to send it to the TO.
 ```https
 POST https://exampleTO.com/legs/746ac-48792bb-746dac3/events/
