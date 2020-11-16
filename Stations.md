@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Operator information]] > [[Stations]] 
+
 In case a TO uses stations (or Hubs), this endpoint must be implemented. A request to this endpoint can contain the filter (query parameter) regionId.
 
 | field | required | description | 
