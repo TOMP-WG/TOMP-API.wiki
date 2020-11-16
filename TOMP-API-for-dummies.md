@@ -45,19 +45,15 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 * [[Bike|How do I implement a bike operator]]
 * [[Taxi|How do I implement a taxi operator]]
 * [[Moped|How do I implement a micromobility operator]]
-* [[(Shared) car]] 
 * [[Train|How do I implement a public transport operator]]
 * [[Metro|How do I implement a public transport operator]]
 * [[Bus|How do I implement a public transport operator]]
 * [[Parking facility|How do I implement a parking facility (offstreet)]]
 
 ## Other
-* [[Specifying locations]]
-* [[GDPR]]
-* [[Multi-leg results]]
+* [[Specifying locations|Specify pick up or drop off locations]]
+* [[GDPR|GDPR compliant]]
 
 ## Eco system relations
 * [[Discovery service]]
 * [[Clearing house]]
-* [[Personal Data Store]]
-* [[Authenticator]]
