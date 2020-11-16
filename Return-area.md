@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Planning phase]] > [[Return area]]  
+
 Another condition in the legs of the option ([[booking object|Planning-based#response]]) is the conditionReturnArea. Per leg (actually per asset) the return station or area can be described. 
 
 | field | description | 
