@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki) > [[Specifying locations|Specify pick up or drop off locations]]  
+
 **Q**: How do I specify a pick up or drop off location? A simple lon/lat is not enough (taxi scenario)<br>
 **A**: During the planning phase you have to use the lon/lat for the starting and end location. As TO you should add the condition REQUIRE-BOOKING-DATA to your planning conditions: <br>
 { "name": "physical_locations", "conditionType": "conditionRequireBookingData", "requiredFields": ["FROM-ADDRESS", "TO-ADDRESS"] }<br>
