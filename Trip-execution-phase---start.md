@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki) > [[Trip execution phase|https://github.com/TOMP-WG/TOMP-API/wiki/#Trip execution phase]] > [[Trip execution phase   start]]
+
 The trip execution phase can be started in several ways:
 1) The end user opens the first asset
 2) The TO is starting the leg (e.g. rides the taxi to the end user)
