@@ -1,4 +1,4 @@
-# **Warning: this page is a work in progress and is not yet ready to be adapted!**
+[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Error handling in TOMP]]
 
 Linked issue on GitHub: https://github.com/TOMP-WG/TOMP-API/issues/163
 
