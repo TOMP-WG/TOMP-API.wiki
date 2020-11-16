@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Operator information]] > [[Available assets]] 
+
 The available assets are returned in "families": assets that are more or less the same. We call these "families" assetTypes. Per asset type the available number of assets is reported, together with the common aspects of the assetType. 
 
 | field | required | description |
