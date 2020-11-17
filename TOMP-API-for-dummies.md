@@ -11,7 +11,7 @@ The latest released version is Dragonfly - 1.0.0. The OpenApi (former: swagger) 
 # Workflow
 The actual workflow of the TOMP-API is simple. The scenario for a __planned trip__: gather information about the known TOs, create best routes, propose them to the end user, book and go! Payment as dessert.  
 
-If the end user __doesn't want to plan__ ("pick up and go"), the actual activity diagram stays the same, the only thing that changes is that the planning doesn't need to look for availability, but can directly request a asset with booking-intent, providing the asset it wants to use.  
+If the end user __doesn't want to plan__ ("pick up and go"), the actual activity diagram stays the same, the only thing that changes is that the planning doesn't need to look for availability, but can directly request an asset with booking-intent, providing the asset it wants to use.  
 
 <img align="right" src="https://github.com/TOMP-WG/website/blob/master/wiki/images/planned%20trip.png">
 
