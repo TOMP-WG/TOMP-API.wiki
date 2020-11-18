@@ -6,7 +6,7 @@
     - [[Contribution]]  
     - [[Participants|A6 Adoption and Implementation of the TOMP API]] ([[short descriptions per organisation|Participants]])  
 **Workflow**  
-    - [[Operator information]]]  
+    - [[Operator information]]  
     - [[Planning phase]]  
     - [[Booking phase]]  
     - [[Trip execution phase - start]]  
