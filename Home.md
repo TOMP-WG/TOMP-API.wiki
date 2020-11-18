@@ -1,157 +1,62 @@
-# Welcome to the TOMP-API wiki!
+# Introduction
+Welcome to the TOMP-API WIKI pages. This page contains the information for implementing the TOMP-API. The [[Blueprint|Introduction]] describes in free format the idea how the TOMP API was set up.  
+  
+The latest released version is Dragonfly - 1.0.0. The OpenApi (former: swagger) file can be found [[here|https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/]].
+* [[Roadmap]]
+* [[Semantic versioning|Semantic versioning in the TOMP API]]
+* [[Changes per version|Changes]]
+* [[Contribution]]
+* [[Participants|A6 Adoption and Implementation of the TOMP API]] ([[short descriptions per organisation|Participants]])
 
-This WIKI contains the lastest version of the TOMP-API. To facilitate the implementation of the API, we've made some supportive documentation with some examples/explanations. Not all scenarios are reflected in them, but they'll probably be of value.
-* [[Planning phase]]
-* [[Booking phase]]
-* [[Trip execution phase - start]]
-* [[Trip execution phase - on route]]
-* [[Trip execution phase - end]]
-* [[Operator information]]
-* [[Payment]]
+# Workflow
+The actual workflow of the TOMP-API is simple. The scenario for a __planned trip__: gather information about the known TOs, create best routes, propose them to the end user, book and go! Payment as dessert.  
 
-## FAQ
-* [[Frequently Asked Questions]]
+If the end user __doesn't want to plan__ ("pick up and go"), the actual activity diagram stays the same, the only thing that changes is that the planning doesn't need to look for availability, but can directly request an asset with booking-intent, providing the asset it wants to use.  
 
-## Implementation - how to's (Q&A)
-* [[How do I start a TO]]
-* [[Semantic versioning in the TOMP API]]
-* [[Simple Operator information]]
-* [[Display all assets on a map and book one of them]]
-* [[Scan for bluetooth devices nearby and book one of them]]
-* [[Specify pick up or drop off locations]]
-* [[Simple planning & booking phase|Simple planning and booking phase]]
-* [[Planning phase prices|Planning-phase -- prices]]
-* be [[GDPR compliant]]
+<img align="right" src="https://github.com/TOMP-WG/website/blob/master/wiki/images/planned%20trip.png">
 
-Implementing operators
-* [[How do I implement a taxi operator]]
-* [[How do I implement a bike operator]]
-* [[How do I implement a public transport operator]]
-* [[How do I implement a parking facility (offstreet)]]
-* [[How do I implement a micromobility operator]]
+## Operator information
+> Information about the operator. Where does it operate, what are its opening hours. Most of these endpoints contain static data, except for the available-assets. [[more...|Operator information]]  
 
-## Contributing
-TOMP-API is licensed under the Apache License 2.0, an open source license. Contributions are very welcome! Ways to contribute include:
-* Posting issues with suggestions for new features, bug reports or other changes you'd like to see
-* Contributing code, see [[How to contribute code]]
+## Planning phase
+> The planning phase actually consists out of 1 endpoint, but has 2 modi: one for the routing (returns options, without registrating anything) and one for getting offers (creates offers that can be booked, with a generated id for the complete life cycle). Completely controlled by one query parameter: booking-intent. [[more...|Planning phase]]  
 
-## Current version: 1.0.0 - Dragonfly  
-* [[illustrative document]]
-* https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/
+## Booking phase
+> The booking is a transactional process. One of the offers of the planning phase is booked (using the generated id). After all the TOs have responded positively to the bookings, each TO has to be confirmed by a commit. [[more...|Booking phase]]  
 
-## Updates
-1.0.0 - Dragonfly  
-**Feature requests**
-* #200 Added product description  
-* #209 Being able to request a payment/journal-entry on a booking basis 
-* #221 Add availability at a particular station/hub and calendar per station/hub
-* #222 Extended endpoint legs-event with 503-retry after for temporary malfunctioning.
-* #234 GDPR aspect: Rotation of asset ID after rental
-* #218 Added sequence diagrams
+## Trip execution phase 
+### Start
+> Starting a booked 'leg' is dependant of the type of transport ('modality'). A taxi company will send start information indirectly to the end user, while opening a bike will be initiated by the end user. [[more...|Trip execution phase - start]]  
 
-**Change requests**
-* #215 subscription endpoint doesn't need complex request body
-* #231 rename field "properties" in Asset; it is a keyword
+### En route
+> While using the asset, there are all kinds of events possible. E.g. the end user can pause the asset. [[more...|Trip execution phase - on route]]  
 
-**Bugs**
-* #219 claim extra cost shouldn't be a PATCH
-* #228 too many fields in booking object
-* #239 Reintroduce REJECTED state as booking state  
+### End
+> The leg ends, the asset has to be returned, closed etc. [[more...|Trip execution phase - end]]  
 
-0.9.0 - Release Candidate Dragonfly<br>
-We've taken the lessons learned so far and applied them in the API. Also used reviews to make it better. Major changes: support module has been reviewed (#146), some simplification (#176) and a new endpoint to facilitate a self describing API (#180).  
-**Feature requests**
-* #147 Using a single url for multiple organizations
-* #167 conditionRequireBookingData lacks name  
-* #159 Use ISO 8601 (RFC3339) timestamps in JSON body
-* #180 Self describing facilities   
+## Support
+> During the trip execution, incidents or accidents may happen. To handle these kind of situations, the support module is added. [[more...|Support]]
 
-**Change requests**
-* #176 PlanningOptions has duplicate items and in general could use a cleanup
-* #144 renaming "provide-ids" in /planning-options
-* #146 Support endpoint refactoring
-* #134 Restructure error object duplicate / #163 [FEATURE REQUEST] Specify errors WT1  
+## Payment
+> To get an overview of the payments, this module offers an endpoint, but also to report the non-fare based payments (like fines). [[more...|Payment]]
 
-**Bugs**
-* #186 Example timestamp is in seconds, not in milliseconds
-* #165 mandatory fields  
+# Points of attention
+## Per modality
+* [[Bike|How do I implement a bike operator]]
+* [[Taxi|How do I implement a taxi operator]]
+* [[Moped|How do I implement a micromobility operator]]
+* [[Train|How do I implement a public transport operator]]
+* [[Metro|How do I implement a public transport operator]]
+* [[Bus|How do I implement a public transport operator]]
+* [[Parking facility|How do I implement a parking facility (offstreet)]]
 
-0.5.0 _Breaking changes_<br>
-* #136 Standardized API error breaking change request
-* #133 kebab-case to camelCase breaking change request
-* #120 composit-leg should be named composite-leg breaking bug
-* #114 Remove items from asset and asset-type (#110) breaking change request
-* #111 Consistency in the Operator Information breaking
-* #126 Coordinates instead of coordinate
+## Other
+* [[Specifying locations|Specify pick up or drop off locations]]
+* [[GDPR|GDPR compliant]]
 
-0.4.0<br>
-* #93 Trip Execution: ETA is missing change request question
-* #115 Add GBFS attributes to station information change request
-* #119 Adding personal info change request
-* #105 Multiple fields in "type-of-asset" in /planning-options response should not be on type level bug change request
-* #112/#116 Missing geometries in Operator Information change request
-
-0.3.1: bugfix<br>
-* #131 key-value only contains key.... (bug)
-
-0.3.0: semantic versioning adopted<br>
-* #102 Add semantic versioning
-
-1.2: confirmed 1.1.2. No real changes, except for removing server, contact etc.<br>
-<br>
-1.1.2: more payment phase, but also include the first implementation impacts<br>
-Includes:
-* Operator information: 
-  1. missing available assets in operator information (#83, #96)
-* Planning options: 
-  1. overlays can now be handled in a composit-leg (#59)
-  2. fare scales (#89)
-  3. amount of available assets added (in case of type-of-asset results) (#91)
-* Payment: 
-  1. extra condititions for payment (upfront-payment and pay-when-finished) and optional bank account (#85)
-  2. distance or time based scales (#87)
-  3. in journal entries time and distance are reported (#87)
-  4. composit leg is supported (88)
-* some small adjustments:
-  1. missing MP/TO id (#86)
-  2. geojson to communicate the leg (reducing the message length) (#63)
-  3. when booking some extra information could be required (physical pick-up/drop-off addresses, e-mail addresses, date of birth). (#94, #97)
-  4. extra modalities (moped, step)
-
-1.1.1: goal: first set up for the payment phase (batch payment).
-Includes:
-* payment phase
-* 'Postponed commit' scenario
-* Transport types clarified
-* More precise description of travellers for more accurate planning
-* return conditions
-* some smaller issues:
-   1. corrected example values
-   2. merge 'mode' and 'type-of-asset'
-
-1.1.0: major changes, not compatible with 1.0.0. <br>
-Includes now:
-* planning phase
-* booking phase
-* trip execution phase
-* REST implementation
-* first setup webhooks
-* first setup authentication
-* one swaggerfile to maintain
-* first setup TOMP API for dummies (WIKI)
-* all kinds of smaller issues:
-   1. adjustments on the availability check (timestamp, number of passangers, request of ID's, 'woordenboek reizigers'
-   2. longitude/latitude is now everywhere in an object instead of array
-   3. generic message header
-   4. uniformity
-
-
-## Participants
-* [[Cargaroo]]
-* [[InTraffic/TURNN]]
-* [[PAXX]]
-* [[DAT.Mobility/Kyyti/GoOV]]
-* [[CITYWAY]]
-* [[GVB]]
-* [[Radiuz and Amaze]]
-* [[Donkey Republic]]
+## Eco system relations
+* [[Discovery service]]
+* [[Clearing house]]
+* [[Personal data store]]
+* [[Authentication/Authorization]]
+* [[Digital contracts]]
