@@ -4,7 +4,7 @@
     - [[Semantic versioning|Semantic versioning in the TOMP API]]  
     - [[Changes per version|Changes]]  
     - [[Contribution]]  
-    - [[Participants|A6 Adoption and Implementation of the TOMP API]]
+    - [[Participants|A6 Adoption and Implementation of the TOMP API]]  
 **Workflow**  
     - [[Operator information]]  
     - [[Planning phase]]  
