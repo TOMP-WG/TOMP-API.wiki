@@ -72,6 +72,7 @@ The trip execution is the most complex one here.
 * ETA_NOTIFICATION: the TO will send ETA notifications to the MP. Whenever 'Arrived' is send as ETA message, the asset is a the pickup location. This ETA is up forehand of the trip, e.g. the taxi is coming to you and sends information about the time of arrival at YOUR pickup location. To send ETAs during the trip, use PROGRESS_NOTIFICATION.
 * PROGRESS_NOTIFICATION: the TO will send progress of the trip using POST /legs/{id}/progress
 * TO_CONTROLLED: the TO (e.g. taxi) will send the SET_IN_USE and FINISH events to the MP.
+* OFF_BOARDING_REQUIRED: The TO requires offboarding evidence in the FINISH event.
 
 # Support
 Support is straight forward and doesn't need any process identifiers (yet).
