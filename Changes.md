@@ -1,6 +1,6 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Changes]]
 
-1.1.0 - Dragonfly  
+### 1.1.0 - Dragonfly  
 There are no breaking changes from 1.0.0 to 1.1.0. Everything is backward compatible, but MPs will have to take #177 (Paging) in account when contacting TOs that have implemented 1.1 or above.  
 
 The biggest functional changes between 1.0.0 and 1.1.0  are: 
@@ -44,7 +44,7 @@ The biggest functional changes between 1.0.0 and 1.1.0  are:
 * #242 assets in available-assets not mandatory
 * #243 type field in FarePart should be mandatory
 
-1.0.0 - Dragonfly  
+### 1.0.0 - Dragonfly  
 **Feature requests**
 * #200 Added product description  
 * #209 Being able to request a payment/journal-entry on a booking basis 
@@ -62,7 +62,7 @@ The biggest functional changes between 1.0.0 and 1.1.0  are:
 * #228 too many fields in booking object
 * #239 Reintroduce REJECTED state as booking state  
 
-0.9.0 - Release Candidate Dragonfly<br>
+### 0.9.0 - Release Candidate Dragonfly<br>
 We've taken the lessons learned so far and applied them in the API. Also used reviews to make it better. Major changes: support module has been reviewed (#146), some simplification (#176) and a new endpoint to facilitate a self describing API (#180).  
 **Feature requests**
 * #147 Using a single url for multiple organizations
@@ -80,7 +80,7 @@ We've taken the lessons learned so far and applied them in the API. Also used re
 * #186 Example timestamp is in seconds, not in milliseconds
 * #165 mandatory fields  
 
-0.5.0 _Breaking changes_<br>
+### 0.5.0 _Breaking changes_<br>
 * #136 Standardized API error breaking change request
 * #133 kebab-case to camelCase breaking change request
 * #120 composit-leg should be named composite-leg breaking bug
