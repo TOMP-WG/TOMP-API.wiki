@@ -58,7 +58,8 @@ The second digit of the error code stands for the type of error:
 | x006 | Technical issue | No access to endpoint  | Using the authentication provided, this endpoint cannot be used. |
 | x007 | Technical issue | Request limit | You've reached the maximum amount of requests per time period. |
 | x008 | Illegal operation | Unsupported API-version | The version of the API you're trying to use is not supported. |
-| x009 - x199 | Placeholder for technical errors |  |  |
+| x009 | Illegal operation | Page size too big | The request's page size is too big. Please have a look at the meta endpoint. |
+| x010 - x199 | Placeholder for technical errors |  |  |
 
 ### Functional errors
 
