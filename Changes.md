@@ -1,5 +1,49 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Changes]]
 
+1.1.0 - Dragonfly  
+There are no breaking changes from 1.0.0 to 1.1.0. Everything is backward compatible, but MPs will have to take #177 (Paging) in account when contacting TOs that have implemented 1.1 or above.  
+
+The biggest functional changes between 1.0.0 and 1.1.0  are: 
+- adoption of new features of GBFS 2.0  
+- support of the offboarding process
+- support of multiple region TOs
+- support of user groups
+- better support of multi leg offers (reference to users & leg sequence)
+
+**Feature requests**  
+* #289 Add vehicle_docks_available (GBFS 2.0)
+* #237 Adding deeplinks (GBFS 2.0)
+* #305 support offboarding process
+* #265 support multi-region TOs / #244 regional aspects
+* #282 User reference in booking
+* #283 Leg sequences
+* #248 Simple endpoint for extending legs
+* #247 User group support
+
+**Change requests**
+* #177 Added paging
+* #164 consistency in respond codes 401/403
+* #301 Allow POST /booking to respond with 410 - Gone
+* #266 RESERVE and ISSUE in leg event
+* #277 numbers should be used in geojsonpolygon example
+* #264 Idempotency for booking return 409 - Conflict when booking same id twice
+* #242 add useAssetType (conform useAsset) in planning
+* #245 Add extra notification type: MESSAGE_TO_DRIVER
+* #224 Add minutes field to notification
+
+**Bugs**
+* #299 Bookingid should not be required
+* #179 missing location in legs/{id}/events => solved in explanation in Wiki
+* #305 obsolete trailing slashes
+* #304 unitType in Farepart should not be required
+* #271 inconsistent vatRate / taxRate
+* #275 syntax `description` should not used next to `$ref`
+* #276 Invalid regex used in phone number
+* #277 inconsistent nrAvailable/amountAvailabe in description
+* #252 fixed a typo in comment
+* #242 assets in available-assets not mandatory
+* #243 type field in FarePart should be mandatory
+
 1.0.0 - Dragonfly  
 **Feature requests**
 * #200 Added product description  
