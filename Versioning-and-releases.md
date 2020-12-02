@@ -10,6 +10,6 @@ Changes in the API are inevitable since we are exploring a new field and knowled
 |TOMP 0.5.0|	May 2020|	All modules for a complete MaaS journey including support and payment|
 |TOMP 0.9.0 <br/> (prerelease Dragonfly)| July 2020|	Added simplified object model in planning phase and a self-describing endpoint|
 |TOMP 1.0.0 <br/>(Dragonfly)	|September 2020|	Minor changes and feedback from first full implementations|
-|TOMP 1.1.0 <br/>(Dragonfly)	|December 2020|	        Added paging|
+|TOMP 1.1.0 <br/>(Dragonfly)	|December 2020|	        No breaking changes and added paging|
 
 _Table 1. Overview of all TOMP-API releases_
