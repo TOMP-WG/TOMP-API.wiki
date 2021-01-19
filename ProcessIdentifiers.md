@@ -30,6 +30,8 @@ In the planning we see a few options:
    * MANDATORY_DEPARTURE_TIME
    * MANDATORY_ARRIVAL_TIME
    * MANDATORY_NR_OF_TRAVELERS
+   * MANDATORY_FROM_ADDRESS
+   * MANDATORY_TO_ADDRESS
 
 # Booking
 In the process of booking 2 scenarios are distinguised: 'NORMAL' and 'POSTPONED_COMMIT'. Both can be combined with these process identifiers:<br>
