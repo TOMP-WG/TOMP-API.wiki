@@ -54,6 +54,7 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 * [[Specifying locations|Specify pick up or drop off locations]]
 * [[GDPR|GDPR compliant]] 
 * [[Specify Deeplink]]
+* [[Specify access information or inspection information]]
 * [[Offboarding process]]
 
 ## Eco system relations
