@@ -1,3 +1,6 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki)  
+
+## Token types ##
 Each leg does have 2 attributes of the type 'Token': **assetAccessData** and **ticket**.  
 
 The assetAccessData should be filled with data to get access to an asset/open it, the ticket attribute is for inspection. If the ticket attribute is missing and inspection is required, the assetAccessData object should be shown. The ticket attribute is only needed when those 2 are different.  
