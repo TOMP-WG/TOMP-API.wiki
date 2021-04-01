@@ -21,9 +21,9 @@ The information endpoint contains a lot of general information about the TO (or 
 | productType | | The type of product offered:  RENTAL, SHARING, PARKING, CHARGING | 
 | assetClasses | | The types of modalities the TO offers: AIR, BUS, TROLLEYBUS, TRAM, COACH, RAIL, INTERCITYRAIL, URBANRAIL, METRO, WATER, CABLEWAY, FUNICULAR, TAXI, SELFDRIVE, FOOT, BICYCLE, MOTORCYCLE, CAR, SHUTTLE, OTHER, PARKING, MOPED, STEP. This will later on be extended (WORKING_AT_HOME, HOTEL, etc). |
 | discoveryUriAndroid| | Uri to detect if the app is available at the mobile. Since 1.1.0: Compliancy GBFS 1.1* |
-| discoveryUriIOS | | Uri to detect if the app is available at the mobile. Since 1.1.0:Compliancy GBFS 1.1* |
-| storeUriAndroid | | Uri to the Play store. Since 1.1.0:Compliancy GBFS 1.1* |
-| storeUriIOS | | Uri to the App Store. Since 1.1.0:Compliancy GBFS 1.1* | 
-| feedContactEmail | | A single contact email address for consumers of this feed to report technical issues. Since 1.1.0:Compliancy GBFS 1.1* |   
+| discoveryUriIOS | | Uri to detect if the app is available at the mobile. Since 1.1.0: Compliancy GBFS 1.1* |
+| storeUriAndroid | | Uri to the Play store. Since 1.1.0: Compliancy GBFS 1.1* |
+| storeUriIOS | | Uri to the App Store. Since 1.1.0: Compliancy GBFS 1.1* | 
+| feedContactEmail | | A single contact email address for consumers of this feed to report technical issues. Since 1.1.0: Compliancy GBFS 1.1* |   
 
 See * [GBFS 1.1](https://github.com/NABSA/gbfs/blob/v2.0/gbfs.md#system_informationjson)
