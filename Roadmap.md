@@ -12,7 +12,7 @@ The TOMP WG consists out of 4 sub-workgroups. Each workgroup has its own roadmap
 
 2021:    version 1.3, changes to cope with MaaS ecosystem - discovery service, clearing house 
 
-mid 2021: version 2.0, milestone 'Elephant', MaaS ecosystem compliant.  
+end 2021: version 2.0, milestone 'Elephant', MaaS ecosystem compliant.  
 
 ```
 Each API version can also contain extra functionality, but until the release of 'Elephant' we try to avoid breaking changes and they will be backward compatible with the initial release of 'Dragonfly' (1.0).
