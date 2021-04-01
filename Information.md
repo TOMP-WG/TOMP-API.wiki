@@ -20,3 +20,9 @@ The information endpoint contains a lot of general information about the TO (or 
 | conditions | | Added to include possibility to communicatie general rental conditions like minimum age, max. reservation time etc. [amended] |
 | productType | | The type of product offered:  RENTAL, SHARING, PARKING, CHARGING | 
 | assetClasses | | The types of modalities the TO offers: AIR, BUS, TROLLEYBUS, TRAM, COACH, RAIL, INTERCITYRAIL, URBANRAIL, METRO, WATER, CABLEWAY, FUNICULAR, TAXI, SELFDRIVE, FOOT, BICYCLE, MOTORCYCLE, CAR, SHUTTLE, OTHER, PARKING, MOPED, STEP. This will later on be extended (WORKING_AT_HOME, HOTEL, etc). |
+| discoveryUriAndroid*| | Uri to detect if the app is available at the mobile. Compliancy GBFS 1.1 |
+| discoveryUriIOS* | | Uri to detect if the app is available at the mobile. Compliancy GBFS 1.1 |
+| storeUriAndroid* | | Uri to the Play store. Compliancy GBFS 1.1 |
+| storeUriIOS* | | Uri to the App Store. Compliancy GBFS 1.1 |   
+
+* See [GBFS 1.1](https://github.com/NABSA/gbfs/blob/v2.0/gbfs.md#system_informationjson)
