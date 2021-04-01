@@ -1,7 +1,31 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Changes]]
 
+### 1.2.0 - Dragonfly - Draft
+Again, no breaking changes. Even requests from a 0.9.0 version are processable in this version since we're backward compatible for over a year now! If you need one of the enlisted issues, you can implement this version. 
+The biggest changes are:
+- related to the communication of personal information while planning/booking (#336, #347)
+- better integration of the deeplink process (when returning into the MaaS app, error handling)
+- better support for 'non-happy' flows: cancelation of bookings/legs and extension of support (stolen/lost scenario)
+
+**Feature requests**
+- #336 the CROW woordenboek ('travelers dictionary') has been formalized & integrated
+- #314 extended enumeration of supportType & created a new endpoint to request confirmation from TO side (to be implemented by MP)
+- #348 added fields to support deeplink integration (return URL when finishing the trip)
+- #325 extended enumeration of legStates with 'cancelled' & events with 'CANCEL'
+- #328 the TO can directly book a leg, without planning.
+
+**Change requests**
+- #312 request stations within a specific radius
+- #337 added a field to determine who canceled the leg: the MP or the end-user
+- #347 added fields to support an external source for user information
+- #349 divergent base URL (the MP has different URL to reply)
+
+**Bugs**
+- #338 journalEntry.invoiceId had no type
+- #335 Headerfields for MaaS id of the sender and receiver, was in the API, but not applied on the endpoints
+
 ### 1.1.0 - Dragonfly  
-There are no breaking changes from 1.0.0 to 1.1.0. Everything is backward compatible, but MPs will have to take #177 (Paging) in account when contacting TOs that have implemented 1.1 or above.  
+There are no breaking changes from 1.0.0 to 1.1.0. Everything is backward compatible, but MPs will have to take #177 (Paging) into account when contacting TOs that have implemented 1.1 or above.  
 
 The biggest functional changes between 1.0.0 and 1.1.0  are: 
 - adoption of new features of GBFS 2.0  
