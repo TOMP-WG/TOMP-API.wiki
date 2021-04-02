@@ -1,5 +1,7 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Planning phase]] | [[Booking phase]] | [[Trip execution phase|https://github.com/TOMP-WG/TOMP-API/wiki/#Trip execution phase]] > [[Leg]]
 
+The leg represents a part of a trip, made using one asset. A transfer from one train to another will result in 2 legs. It doesn't need to be for one traveler, it can also be for a group.
+
 | field | required | description | 
 | --- | --- | --- |
 | id | mandatory after the planning phase  | The unique identifier (TO) of this leg |
