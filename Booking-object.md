@@ -1,4 +1,4 @@
-[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Planning phase]] | [[Booking phase]] | > [[booking object]]
+[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Planning phase]] | [[Booking phase]] > [[booking object]]
 
 The booking object is used in most modules: in the planning (where bookable objects are returned) and in the booking (where the booked object is returned and committed). In the trip execution module, the separate [[leg]]s are used.
 
