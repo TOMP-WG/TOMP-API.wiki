@@ -3,7 +3,7 @@ A generic description of a traveler, not including any identifying information. 
 | field | required | description | 
 | ----- | -------- | ----------- | 
 | isValidated | | Whether this traveler's identity and properties have been verified by the MaaS provider |
-| age | | Age of the traveler, may be approximate |
+| age | | Age of the traveler, may be approximate. Mandatory in case of MANDATORY_TRAVELER_AGE (see [[processIdentifiers]]) |
 | cardTypes | | array of cards the end user has, without any end user information (like card number) |
 | licenseTypes | | array of licenses the end user has, without any end user information (like license number) |
 | requirements | | array of requirements the end user has, not formalized yet, but the [Reizigerswoordenboek (CROW)](https://github.com/TOMP-WG/TOMP-API/blob/master/documents/Woordenboek%20Reizigerskenmerken%20CROW.pdf) can be used in here.  |
