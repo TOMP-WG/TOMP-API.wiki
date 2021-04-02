@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Planning phase]] > [[Planning request]]
+
 # Description
 The planning request contains all information to create a planning.
 
@@ -14,3 +16,40 @@ The planning request contains all information to create a planning.
 | userGroups | | A list of user groups, that might be used to expose extra assets for members-only |
 | useAssetTypes	| | comparable with `useAssets`, but now referring to assetTypes from /operator/available-assets |
 
+## Example
+```
+{
+  "from": {
+    "name": "Dam, Amsterdam",
+    "coordinates": { 
+      "lng": 4.892318810863422,
+      "lat": 52.3730401756074
+    }
+  },
+  "radius": 1000,
+  "to": {
+    "name": "Stationsplein 17-21, 1012 AB Amsterdam",
+    "coordinates": {
+      "lng": 4.900180469413146
+      "lat": 52.379696933756556
+    },
+    "physicalAddress": {
+      "streetAddress": "Stationsplein 17-21",
+      "areaReference": "Amsterdam",
+      "postalCode": "1012 AB",
+      "country": "NL"
+    }
+  },
+  "departureTime": "2021-04-02T08:35:04.327Z",
+  "nrOfTravelers": 1,
+  "travelers": [
+    {
+...
+    }
+  ],
+  "useAssets": [],
+  "userGroups": [],
+  "useAssetTypes": ["NORMAL-BIKE"]
+}
+```
+In this example, someone requests a bike from the Dam in Amsterdam to the Central station in Amsterdam.
