@@ -13,7 +13,7 @@ The planning request contains all information to create a planning.
 | nrOfTravelers | * | minimum: 1 The number of people that intend to travel, including the customer. Mandatory in case of MANDATORY_NR_OF_TRAVELERS (see [[processIdentifiers]]) |
 | travelers | | Specification per [[Traveler]]. |
 | useAssets | | A list of assetIds, referring to /operator/available-assets. Used in case of map-oriented planning/booking | 
-| userGroups | | A list of user groups, that might be used to expose extra assets for members-only |
+| userGroups | | A list of user groups, that might be used to expose extra assets for members-only. Contains group identifiers that can be agreed on in a peer-2-peer setup. |
 | useAssetTypes	| | comparable with `useAssets`, but now referring to assetTypes from /operator/available-assets |
 
 ## Example
