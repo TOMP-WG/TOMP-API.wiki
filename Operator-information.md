@@ -20,5 +20,8 @@ The __Operator information module__ provides more or less static data about the 
 [[Available assets]]
 > The only 'realtime' endpoint in this module. Provides information about classes of assets (like 'Men\'s bike' or 'e-bike')
 
-[[Travel conditions]]
-> This section will be implemented in v1.2. Should contain 'terms and conditions' for the TO.
+[[Operating hours & calendar]]
+> Describes the default opening hours per day of the week. Is GBFS compliant, an extension for 'specific days' is on the roadmap.
+
+[[Alerts]]
+> For compliancy reasons with GBFS. Public notifications/alerts can be done using this endpoint, but peer-to-peer notifications (f.x. communication about support or ETAs) should be done using the /bookings/{id}/notification endpoint.
