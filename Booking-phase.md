@@ -59,3 +59,5 @@ POST https://exampleTO.com/bookings/746ac-48792bb-746dac3/events/
   "operation": "CANCEL"
 }
 ```
+## Objects
+The main objects in this phase are the [[BookingRequest]], the [[Booking]] and the [[BookingOperation]].
