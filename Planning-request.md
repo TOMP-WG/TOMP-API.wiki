@@ -8,8 +8,9 @@ The planning request contains all information to create a planning.
 | from | * | The starting location. See [[Place]], this contains at least a lon/lat combination (WGS84), but can contain also additional (required) information |
 | radius | | Maximum distance in <b>meters</b> a user wants to travel to reach the travel option. Mandatory in case of MANDATORY_RADIUS (see [[processIdentifiers]]) |
 | to | | The end location. See [[Place]]. Is optional in case of the scenario 'I want to use this asset'. In most (planned) cases it should contain the end location |
-| departureTime	| | The intended departure time. If left out and no arrivalTime is set, the current time should be assumed. [ISO 8601](https://xml2rfc.tools.ietf.org/public/rfc/html/rfc3339.html#rfc.section.5.6) |
-| arrivalTime | | The intended arrival time, at the to place if set otherwise the time the user intends to stop using the asset. |
+| departureTime	| | The intended departure time. If left out and no arrivalTime is set, the current time should be assumed. [ISO 8601](https://xml2rfc.tools.ietf.org/public/rfc/html/rfc3339.html#rfc.section.5.6). Mandatory in case of MANDATORY_DEPARTURE_TIME, see [[processIdentifiers]]. |
+| arrivalTime | | The intended arrival time, at the to place if set otherwise the time the user intends to stop using the asset. [ISO 8601](https://xml2rfc.tools.ietf.org/public/rfc/html/rfc3339.html#rfc.section.5.6). Mandatory in case of MANDATORY_ARRIVAL_TIME, see [[processIdentifiers]].  
+If both departure and arrival time are specified, the results should start at/after the departure time and end at/before the arrival time. |
 | nrOfTravelers | * | minimum: 1 The number of people that intend to travel, including the customer. |
 | travelers | | Specification per [[Traveler]]. |
 | useAssets | | A list of assetIds, referring to /operator/available-assets. Used in case of map-oriented planning/booking | 
