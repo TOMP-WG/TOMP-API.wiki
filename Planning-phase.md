@@ -13,6 +13,10 @@ There are also a few specific requirements you can possibly have to deal with:
 * [[Requiring specific data]] (like addresses, licenses, phone numbers) for booking
 * [[Return area]]
 * [[Postponed commit]]
+
+## Objects
+* [[Planning request]]: this request requires the information needed for planning. How the content should be filled, is described here and partially mandatory, dependent on the [[processIdentifiers]].
+* [[Planning result]]: the results are bookable objects, each containing a (sequence of) legs. If you're implementing and return max 1 leg per booking, use the same ID for the booking as for the leg, for convenience reasons.
   
 __Old page__  
 The TO should return the available asset types and per asset type the physical assets (if applicable).
