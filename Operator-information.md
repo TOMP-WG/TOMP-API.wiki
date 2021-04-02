@@ -20,7 +20,7 @@ The __Operator information module__ provides more or less static data about the 
 [[Available assets]]
 > The only 'realtime' endpoint in this module. Provides information about classes of assets (like 'Men\'s bike' or 'e-bike')
 
-[[Operating hours & calendar]]
+[[Operating hours and calendar]]
 > Describes the default opening hours per day of the week. Is GBFS compliant, an extension for 'specific days' is on the roadmap.
 
 [[Alerts]]
