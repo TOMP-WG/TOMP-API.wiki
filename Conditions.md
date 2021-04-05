@@ -1,3 +1,5 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Planning phase]] | [[Booking phase]] | [[Trip execution phase|https://github.com/TOMP-WG/TOMP-API/wiki/#Trip execution phase]] > [[Conditions]]
+
 Nowadays we distinguish a few conditions. These can be extended in the future. If conditions are for each asset, they should be enlisted in the [[processIdentifiers]]. If they are for some asset, but not for all, the conditions can be added by the TO in the planning phase.
 
 ## Postponed commit
