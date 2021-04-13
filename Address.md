@@ -15,4 +15,12 @@
 }
 ```
 
-In version 1.2.0 
+Since version 1.2.0, there is also the possibility to specify the street parts and area reference more specific (it is or string or objects):
+```
+{ "streetAddress" : { "street": "example street", "houseNumber": 18, "houseNumberAddition": "B", "additional": "2nd floor" }
+, "areaReference" : { "city": "Smallcity", "province": "Pinetree county" }
+, "postalCode": "3478GG"
+, "country": "NL"
+}
+```
+
