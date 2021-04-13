@@ -4,8 +4,8 @@
 Again, no breaking changes. Even requests from a 0.9.0 version are processable in this version since we're backward compatible for over a year now! If you need one of the enlisted issues, you can implement this version. 
 The biggest changes are:
 - related to the communication of personal information while planning/booking (#336, #347)
-- better integration of the deeplink process (when returning into the MaaS app, error handling)
-- better support for 'non-happy' flows: cancelation of bookings/legs and extension of support (stolen/lost scenario)
+- better integration of the deeplink process (when returning into the MaaS app, error handling) (#348)
+- better support for 'non-happy' flows: cancelation of bookings/legs and extension of support (stolen/lost scenario) (#314, #337)
 
 **Feature requests**
 - #336 the CROW woordenboek ('travelers dictionary') has been formalized & integrated
