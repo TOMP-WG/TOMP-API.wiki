@@ -14,7 +14,7 @@ Only the additional fields are enlisted here.
 | middleName | | Middle name of the customer |
 | prefix | | prefix of the customer, like titles |
 | postfix | | postfix of the customer, like titles |
-| phones | | [[Phone]] |
+| phones | | array of [[Phone]]s, only one phone in this array can have a true in the property 'preferred' |
 | email | | the email address of the customer |
 | birthDate | | ISO 6801 |
 | address | | [[Address]]es | 
