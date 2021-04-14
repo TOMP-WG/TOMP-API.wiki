@@ -52,3 +52,9 @@ POST https://exampleTO.com/legs/746ac-48792bb-746dac3/events/
   "time": "2017-07-21T17:32:28Z"
 }
 ```
+
+## Objects ##
+[[LegEvent]]
+
+## Next ##
+[[End|Trip execution phase   end]]
