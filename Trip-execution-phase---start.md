@@ -106,3 +106,6 @@ After this, scenario 1 can be followed.
 
 # Objects #
 The [[LegEvent]] object reflects an operation on the leg, like requesting access information, opening a lock / informing about an opened lock, pausing, closing a lock / informing about a closed lock, assigning assets, extend the leg or postponing the leg. 
+
+## Next ##
+[[On route|Trip execution phase   on route]]
