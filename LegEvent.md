@@ -17,3 +17,10 @@ _FINISH_ will end this leg (see (4.6) in process flow) [TO and MP]
 | comment| | free text, should match Content-Language |
 | url | | this field is only used to provide URI's containing proof for leaving the asset behind in an appropriate way, START\_FINISHING or FINISH. |
 | asset	| | the asset related to the event. Is optional, only mandatory in case of ASSIGN_ASSET |
+
+```
+{
+  "time": "2021-04-14T15:54:58.324Z",
+  "event": "PREPARE"
+}
+```
