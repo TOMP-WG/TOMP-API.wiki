@@ -25,6 +25,9 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 > The booking is a transactional process. One of the offers of the planning phase is booked (using the generated id). After all the TOs have responded positively to the bookings, each TO has to be confirmed by a commit. [[more...|Booking phase]]  
 
 ## Trip execution phase 
+### Prepare
+> Before a leg can be started, access data can be needed. In this event, the MP requests access information or just informs the TO that the leg is going to start. This can also be used to open lockers. [[more...|Trip execution phase - prepare]]  
+
 ### Start
 > Starting a booked 'leg' is dependant of the type of transport ('modality'). A taxi company will send start information indirectly to the end user, while opening a bike will be initiated by the end user. [[more...|Trip execution phase - start]]  
 
