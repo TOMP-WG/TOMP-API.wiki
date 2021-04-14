@@ -54,7 +54,8 @@ POST https://exampleTO.com/legs/746ac-48792bb-746dac3/events/
 ```
 
 ## Objects ##
-[[LegEvent]]
+[[LegEvent]]  
+[[Leg]]
 
 ## Next ##
 [[End|Trip execution phase   end]]
