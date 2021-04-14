@@ -4,3 +4,6 @@ Preparing a leg is used on several occasions, e.g. for requesting access informa
 
 ## Objects ##
 [[LegEvent]]
+
+## Next ##
+[[The trip start|Trip execution phase   start]]
