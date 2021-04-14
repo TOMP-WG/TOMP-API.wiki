@@ -32,6 +32,9 @@ POST https://exampleTO.com/legs/746ac-48792bb-746dac3/events/
   }
 }
 ```
-In some cases the asset or TO will send the finish message to the MP (train, metro, ...). In that case the MP shouldn't pass on the message to the TO of course.
+In some cases, the asset or TO will send the finish message to the MP (train, metro, ...). In that case, the MP shouldn't pass on the message to the TO of course.
 
 It could be needed to have a 'FINISHING' state, where the asset is ending up the leg. Therefore this operation is also in the API.
+
+## Objects ##
+[[LegEvent]]
