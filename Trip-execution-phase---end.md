@@ -37,4 +37,5 @@ In some cases, the asset or TO will send the finish message to the MP (train, me
 It could be needed to have a 'FINISHING' state, where the asset is ending up the leg. Therefore this operation is also in the API.
 
 ## Objects ##
-[[LegEvent]]
+[[LegEvent]]  
+[[Leg]]
