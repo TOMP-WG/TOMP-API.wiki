@@ -47,7 +47,7 @@ The MP can extend the URL with the parameters and their values. The parameters a
 | error-description | the TO can extend the error-url with this parameter, the message should preferably be in the Accept-Language of the header fields  | |
 | message | the TO can extend the return-url with this parameter to give some information when ending the trip | | 
 
-## AXA EKeys 
+#### AXA EKeys 
 Example (partial) JSON of the result of a planning request, where the asset can be opened using deeplink:
 ```
 {
@@ -89,3 +89,37 @@ Same as the deeplink approach, when the MP wants to get asset access information
 ```
 
 
+#### QR Code 
+Example (partial) JSON of the result of a planning request, where the trip execution happens with a QR code:
+```
+{
+  "validUntil": "2021-04-15T06:28:58.967Z",
+  "options": [
+    {
+      "id": "id1",
+	  "state": "NEW",
+	  "legs": [
+	    "id": "id1",
+		"asset": { "overriddenProperties": { "accessMethods" : [ "QR" ] } }
+	  ]
+	}
+  ]
+}
+```
+
+
+Whenever a MP wants to get the deeplink, it has to call the /legs/{id}/events - PREPARE. In the response, the access methods will be delivered; in the case of the example, it could contain something like this:
+```
+ { ...
+   "overriddenProperties": { 
+     "assetAccessData" : {
+        "tokenType": "QR"
+     },
+     "tokenData": {
+         "base64": "",
+         "version": ""
+     }
+   } 
+   ...
+ }
+```
