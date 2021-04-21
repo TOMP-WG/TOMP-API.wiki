@@ -1,6 +1,6 @@
 
 ### Examples 
-When doing a plannings request with a TO, the TO will let the MP know the "accessMethod" for trip execution. The various access methods supported are Deeplink, QR/Aztec code, AXA EKEY for AXA bluetooth locks, OV-Chipkaart, EMV, None. Please note that only the access method will be provided in the result of the plannings request. This parameter provides the possibility to have more than one access method, for example, Deeplink and AXA-EKEY-OTP. This means that MP can choose to implement only one of the access methods for that TO, 
+When doing a plannings request with a TO, the TO will let the MP know the "accessMethod" for trip execution. The various access methods supported are Deeplink, QR/Aztec code, AXA EKEY for AXA bluetooth locks, OV-Chipkaart, EMV, None. Please note that only the access method will be provided in the result of the plannings request. This parameter provides the possibility to have more than one access method, for example, Deeplink and AXA-EKEY-OTP. So, if an MP only wants to do a deeplink connection, they can ignore the AXA-EKEY-OTP method. 
 
 Example (partial) JSON of the result of a planning request, where the asset can be opened using deeplink:
 ```
