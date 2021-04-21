@@ -108,7 +108,7 @@ Example (partial) JSON of the result of a planning request, where the trip execu
 ```
 
 
-Whenever a MP wants to get the deeplink, it has to call the /legs/{id}/events - PREPARE. In the response, the access methods will be delivered; in the case of the example, it could contain something like this:
+WHen an MP requests the /legs/{id}/events with the PREPARE event, base64 encoded QR code is returned by the TO in the response; 
 ```
  { ...
    "overriddenProperties": { 
