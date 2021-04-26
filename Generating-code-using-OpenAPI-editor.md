@@ -11,6 +11,6 @@ F.x.:
 should become:
 ```
             pricing:
-              - $ref: "#/components/schemas/fare"
+              $ref: "#/components/schemas/fare"
 ```
 
