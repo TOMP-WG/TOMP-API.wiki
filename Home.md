@@ -59,6 +59,7 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 * [[Specify Deeplink]]
 * [[Specify access information or inspection information]]
 * [[Offboarding process]]
+* [[Generating code using OpenAPI editor]]
 
 ## Eco system relations
 * [[Discovery service]]
