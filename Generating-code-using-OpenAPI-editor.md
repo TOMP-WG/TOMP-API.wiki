@@ -1,7 +1,7 @@
 ## How to generate code ##
 Past the content of the TOMP-API.yaml in https://editor.swagger.io/. The easiest way to do this is to copy the content from https://raw.githubusercontent.com/TOMP-WG/TOMP-API/dragonfly/TOMP-API.yaml, where 'dragonfly' is the branche name. In the editor you can select the language and which part you want to generate: the server side (TO and MP, select only the appropriate endpoints) and the client side (to call the server, most of these are for the MP. The TO should only use the code parts for calling the MP, so notifications and events concerning booking and trip execution).
 
-Choose the language you prefer, generate the code, and do a comparison with the last version you've generated. Take only the changed parts, so your code will be impacted in a minimal way.
+Choose the language you prefer, generate the code, and do a comparison (e.g. using [WinMerge](https://winmerge.org/)) with the last version you've generated. Take only the changed parts, so your code will be impacted in a minimal way.
 
 ## Tip: how to create compact code ##
 When you generate code from the OpenAPI specification, you can do these steps to make the code more compact and usable:
