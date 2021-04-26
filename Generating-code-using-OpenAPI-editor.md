@@ -3,8 +3,8 @@ When you generate code from the OpenAPI specification, you can do these steps to
 F.x.:
 ```
             pricing:
-              description: The pricing information of the overall booking, in addition to any leg pricing, if not all legs have 
-                pricing the booking should have the fare
+              description: The pricing information of the overall booking, in addition to any leg pricing, 
+                if not all legs have pricing the booking should have the fare
               allOf:
                 - $ref: "#/components/schemas/fare"
 ```
