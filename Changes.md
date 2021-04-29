@@ -18,12 +18,13 @@ The biggest changes are:
 - #312 request stations within a specific radius
 - #337 added a field to determine who canceled the leg: the MP or the end-user
 - #347 added fields to support an external source for user information
-- #349 divergent base URL (the MP has different URL to reply)
+- #349 divergent base URL (the MP has a different URL to reply)
 - #352 add a health check endpoint
 
 **Bugs**
 - #338 journalEntry.invoiceId had no type
 - #335 Headerfields for MaaS id of the sender and receiver, was in the API, but not applied on the endpoints
+- #334 POST /bookings description mentions leg, but should be booking
 
 ### 1.1.0 - Dragonfly  
 There are no breaking changes from 1.0.0 to 1.1.0. Everything is backward compatible, but MPs will have to take #177 (Paging) into account when contacting TOs that have implemented 1.1 or above.  
