@@ -12,7 +12,7 @@
 | province || province or region, consistent with areaReference [v1.2.0] |
 | state || state, consistent with areaReference [v1.2.0] |
 | postalCode | | |
-| country | | example: NL<br>two-letter country codes according to ISO 3166-1 |
+| country | | example: NL<br>two-letter country codes according to [ISO 3166-1](https://nl.wikipedia.org/wiki/ISO_3166-1) |
 
 ```
 { 
