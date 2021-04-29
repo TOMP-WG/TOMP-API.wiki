@@ -8,4 +8,4 @@ The booking request object is relying on the outcome of the [[Planning result]].
 | from | | [[Place]], contains the starting place. If provided, it should be the same as the starting place from the selected offer (=booking) |
 | to | | [[Place]], contains the end place. If provided, it should be the same as the end place from the selected offer (=booking) |
 | customer | | [[Customer]], information about the end user, who has the contract with the MP. Can be one of the [[Traveler]]s |
-
+| callbackUrl | | The callback URL of the Maas Provider, to use as base url for callback, f.x. the POST legs/{id}/events and POST /bookings/{id}/events. Only to be provided when this deviates from standard or agreed URL. [v1.2.0] |
