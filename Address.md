@@ -34,7 +34,7 @@ Since version 1.2.0, there is also the possibility to specify the street parts a
             "areaReference": "Smallcity, Pinetree county",
             "city": "Smallcity",
             "state": "Pinetree county",
-            "postalCode": "string",
+            "postalCode": "3478GG",
             "country": "NL"
         }
 ```
