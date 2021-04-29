@@ -2,8 +2,15 @@
 
 | field | required | description |
 | --- | --- | --- | 
-| streetAddress	| * | example: example street 18, 2nd floor, 18-B33 <br> Street address, including number OR PO box number, eventually extended with internal referencce like room number, could match Content-Language |
-| areaReference	| | example: Smallcity, Pinetree county <br>city or town, principal subdivision such as province, state or county, could match Content-Language |
+| streetAddress	| * | example: example street 18, 2nd floor, 18-B33 <br> Street address, including number OR PO box number, eventually extended with internal reference like room number, could match Content-Language |
+| street | | street, consistent with streetAddress [v1.2.0] |
+| houseNumber || house number, consistent with streetAddress [v1.2.0] |
+| houseNumberAddition || the additional part of the house number (f.x. 13bis, where 'bis' is the additional part), consistent with streetAddress [v.1.2.0] |
+| addressAdditionalInfo | | additional information to find the address (f.x. just around the corner) [v1.2.0] |
+| areaReference	| * | example: Smallcity, Pinetree county <br>city or town, principal subdivision such as province, state or county, could match Content-Language |
+| city || specified city or town, consistent with areaReference [v1.2.0] |
+| province || province or region, consistent with areaReference [v1.2.0] |
+| state || state, consistent with areaReference [v1.2.0] |
 | postalCode | | |
 | country | | example: NL<br>two-letter country codes according to ISO 3166-1 |
 
