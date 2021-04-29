@@ -20,6 +20,7 @@ The biggest changes are:
 - #347 added fields to support an external source for user information
 - #349 divergent base URL (the MP has a different URL to reply)
 - #352 add a health check endpoint
+- #353 specified address fields
 
 **Bugs**
 - #338 journalEntry.invoiceId had no type
