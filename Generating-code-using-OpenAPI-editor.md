@@ -20,3 +20,16 @@ should become:
               $ref: "#/components/schemas/fare"
 ```
 
+Known locations [1.2.0]: 
+* booking.pricing
+* bookingRequest.from
+* bookingRequest.to
+* bookingRequest.customer
+* conditionReturnArea.returnArea
+* leg.from
+* leg.to
+* leg.assetType
+* leg.asset
+* leg.pricing
+* leg.progressGeometry
+* leg.ticket
