@@ -15,19 +15,28 @@
 | country | | example: NL<br>two-letter country codes according to ISO 3166-1 |
 
 ```
-{ "streetAddress" : "example street 18, 2nd floor, 18-B33"
+{ 
+  "streetAddress" : "example street 18, 2nd floor, 18-B33"
 , "areaReference" : "Smallcity, Pinetree county"
 , "postalCode": "3478GG"
 , "country": "NL"
 }
 ```
 
-Since version 1.2.0, there is also the possibility to specify the street parts and area reference more specific (it is or string or objects):
+Since version 1.2.0, there is also the possibility to specify the street parts and area reference more specific:
 ```
-{ "streetAddress" : { "street": "example street", "houseNumber": 18, "houseNumberAddition": "B", "additional": "2nd floor" }
-, "areaReference" : { "city": "Smallcity", "province": "Pinetree county" }
-, "postalCode": "3478GG"
-, "country": "NL"
-}
+       {
+            "streetAddress": "example street 18, 2nd floor, 18-B33",
+            "street": "example street",
+            "houseNumber": 18,
+            "houseNumberAddition": "B33",
+            "addressAdditionalInfo": "2nd floor",
+            "areaReference": "Smallcity, Pinetree county",
+            "city": "Smallcity",
+            "state": "Pinetree county",
+            "postalCode": "string",
+            "country": "NL"
+        }
 ```
+Note that the 'streetAddress' and 'areaReference' fields are mandatory. The other fields are there to specify fields more clearly.
 
