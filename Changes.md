@@ -19,6 +19,7 @@ The biggest changes are:
 - #337 added a field to determine who canceled the leg: the MP or the end-user
 - #347 added fields to support an external source for user information
 - #349 divergent base URL (the MP has different URL to reply)
+- #352 add a health check endpoint
 
 **Bugs**
 - #338 journalEntry.invoiceId had no type
