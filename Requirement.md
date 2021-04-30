@@ -1,3 +1,7 @@
+[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Planning phase]] > [[Traveler]] > [[Requirement]]
+
+The requirement object contains one specified field: "abilities", and can be extended with arbitrary fields (bilateral agreements). The abilities field is an array of 'requirement objects'. These requirement objects facilitate in carrying the data of the Traveler dictionary from CROW.
+
 Example snippet of the Travelers dictionary:
 
 <table style="vertical-align: top;">
