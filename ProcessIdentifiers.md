@@ -34,7 +34,7 @@ In the planning we see a few options:
    * MANDATORY_TO_ADDRESS
 
 # Booking
-In the process of booking 2 scenarios are distinguished: 'NORMAL' and 'POSTPONED_COMMIT'. Both can be combined with these process identifiers:<br>
+In the process of booking 2 scenarios are distinguished: 'NORMAL' and 'POSTPONED_COMMIT'. Both can be combined with these process identifiers (see also [[Access Methods]]):<br>
 * These identifiers tell you about what is the access code:<br>
   * ACCESS_CODE_QR: a QR code is provided to use during the execution in "token"
   * ACCESS_CODE_PDF: a PDF is provided to use during the execution in "token"
