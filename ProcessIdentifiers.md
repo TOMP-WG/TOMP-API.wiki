@@ -10,8 +10,8 @@ The described process identifiers below actually don't describe a process flow, 
 In the planning we see a few options: 
 * PLANNING_BASED: the planning is made to go from A to B. The 'from' is mandatory, the 'to' is optional. Either departureTime or arrivalTime should be present. If you specify arrivalTime you should also specify 'to'.
 * ASSET_BASED: the planning is made based on an asset(s) ('I want to use this bike'). The planning request's useAssets array contains an asset id from the operator information module. This one should be accompanied by one (or multiple) of those:
-   * BLUETOOTH_SCAN: the planning is made based on a serie of assets, that are found with a bluetooth scan. The information found during a bluetooth scan is provided in the useAssets array. The TO must use this information to filter the possible results. This can also be a beacon scan.
-   * QR_SCAN: same as BLUETOOTH_SCAN, except the input is a scanned QR code.
+   * BLUETOOTH_SCAN: the planning is made based on a serie of assets, that are found with a Bluetooth scan. The information found during a Bluetooth scan is provided in the useAssets array. The TO must use this information to filter the possible results. This can also be a beacon scan.
+   * QR_SCAN: same as BLUETOOTH_SCAN, except the input, is a scanned QR code.
    * NFC_SCAN: same as BLUETOOTH_SCAN, but now with NFC.
    * BARCODE_SCAN: same as BLUETOOTH_SCAN, but now with a barcode.
    * MANUAL_ENTRY: in case the other possibilities are not applicable, a manual code can be requested by the app.
@@ -34,14 +34,19 @@ In the planning we see a few options:
    * MANDATORY_TO_ADDRESS
 
 # Booking
-In the process of booking 2 scenarios are distinguised: 'NORMAL' and 'POSTPONED_COMMIT'. Both can be combined with these process identifiers:<br>
+In the process of booking 2 scenarios are distinguished: 'NORMAL' and 'POSTPONED_COMMIT'. Both can be combined with these process identifiers:<br>
 * These identifiers tell you about what is the access code:<br>
-  * ACCESS_CODE_QR: a QR code is provided to use during the execution in "token": { "meta": [ "QR": "some QR code" ] }
-  * ACCESS_CODE_PDF: a PDF is provided to use during the execution in "token": { "meta": [ "PDF": "PDF content" ] }
-  * ACCESS_CODE_TOKEN: a token is provided to use during the execution in "token": { "meta": [ "TOKEN": "some token" ] }
-  * ACCESS_CODE_DEEPLINK: a deep link is provided to use during the execution in "token": { "meta": [ "LINK": "URI deep link" ] }
+  * ACCESS_CODE_QR: a QR code is provided to use during the execution in "token"
+  * ACCESS_CODE_PDF: a PDF is provided to use during the execution in "token"
+  * ACCESS_CODE_TOKEN: a token is provided to use during the execution in "token"
+  * ACCESS_CODE_DEEPLINK: a deep link is provided to use during the execution in "token"
+  * ACCESS_CODE_AZTEC: an Aztec code is provided to use during the execution in "token"
+  * ACCESS_CODE_AXA_EKEY_OTP: an EKey token is provided to use during the execution in "token"
+  * ACCESS_CODE_PHYSICAL_KEY: a description where to pick up the physical key is provided to use during the execution in "token"
+  * ACCESS_CODE_BARCODE: a barcode is provided to use during the execution in "token"
+  * ACCESS_CODE_HTML: a HTML page is provided to use during the execution in "token"
 * These identifiers tell you about the location of the access code:<br>
-  * ACCESS_TICKETSTOCK: a ticket is created in the ticketstock by the TO
+  * ACCESS_TICKETSTOCK: a ticket is created in the ticket stock by the TO
   * ACCESS_CODE_BY_TO: the access code is created by the TO. This is the default (not necessary to add).
   * ACCESS_CODE_BY_MP: the access code is created by the MP. (not yet supported).
   * ACCESS_CODE_IN_BOOKING: The QR, PDF, etc can be found in the booking result
