@@ -89,7 +89,7 @@ Same as the deeplink approach, when the MP wants to get asset access information
 ```
 
 
-#### QR Code 
+#### QR Code, Barcode, PDF, HTML
 Example (partial) JSON of the result of a planning request, where the trip execution happens with a QR code:
 ```
 {
@@ -106,9 +106,9 @@ Example (partial) JSON of the result of a planning request, where the trip execu
   ]
 }
 ```
+The Barcode, PDF, and HTML are similar.
 
-
-WHen an MP requests the /legs/{id}/events with the PREPARE event, base64 encoded QR code is returned by the TO in the response; 
+When an MP requests the /legs/{id}/events with the PREPARE event, base64 encoded QR code is returned by the TO in the response; 
 ```
  { ...
    "overriddenProperties": { 
