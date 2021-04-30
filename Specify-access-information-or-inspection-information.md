@@ -1,5 +1,7 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki)  
 
+Replaced in version 1.2.0 by [[Access-Methods]]
+
 ## Token types ##
 Each leg does have 2 attributes of the type 'Token': **assetAccessData** and **ticket**.  
 
