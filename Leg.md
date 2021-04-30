@@ -22,4 +22,4 @@ The leg represents a part of a trip, made using one asset. A transfer from one t
 | distance || The estimated distance traveled in the leg (in meters) |
 | progressGeometry || geometry of the leg |
 | ticket || travel right proof |
-| assetAccessData || data to access assets (Deeplink, QR code, etc) |
+| assetAccessData || data to access assets (Deeplink, QR code, etc). See [[Access-Methods]] |
