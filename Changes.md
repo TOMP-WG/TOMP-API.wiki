@@ -1,6 +1,6 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Changes]]
 
-### 1.2.0 - Dragonfly - Draft
+### 1.2.0 - Dragonfly
 Again, no breaking changes. Even requests from a 0.9.0 version are processable in this version since we're backward compatible for over a year now! If you need one of the enlisted issues, you can implement this version. 
 The biggest changes are:
 - related to the communication of personal information while planning/booking (#336, #347)
