@@ -26,4 +26,4 @@ Sonila Metushi – MaaS-Lab, a KNV initiatief
 Stefan Bollars – Innovactory  
 Stephan Röösli – SBB/Digital Infrastructure for Mobility  
 Steven Pauwels – Roolit  
-Tjalle Groen – Taxistop  
+Tjalle Groen – Mpact
