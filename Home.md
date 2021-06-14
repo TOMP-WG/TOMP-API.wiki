@@ -52,6 +52,7 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 * [[Metro|How do I implement a public transport operator]]
 * [[Bus|How do I implement a public transport operator]]
 * [[Parking facility|How do I implement a parking facility (offstreet)]]
+* [[Shared car|How do I implement a shared car operator]]
 
 ## Other
 * [[Specifying locations|Specify pick up or drop off locations]]
