@@ -10,6 +10,7 @@ The latest released version is Dragonfly - 1.2.2. The OpenApi (former: swagger) 
 * [[Participants|https://tomp-wg.org/?page_id=186]] ([[short descriptions per organisation|Participants]])
 * [[Reference implementation|https://github.com/TOMP-WG/TOMP-REF]] - an example Github project with implementations
 * [[Example implemantation|https://tomp.dat.nl]] - the running environment, just to experiment with a web client as MP.
+* [[Website|https://tomp-wg.org/]], [[Blog|https://tomp-wg.org/?page_id=9]] and [[LinkedIn page|https://www.linkedin.com/company/37216817]]
 
 # Workflow
 The actual workflow of the TOMP-API is simple. The scenario for a __planned trip__: gather information about the known TOs, create best routes, propose them to the end user, book and go! Payment as dessert.  
