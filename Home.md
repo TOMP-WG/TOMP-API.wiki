@@ -45,23 +45,23 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 
 # Points of attention
 ## Per modality
-* [[Bike|How do I implement a bike operator]]
-* [[Taxi|How do I implement a taxi operator]]
-* [[Moped|How do I implement a micromobility operator]]
-* [[Train|How do I implement a public transport operator]]
-* [[Metro|How do I implement a public transport operator]]
-* [[Bus|How do I implement a public transport operator]]
-* [[Parking facility|How do I implement a parking facility (offstreet)]]
-* [[Shared car|How do I implement a shared car operator]]
+* [[Bike|How do I implement a bike operator]] - a generic scenario description for (shared) bike operators
+* [[Taxi|How do I implement a taxi operator]] - a generic scenario description for taxi operators 
+* [[Moped|How do I implement a micromobility operator]] - a generic scenario description for (shared) micro-mobility operators 
+* [[Train|How do I implement a public transport operator]] - a generic scenario description for PT operators
+* [[Metro|How do I implement a public transport operator]] - a generic scenario description for PT operators
+* [[Bus|How do I implement a public transport operator]] - a generic scenario description for PT operators
+* [[Parking facility|How do I implement a parking facility (offstreet)]] - a generic scenario description for Parking facilities
+* [[Shared car|How do I implement a shared car operator]] - a generic scenario description for shared car operators
 
 ## Other
-* [[Process identifiers|ProcessIdentifiers]]
-* [[Specifying locations|Specify pick up or drop off locations]]
-* [[GDPR|GDPR compliant]] 
-* [[Specify Deeplink]]
-* [[Specify access information or inspection information]]
-* [[Offboarding process]]
-* [[Generating code using OpenAPI editor]]
+* [[Process identifiers|ProcessIdentifiers]] - the 'care labels', describing the specific process requirements of the TO
+* [[Specifying locations|Specify pick up or drop off locations]] - how to specify a pick-up or drop off location
+* [[GDPR|GDPR compliant]] - GDPR aspects
+* [[Specify Deeplink]] - how to use deep links in combination with the TOMP-API
+* [[Specify access information or inspection information]] - how to communicate tickets or access information
+* [[Offboarding process]] - how to request offboarding proof
+* [[Generating code using OpenAPI editor]] - how to generate code (tips & tricks) 
 
 ## Eco system relations
 * [[Discovery service]]
