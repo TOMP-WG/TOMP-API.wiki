@@ -66,6 +66,7 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 * [[Specify access information or inspection information]] - how to communicate tickets or access information
 * [[Offboarding process]] - how to request offboarding proof
 * [[Generating code using OpenAPI editor]] - how to generate code (tips & tricks) 
+* [[Cooperation with other standards]] - like GBFS, GTFS, NeTEx, APDS, ...
 
 ## Eco system relations
 * [[Discovery service]]
