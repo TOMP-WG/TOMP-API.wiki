@@ -1,7 +1,7 @@
 The TOMP-API can be used together with other standards. The main focus of the TOMP-API is facilitating the planning, booking, and trip execution, where standards like NeTEx, GBFS, GTFS, and APDS are mainly focussing on providing accurate information about the current situation.
 
 ## How should the standards work together?
-Information about the bus line, bike type, taxis, car spots, etcetera are mentioned in these standards and they do have a unique identifier. Often on basis of a series of assets (f.x. busses on a bus line), but the bus line itself has a unique identifier. This identifier can be used to start the planning and/or booking process. For instance, this example does allow you to request planning for a GBFS vehicle type:
+Information about the bus line, bike type, taxis, car spots, etcetera are mentioned in these standards and they do have a unique identifiers. Often on basis of a series of assets (f.x. busses on a bus line), but the bus line itself has a unique identifier. This identifier can be used to start the planning and/or booking process. For instance, this example does allow you to request planning for a GBFS vehicle type:
 ```
 POST https://tomp.some-bike-operator/plannings?booking-intent=false
 {
