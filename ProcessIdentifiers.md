@@ -10,15 +10,17 @@ The described process identifiers below actually don't describe a process flow, 
 In the planning we see a few options: 
 * PLANNING_BASED: the planning is made to go from A to B. The 'from' is mandatory, the 'to' is optional. Either departureTime or arrivalTime should be present. If you specify arrivalTime you should also specify 'to'.
 * ASSET_BASED: the planning is made based on an asset(s) ('I want to use this bike'). The planning request's useAssets array contains an asset id from the operator information module. This one should be accompanied by one (or multiple) of those:
-   * BLUETOOTH_SCAN: the planning is made based on a serie of assets, that are found with a Bluetooth scan. The information found during a Bluetooth scan is provided in the useAssets array. The TO must use this information to filter the possible results. This can also be a beacon scan.
+   * BLUETOOTH_SCAN: the planning is made based on a series of assets, that are found with a Bluetooth scan. The information found during a Bluetooth scan is provided in the useAssets array. The TO must use this information to filter the possible results. This can also be a beacon scan.
    * QR_SCAN: same as BLUETOOTH_SCAN, except the input, is a scanned QR code.
    * NFC_SCAN: same as BLUETOOTH_SCAN, but now with NFC.
    * BARCODE_SCAN: same as BLUETOOTH_SCAN, but now with a barcode.
    * MANUAL_ENTRY: in case the other possibilities are not applicable, a manual code can be requested by the app.
    * OTHER_ID: this can be used in specific situations. MP-TO should contact each other if and how this specific implementation can be arranged.
    * EXACT_ID: this must be used in the 'book-from-map' scenario. An exact identifier (found in the /available-assets/ endpoint) is used.
-* SPECIFIC_LOCATION_BASED: the planning is made, like asset based, but with extra info about the location, e.g. like station id from the Operator Information module.
-* ATOMIC_PLANNING_AND_BOOKING: the final planning (booking-intent=true) and booking should be done without user intervention. This is typically used to allow a user to select an asset and directly book it. Like Pick and Go.
+* SPECIFIC_LOCATION_BASED: the planning is made, like asset-based, but with extra info about the location, e.g. like station id from the Operator Information module.
+* ATOMIC_PLANNING_AND_BOOKING: the final planning (booking-intent=true) and booking should be done without user intervention. This is typically used to allow a user to select an asset and directly book it. Like, Pick and Go.
+
+* USE_ESTIMATED_DISTANCE: Use estimated distance to create an offer, instead of using the 'from' and 'to' fields, this TO needs a 'from' and 'estimatedDistance' [proposal version 1.3]
 
 * Mandatory labels:
    * MANDATORY_TRAVELER_AGE: there must be at least one traveler in the request, containing an age.
