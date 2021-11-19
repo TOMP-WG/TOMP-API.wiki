@@ -74,4 +74,4 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 * [[Personal data store]]
 * [[Authentication/Authorization]]
 * [[Digital contracts]]
-* [[Blockchain]] - How the TOMP-API can be used in verifying credentials.
+* [[Blockchain - Verifiable credentials]] - How the TOMP-API can be used in verifying credentials.
