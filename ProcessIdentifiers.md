@@ -57,7 +57,7 @@ In the process of booking 2 scenarios are distinguished: 'NORMAL' and 'POSTPONED
   * ACCESS_CODE_IN_ASSIGN_ASSET_EVENT: The QR, PDF, etc can be found in the result. Assigning an asset directly delivers the acces information (e.g. for opening lockers).
 * These are generic identifiers:
   * ATOMIC_BOOKING_UNLOCKING: the booking, commit & unlock (from the trip execution module) should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario.
-  * ATOMIC_BOOKING_SET_IN_USE: the booking, commit & /legs/events/ set-in-use should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario.
+  * ATOMIC_BOOKING_SET_IN_USE: the booking, commit & /legs/events/ set-in-use should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario.  
 These identifiers can be used in combination (therefore there is an array of processIdentifiers in the API):
 ```
 { ...,
