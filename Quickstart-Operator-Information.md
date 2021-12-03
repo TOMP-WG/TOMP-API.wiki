@@ -15,8 +15,10 @@ Open your browser at [http://localhost/ui/](http://localhost/ui/) and the Operat
 
 For instance, let's have a look at the generic information of this Transport Operator:  
 - open the section 'GET /operator/information'
+![GET Operator information](https://raw.githubusercontent.com/TOMP-WG/website/master/wiki/images/qs-oi-1.png)
 - click on 'Try it out' (it chances to 'Cancel')
 - navigate a bit down to 'Execute', click on it.
+![GET Operator information](https://raw.githubusercontent.com/TOMP-WG/website/master/wiki/images/qs-oi-2.png)
 - you have executed the first call to the example implementation on your machine! Congrats!
 - a bit below the 'Execute' button, you'll find the 'Response body', where the reply can be found of the request for Operator Information.
 
