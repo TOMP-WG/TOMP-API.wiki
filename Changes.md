@@ -1,23 +1,30 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Changes]]
 
 ### RC 1.3.0 - Dragonfly
-** Feature requests **
+We tried to keep the API backward compatible, and succeeded. Major extensions are for:
+- alignment with GOFS (402, 399, 398, 395, 396)
+- added ancillaries (357)
+- alignment with blockchain solutions (390, 391)
+- extension of the areas (384)
+
+**Feature requests**
 - #402 split the planning endpoint into inquiry ('booking-intent=false') and offer (='booking-intent=true')
 - #384 extend areas. Now also available: NO_PARKING, NO_ACCESS, SPEEDLIMIT, ...
 
-** Change requests **
+**Change requests**
 - #399 add main asset type in booking, to facilitate simplifying the booking object (no legs)
 - #398 add overall start and end time in booking, to facilitate simplifying the booking object (no legs)
 - #395 make 'assetClass' conditional required
 - #397, #396 make 'type' and 'vatrate' conditional mandatory in farepart (simplifying the fare structure)
 - #393 add mileage to journalEntry
-- #392, #368, #358 extend asset with mileage, number of doors, max speed and license plate (GDPR warning)
+- #392, #368, #358 extend asset with mileage, number of doors, max speed, and license plate (GDPR warning)
 - #391, #390 extend assetType with references to pricing and conditions (f.x. for this bike you need to be 12)
 - #389 make nrOfTravelers optional, when it's not there, it's one.
 - #378 add 'via' in planning request
 - #362 add category to journalEntry
+- #273 ability to share ETA with location
 
-** Bugs **
+**Bugs**
 - #400 specify number formats
 - #382 remove circular dependencies
 
