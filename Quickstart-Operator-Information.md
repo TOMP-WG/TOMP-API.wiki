@@ -2,7 +2,7 @@
 * **Docker**   
 This is as simple as going to: https://www.docker.com/get-started, downloading it, and running the installer for your system.
 
-# Get started
+# Let's do it!
 ## Step 1: download & execute
 When Docker is running on your system, you only have to execute one more step to start this Quickstart:
 ```
@@ -29,9 +29,31 @@ Ok, now you know how it works. Now the fun part starts! Let's tune the results t
 docker stop tomp-oi
 ```
 - we have to create a folder on your machine with some files, to overwrite the existing output: f.x. c:\temp\tomp-oi\  
-- in this folder, we can create f.x. a file called alerts.json (the name of the file should match the endpoint part after '/operator/', but replace the dashes with underscores (e.g. available_assets.json).
-- copy and paste the default output in this file, modify it as you wish. Don't be afraid to break anything (like creating invalid JSON), the quick start will return directly the content of this file.
+- in this folder, we can create a file called alerts.json (the name of the file should match the endpoint part after '/operator/', but replace the dashes with underscores (e.g. available_assets.json).
+- open 'alerts.json' and past this into it:
+```
+[
+    {
+      "alertId": "791ab120-0297-445d-b391-435bba0f352d",
+      "alertType": "OTHER",
+      "description": "This is a slightly different alert",
+      "lastUpdated": "2021-12-03T04:56:07+00:00",
+      "startAndEndTimes": [
+        [
+          "2021-12-03T04:56:07+00:00",
+          "2021-12-03T05:56:07+00:00"
+        ]
+      ],
+      "summary": "quickstart alert",
+      "url": "https://www.default-to.com/alerts/791ab120-0297-445d-b391-435bba0f352d"
+    }
+  ]
+```
+Don't be afraid to break anything (like creating invalid JSON), the quick start will return directly the content of this file.
 - start the quick start again, executing a slightly different command:
 ```
 docker run -d -p 80:80 --rm --name tomp-oi -v c:/temp/tomp-oi:/usr/src/app/external edwinvandenbelt/tomp-oi
 ``` 
+- execute the alert endpoint, and you'll see that the output will be yours! This exercise you can perform with each of the endpoints. 
+
+That's about it!
