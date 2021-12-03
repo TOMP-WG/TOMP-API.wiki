@@ -1,0 +1,37 @@
+# Requirements
+* **Docker**   
+This is as simple as going to: https://www.docker.com/get-started, downloading it, and running the installer for your system.
+
+# Get started
+## Step 1: download & execute
+When Docker is running on your system, you only have to execute one more step to start this Quickstart:
+```
+docker run -d -p 80:80 --rm --name tomp-oi edwinvandenbelt/tomp-oi
+```
+If you already have a webserver running on your machine, you have to use another port, f.x. 81 or 8080. Replace the first '80' in the line with an available port number, and off you go!  
+
+## Step 2: start exploring
+Open your browser at [http://localhost/ui/](http://localhost/ui/) and the Operator Information part of the TOMP-API is running on your machine, with a simple implementation behind it.  
+
+For instance, let's have a look at the generic information of this Transport Operator:  
+- open the section 'GET /operator/information'
+- click on 'Try it out' (it chances to 'Cancel')
+- navigate a bit down to 'Execute', click on it.
+- you have executed the first call to the example implementation on your machine! Congrats!
+- a bit below the 'Execute' button, you'll find the 'Response body', where the reply can be found of the request for Operator Information.
+
+You can do this for each of the endpoints. The most important endpoint is the operator/meta, where you can amongst others find the implemented endpoints, thereby describing the interface. So if you don't want to implement the operator/stations (because you do have a free-floating solution), remove this endpoint in your implementation or return 'STATUS': "NOT_IMPLEMENTED".
+
+## Step 3: start playing
+Ok, now you know how it works. Now the fun part starts! Let's tune the results to your needs!  
+- we have to stop the running web server:
+```
+docker stop tomp-oi
+```
+- we have to create a folder on your machine with some files, to overwrite the existing output: f.x. c:\temp\tomp-oi\  
+- in this folder, we can create f.x. a file called alerts.json (the name of the file should match the endpoint part after '/operator/', but replace the dashes with underscores (e.g. available_assets.json).
+- copy and paste the default output in this file, modify it as you wish. Don't be afraid to break anything (like creating invalid JSON), the quick start will return directly the content of this file.
+- start the quick start again, executing a slightly different command:
+```
+docker run -d -p 80:80 --rm --name tomp-oi -v c:/temp/tomp-oi:/usr/src/app/external edwinvandenbelt/tomp-oi
+``` 
