@@ -18,7 +18,7 @@ The following table shows the status of the TOMP-API implementation of various T
 |  Transvision 	|   :green_square:	|   :green_square:	|   :green_square:	|   :yellow_square: 	|    :yellow_square:	|    :yellow_square:	|  1.2 	|
 
 
-Last update: December 9, 2021
+_Last update: December 9, 2021_
 
 
 |  Legend  |    |
