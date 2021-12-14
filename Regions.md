@@ -6,4 +6,5 @@ The region endpoint returns a list of regions. Each region is described by an id
 | ----- | -------- | ----------- | 
 | regionId | * | Unique identifier for this region. |
 | name | * | Public name for this region, matches Content-Language (see [[Information]]) |
-| serviceArea | * | geojsonPolygon: geojson representation of a polygon. First and last point must be equal. See also https://geojson.org/geojson-spec.html#polygon and example https://geojson.org/geojson-spec.html#id4 |
+| serviceArea | * | geojsonPolygon: geojson representation of a polygon. The first and the last point must be equal. See also https://geojson.org/geojson-spec.html#polygon and example https://geojson.org/geojson-spec.html#id4 |
+| type |  | Since 1.3.0. See [#384](https://github.com/TOMP-WG/TOMP-API/issues/384). the type of area. Default this is 'OPERATING', but other areas can be published here as well. Before 1.3.0, it was only allowed to communicate OPERATING areas. Therefore, when it is omitted, it should be assumed it is 'OPERATING'  |
