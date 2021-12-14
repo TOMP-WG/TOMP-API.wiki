@@ -1,0 +1,22 @@
+
+Since version 1.3.0, it is possible to specify, besides the [requirements](https://github.com/TOMP-WG/TOMP-API/blob/master/documents/CROW%20passenger%20characteristics.xlsx) for less abled people, items you can bring along. Like luggage or bikes.  
+
+These items are also specified in the `CROW passenger characteristics` document.
+```
+"requirements": {
+      "abilities": [ ... ],
+      "bringAlong": [
+        {
+          "source": "string",
+          "category": "string",
+          "number": "st",
+          "type": "string",
+          "memo": "string",
+          "variable-number": 0,
+          "applicable-days": [
+            "MO"
+          ]
+        }
+      ]
+    },
+```
