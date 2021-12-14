@@ -1,4 +1,4 @@
-[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Planning phase]] >> [[Personal requirements]]
+[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Planning phase]] > [[Personal requirements]]
 
 Since version 1.3.0, it is possible to specify, besides the [requirements](https://github.com/TOMP-WG/TOMP-API/blob/master/documents/CROW%20passenger%20characteristics%20V2.0.xlsx) for less abled people, items you can bring along. Like luggage or bikes.  
 
