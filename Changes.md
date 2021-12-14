@@ -21,8 +21,9 @@ We tried to keep the API backward compatible, and succeeded. Major extensions ar
 - #391, #390 extend assetType with references to pricing and conditions (f.x. for this bike you need to be 12)
 - #389 make nrOfTravelers optional, when it's not there, it's one.
 - #378 add 'via' in planning request
-- #362 add category to journalEntry
+- #362 add a category to journalEntry
 - #273 ability to share ETA with location
+- #414, #415 price ranges & indication 'normal price' and additions (or discount).
 
 **Bugs**
 - #400 specify number formats
