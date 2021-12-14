@@ -17,7 +17,7 @@ There are also a few specific requirements you can possibly have to deal with:
 * [[Postponed commit]]
 
 To integrate access methods (like deeplink, QR codes, etc.), look at [[this page|Access Methods]].  
-From version 1.3.0 it is also possible to enlist things you bring along (like luggage or a bike) and ancillaries you need.
+From version 1.3.0 it is also possible to enlist things you bring along (like luggage or a bike) and ancillaries you need. [[Look here|Personal requirements]].
 
 ## Objects
 * [[Planning request]]: this request requires the information needed for planning. How the content should be filled, is described here and partially mandatory, dependent on the [[processIdentifiers]].
