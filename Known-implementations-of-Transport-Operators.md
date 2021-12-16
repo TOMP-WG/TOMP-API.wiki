@@ -2,6 +2,7 @@ The following table shows the status of the TOMP-API implementation of various T
 
 |   	|   Operator information	|   Planning	|  Booking 	|  Trip execution 	|  Payment 	|  Support 	|   Supported version	|
 |---	|---	|---	|---	|---	|---	|---	|---	|
+|  Amber 	|   :green_square:|   :green_square: 	|    :green_square:	|    :green_square:	|    	|    	|   0.4 and 1.1	|
 |  BAQME 	|   :yellow_square:|   :yellow_square: 	|    :yellow_square:	|    :yellow_square:	|    :yellow_square:	|    :yellow_square:	|   	|
 |  Bondi	|    :yellow_square:	|    :yellow_square:	|    :yellow_square:	|    :yellow_square:	|   :yellow_square: 	|    :yellow_square:	|    	|
 |  Cykl 	|   :green_square:	|  :green_square:	|   :green_square:	|  :green_square:	|   	|   :green_square:	|    1.2	|
