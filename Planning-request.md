@@ -15,6 +15,7 @@ The planning request contains all information to create a planning.
 | useAssets | | A list of assetIds, referring to /operator/available-assets or to external sources (GBFS, GTFS, NeTEx), .... Also used in case of map-oriented planning/booking | 
 | userGroups | | A list of user groups, that might be used to expose extra assets for members-only. Contains group identifiers that can be agreed on in a peer-2-peer setup. |
 | useAssetTypes	| | comparable with `useAssets`, but now referring to assetTypes from /operator/available-assets |
+| estimatedDistance | | the estimated distance for the request. Used instead of 'via'-points; this requires routing on TO side. (#378). If the TO needs this information, the Process Identifier (see [[processIdentifiers]]) 'USE_ESTIMATED_DISTANCE' should be included in the meta-endpoint.
 
 ## Example
 ```
