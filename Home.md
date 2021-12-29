@@ -2,16 +2,20 @@
 Welcome to the TOMP-API WIKI pages. This page contains the information for implementing the TOMP-API. The [[Blueprint|Introduction]] describes in free format the idea of how the TOMP API was set up.  
   
 The latest released version is Dragonfly - 1.2.2. The OpenApi (former: swagger) file can be found [[here|https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/]].
-* [[Roadmap]] - the roadmap items for upcoming period
-* [[Website|https://tomp-wg.org/]], [[Blog|https://tomp-wg.org/?page_id=9]] and [[LinkedIn page|https://www.linkedin.com/company/37216817]]
-* [[Contribution]]
-* [[Participants|https://tomp-wg.org/?page_id=186]] ([[short descriptions per organisation|Participants]])
-* [[Semantic versioning|Semantic versioning in the TOMP API]] - the TOMP-API uses semantic versioning. What does this mean?
-* [[Changes per version|Changes]] - change record
-* [[GDPR|GDPR compliant]] - GDPR aspects
-
-* [[Reference implementation|https://github.com/TOMP-WG/TOMP-REF]] - an example Github project with implementations
-* [[Example implemantation|https://tomp.dat.nl]] - the running environment, just to experiment with a web client as MP. Due to Log4J issues temporary out of order.
+<table border=0><tr><td><ul>
+<li> [[Roadmap]] - the roadmap items for upcoming period
+<li> [[Website|https://tomp-wg.org/]], [[Blog|https://tomp-wg.org/?page_id=9]] and [[LinkedIn page|https://www.linkedin.com/company/37216817]]
+</ul>
+<h2>Versions</h2>
+<ul><li> [[Changes per version|Changes]] - change record
+<li> [[Semantic versioning|Semantic versioning in the TOMP API]] - the TOMP-API uses semantic versioning. What does this mean?
+</ul></td><td valign=top>
+<h2> Contribution / implementations </h2>
+<ul><li> [[Contribution]]
+<li> [[Participants|https://tomp-wg.org/?page_id=186]] ([[short descriptions per organisation|Participants]])
+<li> [[Reference implementation|https://github.com/TOMP-WG/TOMP-REF]] - an example Github project with implementations
+<li> [[Example implemantation|https://tomp.dat.nl]] - the running environment, just to experiment with a web client as MP. Due to Log4J issues temporary out of order. </ul>
+</td></tr></table>
 
 # Workflow
 The actual workflow of the TOMP-API is simple. The scenario for a __planned trip__: gather information about the known TOs, create best routes, propose them to the end user, book and go! Payment as dessert.  
