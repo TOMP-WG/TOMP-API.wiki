@@ -11,7 +11,7 @@ The latest released version is Dragonfly - 1.2.2. The OpenApi (former: swagger) 
 <h2>Versions</h2>
 <ul><li> [[Changes per version|Changes]] - change record
 <li> [[Semantic versioning|Semantic versioning in the TOMP API]] - the TOMP-API uses semantic versioning. What does this mean?
-</ul></td><td style="border-width:0px">
+</ul></td><td valign=top style="border-width:0px">
 <h2> Contribution / implementations </h2>
 <ul><li> [[Contribution]]
 <li> [[Participants|https://tomp-wg.org/?page_id=186]] ([[short descriptions per organisation|Participants]])
