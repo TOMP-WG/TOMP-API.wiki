@@ -4,7 +4,7 @@ The booking object is used in most modules: in the planning (where bookable obje
 
 | field | required | description | 
 | --- | --- | --- | 
-| id | when booking-intent=true, in 1.3.0 as result of the offer endpoint | A unique identifier for the TO to know this booking by |
+| id | < 1.3.0 not in booking-intent=false, >= 1.3.0 everywhere except in the inquiry result | A unique identifier for the TO to know this booking by |
 | from | | [[Place]], could be slightly different than requested |
 | to | | [[Place]], could be slightly different than requested |
 | customer | | [[Customer object]], not filled in the planning phase. Use this part as little as possible (GDPR) |
