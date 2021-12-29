@@ -12,7 +12,8 @@ The TOMP WG consists out of 4 sub-work groups. Each workgroup has its own roadma
 2021 Q2: version 1.2, containing the first changes to cope with a MaaS ecosystem - personal information.  
        - Operator module extension, possibly with 'terms and conditions' and 'known cards/memberships'  
 
-2021 January: version 1.3, changes to cope with MaaS ecosystem - Interoperability with GTFS-GOFS, verifying personal information using blockchain.
+2021 January: version 1.3, changes to cope with MaaS ecosystem - Interoperability with GTFS-GOFS,  
+         verifying personal information using blockchain.
 
 2021 : version 1.4, discovery service, clearinghouse 
 
