@@ -1,6 +1,6 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki) > [[Roadmap]]   
 
-The TOMP WG consists out of 4 sub-workgroups. Each workgroup has its own roadmap, but these consist mostly out of internal milestones. For the API itself these are the milestones we want to reach for:
+The TOMP WG consists out of 4 sub-work groups. Each workgroup has its own roadmap, but these consist mostly out of internal milestones. For the API itself these are the milestones we want to reach for:
 
 ![TOMP-API roadmap 05/21](https://github.com/TOMP-WG/website/blob/master/wiki/images/tomp-roadmap.png?raw=true)
 
@@ -12,7 +12,9 @@ The TOMP WG consists out of 4 sub-workgroups. Each workgroup has its own roadmap
 2021 Q2: version 1.2, containing the first changes to cope with a MaaS ecosystem - personal information.  
        - Operator module extension, possibly with 'terms and conditions' and 'known cards/memberships'  
 
-2021:    version 1.3, changes to cope with MaaS ecosystem - discovery service, clearing house 
+2021 January: version 1.3, changes to cope with MaaS ecosystem - Interoperability with GTFS-GOFS, verifying personal information using blockchain.
+
+2021 : version 1.4, discovery service, clearinghouse 
 
 somewhere in the future: version 2.0, milestone 'Elephant', MaaS ecosystem compliant.  
 
