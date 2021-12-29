@@ -10,9 +10,9 @@ The planning request contains all information to create a planning.
 | to | | The end location. See [[Place]]. Is optional in case of the scenario 'I want to use this asset'. In most (planned) cases it should contain the end location. Is mandatory in case of MANDATORY_TO_STATION_ID, MANDATORY_TO_STOP_REFERENCE or MANDATORY_TO_ADDRESS (see [[processIdentifiers]]) |
 | departureTime	| | The intended departure time. If left out and no arrivalTime is set, the current time should be assumed. <ul><li> format: [ISO 8601](https://xml2rfc.tools.ietf.org/public/rfc/html/rfc3339.html#rfc.section.5.6). <li>Mandatory in case of MANDATORY_DEPARTURE_TIME, see [[processIdentifiers]]. </ul>|
 | arrivalTime | | The intended arrival time, at the to place if set otherwise the time the user intends to stop using the asset. <ul><li> format [ISO 8601](https://xml2rfc.tools.ietf.org/public/rfc/html/rfc3339.html#rfc.section.5.6). <li> Mandatory in case of MANDATORY_ARRIVAL_TIME, see [[processIdentifiers]]. <li>If both departure and arrival time are specified, the results should start at/after the departure time and end at/before the arrival time.</ul> |
-| nrOfTravelers | * | The number of people that intend to travel, including the customer. <ul><li>minimum: 1 <li>Mandatory in case of MANDATORY_NR_OF_TRAVELERS (see [[processIdentifiers]])</ul> |
+| nrOfTravelers | | The number of people that intend to travel, including the customer. Since 1.3.0 not mandatory (issue #389). When it is not provided, it should be assumed it is 1. <ul><li>minimum: 1 <li>Mandatory in case of MANDATORY_NR_OF_TRAVELERS (see [[processIdentifiers]])</ul> |
 | travelers | | Specification per [[Traveler]]. |
-| useAssets | | A list of assetIds, referring to /operator/available-assets. Used in case of map-oriented planning/booking | 
+| useAssets | | A list of assetIds, referring to /operator/available-assets or to external sources (GBFS, GTFS, NeTEx), .... Also used in case of map-oriented planning/booking | 
 | userGroups | | A list of user groups, that might be used to expose extra assets for members-only. Contains group identifiers that can be agreed on in a peer-2-peer setup. |
 | useAssetTypes	| | comparable with `useAssets`, but now referring to assetTypes from /operator/available-assets |
 
