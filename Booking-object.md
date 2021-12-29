@@ -4,12 +4,14 @@ The booking object is used in most modules: in the planning (where bookable obje
 
 | field | required | description | 
 | --- | --- | --- | 
-| id | when booking-intent=true | A unique identifier for the TO to know this booking by |
+| id | when booking-intent=true, in 1.3.0 as result of the offer endpoint | A unique identifier for the TO to know this booking by |
 | from | | [[Place]], could be slightly different than requested |
 | to | | [[Place]], could be slightly different than requested |
 | customer | | [[Customer object]], not filled in the planning phase. Use this part as little as possible (GDPR) |
 | state	| | The life-cycle state of the booking (from NEW to FINISHED), enum: [ NEW, PENDING, REJECTED, RELEASED, EXPIRED, CONDITIONAL_CONFIRMED, CONFIRMED, CANCELLED, STARTED, FINISHED ] |
-| legs | * | The [[Leg]]s of this booking. Mostly contains 1 leg, but for brokers/aggregators or TOs with transfers between assets (mostly public transit), it might contain multiple legs. For convenience reasons, the first leg should contain the same id as the booking-id. |
+| legs | < 1.3.0 | The [[Leg]]s of this booking. Mostly contains 1 leg, but for brokers/aggregators or TOs with transfers between assets (mostly public transit), it might contain multiple legs. For convenience reasons, the first leg should contain the same id as the booking-id.  In case this object is omitted, the first leg must be constructible using the mainAssetType, id, pricing, departureTime, and arrivalTime from the booking itself|
 | pricing | | The overall pricing of the complete booking. See [[Fare construction]] |
 | extraData | | Data for mutually agreed information (peer-2-peer solutions). Please create an issue in Github to inform the usage of extra information in this field, providing the ability to standardize this in a future release |
-
+| mainAssetType | when `legs` is omitted | the main asset type for this booking |
+| departureTime | when `legs` is omitted | the overall departure time for this booking |
+| arrivalTime | when `legs` is omitted | the overall arrival time for this booking |
