@@ -24,7 +24,7 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 > Information about the operator. Where does it operate, what are its opening hours. Most of these endpoints contain static data, except for the available-assets. [[more...|Operator information]]  
 
 ## Planning phase
-> The planning phase actually consists out of 1 endpoint, but has 2 modi: one for the routing (returns options, without registrating anything) and one for getting offers (creates offers that can be booked, with a generated id for the complete life cycle). Completely controlled by one query parameter: booking-intent. [[more...|Planning phase]]  
+> The planning phase actually consists out of 1 endpoint but has 2 modes: one for the routing (returns options, without registering anything) and one for getting offers (creates offers that can be booked, with a generated id for the complete life cycle). Completely controlled by one query parameter: booking-intent. In version 1.3 this is split into the endpoints 'inquiry' and 'offer'. [[more...|Planning phase]]  
 
 ## Booking phase
 > The booking is a transactional process. One of the offers of the planning phase is booked (using the generated id). After all the TOs have responded positively to the bookings, each TO has to be confirmed by a commit. [[more...|Booking phase]]  
@@ -34,19 +34,19 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 > Before a leg can be started, access data can be needed. In this event, the MP requests access information or just informs the TO that the leg is going to start. This can also be used to open lockers. [[more...|Trip execution phase - prepare]]  
 
 ### Start
-> Starting a booked 'leg' is dependant of the type of transport ('modality'). A taxi company will send start information indirectly to the end user, while opening a bike will be initiated by the end user. [[more...|Trip execution phase - start]]  
+> Starting a booked 'leg' is dependant on the type of transport ('modality'). A taxi company will send start information indirectly to the end user, while opening a bike will be initiated by the end-user. [[more...|Trip execution phase - start]]  
 
 ### En route
-> While using the asset, there are all kinds of events possible. E.g. the end user can pause the asset. [[more...|Trip execution phase - on route]]  
+> While using the asset, there are all kinds of events possible. E.g. the end-user can pause the asset. [[more...|Trip execution phase - on route]]  
 
 ### End
-> The leg ends, the asset has to be returned, closed etc. [[more...|Trip execution phase - end]]  
+> The leg ends, the asset has to be returned, closed, etc. [[more...|Trip execution phase - end]]  
 
 ## Support
-> During the trip execution, incidents or accidents may happen. To handle these kind of situations, the support module is added. [[more...|Support]]
+> During the trip execution, incidents or accidents may happen. To handle this kind of situation, the support module is added. [[more...|Support]]
 
 ## Payment
-> To get an overview of the payments, this module offers an endpoint, but also to report the non-fare based payments (like fines). [[more...|Payment]]
+> To get an overview of the payments, this module offers an endpoint, but also to report the non-fare-based payments (like fines). [[more...|Payment]]
 
 # Points of attention
 ## Per modality
