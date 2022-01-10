@@ -24,7 +24,7 @@ The actual workflow of the TOMP-API is simple. The scenario for a __planned trip
 
 If the end user __doesn't want to plan__ ("pick up and go"), the actual activity diagram stays the same, the only thing that changes is that the planning doesn't need to look for availability, but can directly request an asset with booking-intent, providing the asset it wants to use.  
 
-<img align="right" src="https://github.com/TOMP-WG/website/blob/master/wiki/images/planned%20trip.png">
+<img align="right" src="https://github.com/TOMP-WG/website/blob/master/wiki/images/planned%20trip%201.3.0.png">
 
 ## Operator information
 > Information about the operator. Where does it operate, what are its opening hours. Most of these endpoints contain static data, except for the available-assets. [[more...|Operator information]]  
