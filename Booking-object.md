@@ -13,5 +13,5 @@ The booking object is used in most modules: in the planning (where bookable obje
 | pricing | | The overall pricing of the complete booking. See [[Fare construction]] |
 | extraData | | Data for mutually agreed information (peer-2-peer solutions). Please create an issue in Github to inform the usage of extra information in this field, providing the ability to standardize this in a future release |
 | mainAssetType | when `legs` is omitted | the main asset type for this booking |
-| departureTime | when `legs` is omitted | the overall departure time for this booking |
-| arrivalTime | when `legs` is omitted | the overall arrival time for this booking |
+| departureTime | | the overall departure time for this booking. When `legs` is omitted, it should contain the departure time of the leg (if available) |
+| arrivalTime | | the overall arrival time for this booking. When `legs` is omitted, it should contain the arrival time of the leg (if available) |
