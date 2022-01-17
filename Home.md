@@ -1,7 +1,7 @@
 # Introduction
 Welcome to the TOMP-API WIKI pages. This page contains the information for implementing the TOMP-API. The [[Blueprint|Introduction]] describes in free format the idea of how the TOMP API was set up.  
   
-The latest released version is Dragonfly - 1.2.2. The OpenApi (former: swagger) file can be found [[here|https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/]].
+The latest released version is Dragonfly - 1.3.0. The OpenApi (former: swagger) file can be found [[here|https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/]].
 <table style="border-width:0px"><tr style="border-width:0px"><td style="border-width:0px;min-width:50%">
 <h2>General</h2>
 <ul>
