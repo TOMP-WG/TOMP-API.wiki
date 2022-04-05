@@ -27,11 +27,11 @@ _Bluetooth swipe_<br>
 Planning<br>
 * This scenario looks a lot like the 'Click and travel', only the operator information isn't needed for this one. After a bluetooth swipe all found bluetooth devices can be put in the planning-check, in the property 'useAssets'.
 * The TO can deliver all assets that are his (bluetooth id check). Of course only the assets that are available.
-The rest of the booking/trip execution is simular to the Click and travel
+The rest of the booking/trip execution is similar to the Click and travel
 
 _Bike in the future_<br>
 Planning<br>
-* You can book a bike like a normal asset, but it's very likely you'll have a lot of simular bikes. In that case you can offer assetTypes in the planning phase. 
+* You can book a bike like a normal asset, but it's very likely you'll have a lot of similar bikes. In that case you can offer assetTypes in the planning phase. 
 * In case a request comes in for multiple persons, you'll have to return every asset type for each person (with different ids), so the MP can book a specific assetType for each person.<br>
 
 Trip execution<br>
