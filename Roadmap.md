@@ -12,12 +12,12 @@ The TOMP WG consists out of 4 sub-work groups. Each workgroup has its own roadma
 2021 Q2: version 1.2, containing the first changes to cope with a MaaS ecosystem - personal information.  
        - Operator module extension, possibly with 'terms and conditions' and 'known cards/memberships'  
 
-2021 January: version 1.3, changes to cope with MaaS ecosystem - Interoperability with GTFS-GOFS,  
+2022 Q1: version 1.3, changes to cope with MaaS ecosystem - Interoperability with GTFS-GOFS,  
          verifying personal information using blockchain.
 
-2021 : version 1.4, discovery service, clearinghouse 
+2022 Q3: version 1.4, additional functionality, dependent on requests from the market
 
-somewhere in the future: version 2.0, milestone 'Elephant', MaaS ecosystem compliant.  
+2023: version 2.0, milestone 'Elephant', MaaS ecosystem compliant.  
 
 ```
 Each API version can also contain extra functionality, but until the release of 'Elephant' we try to avoid breaking changes and they will be backward compatible with the initial release of 'Dragonfly' (1.0).
