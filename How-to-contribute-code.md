@@ -22,12 +22,8 @@ Our branches are organised in a Git Flow structure, resulting in the following b
   - contains only working versions of the API
   - the API corresponds to one released with a version number
   - the latest commit contains the latest release of the API
-* `develop-minor` contains all the completed changes for the next _minor_ version of the API
-  - contains only working versions of the API (no work-in-progress commits)
-  - all changes compared to the latest master commit are non-breaking changes
-* `develop-major` contains all the completed changes for the next _major_ version of the API
-  - contains only working versions of the API
-  - generally contains all features and fixes in develop-minor, _and_ any breaking changes
+* `develop-minor` contains all the completed changes for the next _minor_ version of the API. Please don't use this branch, but use the upcoming 'minor': e.g. when the upcoming version is 1.4.0 (1.3.0 is released), create changes on top of 1.3.0.
+* `develop-major` contains all the completed changes for the next _major_ version of the API. Please don't use this branch, but use the upcoming 'major': e.g. when the current version is 1.3.0, use 2.0.0. Use this only when your proposal is a breaking one.
 * zero or one `release-<x>.<y>` with a feature-frozen version from `develop` waiting to merge into `master`
   - branches off of one of the `develop` branches
   - only contains bug fix commits
@@ -41,7 +37,6 @@ Our branches are organised in a Git Flow structure, resulting in the following b
   - branches off of one of the commits in `master` (the version for which the hotfix is intended)
   - contains only bug fixes
   - is merged into `master` and the `develop` branches _if_ it is a hotfix for the latest release, otherwise it might just live on its own branch as a patch version of a maintained release
-
 
 ## Workflows
 
@@ -63,7 +58,7 @@ Repeat 5 and 6 until the feature is complete
 10. Await reviews by (other) regular contributors and make any requested changes
 
 ### Other changes
-In general, leave these to the the regular contributors who understand the branching strategy well. Tell us in your issue if you think a bug fix should be in a hotfix branch so it can be in a patch release. Minor and major release branches are created after the working group decides to.
+In general, leave these to the regular contributors who understand the branching strategy well. Tell us in your issue if you think a bug fix should be in a hotfix branch so it can be in a patch release. Minor and major release branches are created after the working group decides to.
 
 ### Q&A <br>
 **Q**: How do I synchronise a forked repository with the master?<br>
@@ -77,4 +72,4 @@ fatal: Could not read from remote repository.
 
 Please make sure you have the correct access rights
 and the repository exists.</pre>
-you can check if the original master (or feature branche) is the _upstream_ repository. You can add it using <pre>git remote add upstream https://github.com/TOMP-WG/TOMP-API.git</pre>
+you can check if the original master (or feature branch) is the _upstream_ repository. You can add it using <pre>git remote add upstream https://github.com/TOMP-WG/TOMP-API.git</pre>
