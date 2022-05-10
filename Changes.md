@@ -1,6 +1,6 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Changes]]
 
-RC 1.3.0 - Dragonfly
+### 1.3.0 - Dragonfly
 We tried to keep the API backward compatible and succeeded. Major extensions are for:
 - alignment with GOFS (402, 399, 398, 395, 396)
 - added ancillaries (357)
