@@ -5,7 +5,7 @@ The following table shows the status of the TOMP-API implementation of various T
 |  Amber 	|   :green_square:|   :green_square: 	|    :green_square:	|    :green_square:	|    	|    	|   0.4 and 1.1	|
 |  BAQME 	|   :yellow_square:|   :yellow_square: 	|    :yellow_square:	|    :yellow_square:	|    :yellow_square:	|    :yellow_square:	|   	|
 |  Bondi	|    :yellow_square:	|    :yellow_square:	|    :yellow_square:	|    :yellow_square:	|   :yellow_square: 	|    :yellow_square:	|    	|
-|  Cykl 	|   :green_square:	|  :green_square:	|   :green_square:	|  :green_square:	|   	|   :green_square:	|    1.2	|
+|  Cykl 	|   :green_square:	|  :green_square:	|   :green_square:	|  :green_square:	|   :green_square:	|   :yellow_square:	|    1.2	|
 |  Deelfiets Nederland 	|   :green_square:	|   :green_square:	|   :green_square:	|   :green_square:	|   :green_square:	|   	|   1.0	|
 |  Donkey Republic 	|   :green_square:	|   :green_square:	|   :green_square:	|   :green_square:	|   :green_square:	|   	|   1.2	|
 |  DVG personenvervoer 	|   :green_square:	|   :green_square:	|   :green_square:	|   	|   :green_square:	|   	|   1.2 and 1.3	|
