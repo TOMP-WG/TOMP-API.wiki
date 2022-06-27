@@ -12,3 +12,29 @@ _[{ "amount": 1.50, "currency-code": "USD", "tax-rate": 2.0, "type": "FIXED" },_
 _{ "amount": 0.50, "currency-code": "USD", "tax-rate": 6.0, "type": "FLEX", "unit-type": "HOUR", "units": 0.5 }]_<br><br>
 
 All these possibilities are possible in the fare construction. There is no other way of getting the total amount of fare than by processing all fare parts to avoid inconsistency.
+
+## Scales
+
+The scale construct uses has 2 properties `scaleFrom` and `scaleTo`. The `scaleFrom` is inclusive, the `scaleTo` is inclusive as well. 
+
+```json
+"fare": {
+              "class": "FARE",
+              "parts": [
+                {
+                  "amount": 0.01,
+                  "currencyCode": "EUR",
+                  "vatRate": 21,
+                  "vatCountryCode": "NL",
+                  "type": "FLEX",
+                  "unitType": "MINUTE",
+                  "units": 1,
+                  "scaleFrom": 0,
+                  "scaleTo": 59,
+                  "scaleType": "MINUTE",
+                  "class": "FARE"
+                }
+              ]
+            }
+```
+This means we'll have to pay EUR 0.01 (incl. VAT) per minute, for the first 60 minutes of the ride. Another part should describe the other minutes, so it should start with 60.
