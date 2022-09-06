@@ -12,7 +12,8 @@ _A_: There are several specific items in the TOMP API for taxi operators. I'll l
 
 <br>Trip execution
 * You'll have to send an event to the MP when the taxi starts riding to the pickup address, using the /executions/{id}/event with "event": "PREPARE". This can be used to communicate to the end-user. 
-* You'll have to send ETA's using the /bookings/{id}/notifications { "type": "ETA", "comment": "We'll arrive at 12:23 PM", "minutes": 3 }. You should also send this notification when you've arrived at the pickup location with type: ETA and comment: "Arrived" and minutes is zero. 
+* You'll have to send ETA's using the /bookings/{id}/notifications { "type": "ETA", "comment": "We'll arrive at 12:23 PM", "minutes": 3 }. 
+* You should also send this notification when you've arrived at the pickup location with type: ETA and comment: "Arrived" and minutes is zero. Alternative (proposal 1.4.0): 'ARRIVED' is a new notification type and (proposal 2.0.0) 'READY_TO_USE' is a new leg status.
 * When the actual ride is starting for the passenger(s), the leg has to start /executions/{id}/event {"event": "SET_IN_USE", "time": 3423423423, "asset": { ... , "place": { "coordinate": { "lng": ..., "lat": ... } } } }
 * When a user isn't at the pickup point, a /bookings/{id}/notification should be sent, using the type 'USER_NO_SHOW'.
 * Whenever the leg ends, send again a simular message:  /executions/{id}/event {"event": "FINISH", ..., "asset": { ... , "place": { "coordinate": { "lng": ..., "lat": ... } } } }
