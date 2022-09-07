@@ -58,7 +58,7 @@ In the process of booking 2 scenarios are distinguished: 'NORMAL' and 'POSTPONED
 * These are generic identifiers:
   * ATOMIC_BOOKING_UNLOCKING: the booking, commit & unlock (from the trip execution module) should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario.
   * ATOMIC_BOOKING_SET_IN_USE: the booking, commit & /legs/events/ set-in-use should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario. 
-  * AUTO_COMMIT: the booking will result in a committed booking, not expecting any /legs/{id}/events - COMMIT message. This implies that -when canceling a chain of legs- this leg requires to CANCEL the leg.  
+  * AUTO_COMMIT: the booking will result in a committed booking, not expecting any /bookings/{id}/events - COMMIT message. This implies that -when canceling a chain of legs- this leg requires to CANCEL the leg.  
 
 These identifiers can be used in combination (therefore there is an array of processIdentifiers in the API):
 ```
