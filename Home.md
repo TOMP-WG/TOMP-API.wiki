@@ -1,7 +1,7 @@
 # Introduction
 Welcome to the TOMP-API WIKI pages. This page contains the information for implementing the TOMP-API. The [[Blueprint|Introduction]] describes in free format the idea of how the TOMP API was set up.  
   
-The latest released version is Dragonfly - 1.3.0. The OpenApi (former: swagger) file can be found [[here|https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/]].
+The latest released version is Dragonfly - 1.3.0. The OpenApi (former: swagger) file can be found [[here|https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api/]]. Upcoming release will be 1.4.0 (December 2022)
 <table style="border-width:0px"><tr style="border-width:0px"><td style="border-width:0px;min-width:50%">
 <h2>General</h2>
 <ul>
@@ -24,7 +24,7 @@ The actual workflow of the TOMP-API is simple. The scenario for a __planned trip
 
 If the end user __doesn't want to plan__ ("pick up and go"), the actual activity diagram stays the same, the only thing that changes is that the planning doesn't need to look for availability, but can directly request an offer for an asset, providing the asset it wants to use. This approach is also supported in (version 1.4.0 and above) the 'one-stop-booking' (a.k.a. simplified booking process).
 
-<img align="right" src="https://github.com/TOMP-WG/website/blob/master/wiki/images/planned%20trip%201.3.0.png">
+<img align="right" src="https://github.com/TOMP-WG/website/blob/master/wiki/images/planned%20trip%201.4.0.png">
 
 ## Operator information
 > Information about the operator. Where does it operate, what are its opening hours. Most of these endpoints contain static data, except for the available-assets. [[more...|Operator information]]  
