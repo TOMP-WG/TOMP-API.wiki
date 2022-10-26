@@ -30,10 +30,17 @@ If the end user __doesn't want to plan__ ("pick up and go"), the actual activity
 > Information about the operator. Where does it operate, what are its opening hours. Most of these endpoints contain static data, except for the available-assets. [[more...|Operator information]]  
 
 ## Planning phase
-> The planning phase actually consists out of 1 endpoint but has 2 modes: one for the routing (returns options, without registering anything) and one for getting offers (creates offers that can be booked, with a generated id for the complete life cycle). Completely controlled by one query parameter: booking-intent. In version 1.3 this is split into the endpoints 'inquiry' and 'offer'. [[more...|Planning phase]]  
+> The planning phase actually consists out of 1 endpoint but has 2 modes: one for the routing (returns options, without registering anything) and one for getting offers (creates offers that can be booked, with a generated id for the complete life cycle). Completely controlled by one query parameter: booking-intent. 
+* In version 1.3 this is split into the endpoints 'inquiry' and 'offer'. 
+* In version 1.4 the planning phase can be skipped when all booking information is already provided in 'static' information (using Operator Information Module or external data source, like GBFS, NeTEx or alike)
+[[more...|Planning phase]] 
 
 ## Booking phase
-> The booking is a transactional process. One of the offers of the planning phase is booked (using the generated id). After all the TOs have responded positively to the bookings, each TO has to be confirmed by a commit. [[more...|Booking phase]]  
+> The booking is a transactional process. The booking scenarios are:
+* up to version 1.3: one of the offers of the planning phase is booked (using the generated id). 
+* after 1.3.0: the 'one-stop-booking' endpoint can be used as well, if offers are not needed (e.g. 'I want bike no. 18').
+
+After all the TOs have responded positively to the bookings, each TO has to be confirmed by a commit. (Even this can be bypassed using the [[process identifiers|ProcessIdentifiers]]). [[more...|Booking phase]]  
 
 ## Trip execution phase 
 ### Prepare
