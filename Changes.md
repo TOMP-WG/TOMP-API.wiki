@@ -1,4 +1,39 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Changes]]
+### 1.4.0 - Dragonfly (release date: 2022/12/01)
+Major extensions:
+- The one-stop booking process for public transport and map-oriented assets (#462)
+- Added context to a booking, allowing reduction (#422)
+- Better support taxi process (#421, 420, 422, 449)
+- Better support scooters/bikes in the support module (#436, 380, 452, 351)
+- Integration with other standards (#440)
+
+**Feature requests**
+- #357 Helmet specification (Bikes)
+- #451 Region ID in asset object (Bikes, scooters, shared cars)
+- #450 Notifications on leg level (All)
+- #421 Call service (Taxi)
+- #439 Missing error codes (all)
+- #436 Upload images to support module (bikes, scooters)
+- #438 Add ‘Ferry’ to vehicle types (Ferry)
+- #380 Add ‘User out of limits’ (bikes, scooters)
+- #420 Arrival guarantee (taxi)
+- #422 Flight number (=add context, all)
+- #426 make overriddenProperties not required (all)
+- #346 Add ‘extraInfo’ to planningRequest (all)
+- #351 become compliant with GBFS 2.1 (bikes, scooters)
+- #441 Show additional user information at booking or starting (all)
+- #452 Indicate which off-boarding evidence is required (bikes, scooters, shared-cars)
+- #459 Add memo to booking / legs (all)
+- #440 Specify how to use other standards
+- #461 Add VAT Identification number to journal-entry (all)
+- #462 Add one-stop-booking (public transport, bikes, scooters)
+
+**Change requests**
+- #448 Add IDEAL as payment method (all)
+
+**Bugs**
+- #429 Documentation error code x203 is used twice
+- #460 Invalid reference to older version
 
 ### 1.3.0 - Dragonfly
 We tried to keep the API backward compatible and succeeded. Major extensions are for:
