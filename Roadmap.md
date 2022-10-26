@@ -19,7 +19,7 @@ The TOMP WG consists out of 4 sub-work groups. Each workgroup has its own roadma
         - simplifying the booking process (alternative booking process)
         - integration with other standards
 
-2023 (planned): version 2.0, milestone 'Elephant', MaaS ecosystem compliant.  
+2023 (planned): version 2.0, milestone 'Elephant'. Embedding into (pan)-European MaaS ecosystems.
 
 ```
 Each API version can also contain extra functionality, but until the release of 'Elephant' we try to avoid breaking changes and they will be backward compatible with the initial release of 'Dragonfly' (1.0).
