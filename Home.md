@@ -16,7 +16,8 @@ The latest released version is Dragonfly - 1.3.0. The OpenApi (former: swagger) 
 <ul><li> [[Contribution]]
 <li> [[Participants|https://tomp-wg.org/?page_id=186]] ([[short descriptions per organisation|Participants]])
 <li> [[Reference implementation|https://github.com/TOMP-WG/TOMP-REF]] - an example Github project with implementations
-<li> [[Example implemantation|https://tomp.dat.nl]] - the running environment, just to experiment with a web client as MP. Due to Log4J issues temporary out of order. </ul>
+<li> [[Example implemantation|https://tomp.dat.nl]] - the running environment, just to experiment with a web client as MP. Due to Log4J issues temporary out of order. 
+<li> [[Quickstart Operator Information]] - A docker based quick start, the Operator Information can be implemented by only supplying some JSON files.</ul>
 </td></tr></table>
 
 # Workflow
