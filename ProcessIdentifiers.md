@@ -63,7 +63,7 @@ In the process of booking 2 scenarios are distinguished: 'NORMAL' and 'POSTPONED
 These identifiers can be used in combination (therefore there is an array of processIdentifiers in the API):
 ```
 { ...,
-  "processIdentifiers": { "booking": ["DEFAULT", "ACCESS_CODE_BY_TO", "ACCESS_CODE_PDF", "ACCESS_CODE_IN_COMMIT_EVENT"], ... },
+  "processIdentifiers": { "booking": ["NORMAL", "ACCESS_CODE_BY_TO", "ACCESS_CODE_PDF", "ACCESS_CODE_IN_COMMIT_EVENT"], ... },
 ...
 }
 ```
