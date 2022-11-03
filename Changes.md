@@ -3,7 +3,7 @@
 Major extensions:
 - The one-stop booking process for public transport and map-oriented assets (#462)
 - Added context to a booking, allowing reduction (#422)
-- Better support taxi process (#421, 420, 422, 449)
+- Better support taxi process (#421, 420, 422)
 - Better support scooters/bikes in the support module (#436, 380, 452, 351)
 - Integration with other standards (#440)
 
