@@ -2,7 +2,7 @@
 
 The TOMP WG consists out of 4 sub-work groups. Each workgroup has its own roadmap, but these consist mostly out of internal milestones. For the API itself these are the milestones we want to reach for:
 
-![TOMP-API roadmap 05/21](https://github.com/TOMP-WG/website/blob/master/wiki/images/tomp-roadmap.png?raw=true)
+![TOMP-API roadmap 05/21](https://github.com/TOMP-WG/website/blob/master/wiki/images/Roadmap-202211.png?raw=true)
 
 ```
 2020 Q3: version 1.0 - released. Milestone 'Dragonfly'. First implementations have been done.  
