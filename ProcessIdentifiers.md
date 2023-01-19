@@ -20,7 +20,7 @@ In the planning we see a few options:
 * SPECIFIC_LOCATION_BASED: the planning is made, like asset-based, but with extra info about the location, e.g. like station id from the Operator Information module.
 * ATOMIC_PLANNING_AND_BOOKING: the final planning (booking-intent=true) and booking should be done without user intervention. This is typically used to allow a user to select an asset and directly book it. Like, Pick and Go.
 
-* USE_ESTIMATED_DISTANCE: Use estimated distance to create an offer, instead of using the 'from' and 'to' fields, this TO needs a 'from' and 'estimatedDistance' [proposal version 1.3]
+* USE_ESTIMATED_DISTANCE: Use estimated distance to create an offer, instead of using the 'from' and 'to' fields, this TO needs a 'from' and 'estimatedDistance' [version 1.3]
 
 * Mandatory labels:
    * MANDATORY_TRAVELER_AGE: there must be at least one traveler in the request, containing an age.
@@ -37,9 +37,10 @@ In the planning we see a few options:
 
 # Booking
 The booking process itself can be described using these process identifiers:
-* POSTPONED_COMMIT: the booking is created, but has no full commitment. The status of the booking (directly after creation) is 'CONDITIONAL_CONFIRMED'. The TO has to confirm using the POST /bookings/{id}/events - COMMIT or to deny it, using the POST /bookings/{id}/events - DENY. This is applicable when the TO has to arrange required resources to fullfil the trip.  
-* ONE_STOP: a booking can be made directly, without requesting offers. This requires external information (from GBFS, GTFS, NeTEx and so on); identifiers found in these sources can be applied in the booking process.
-* NORMAL: the default booking process is supported. Request offers, booking one of them and finally committing it.  
+* POSTPONED_COMMIT: the booking is created, but has no full commitment. The status of the booking (directly after creation) is 'CONDITIONAL_CONFIRMED'. The TO has to confirm using the POST /bookings/{id}/events - COMMIT or to deny it, using the POST /bookings/{id}/events - DENY. This is applicable when the TO has to arrange required resources to fullfil the trip. [version 2.0]  
+* ONE_STOP: a booking can be made directly, without requesting offers. This requires external information (from GBFS, GTFS, NeTEx and so on); identifiers found in these sources can be applied in the booking process. [version 2.0]
+* NORMAL: the default booking process is supported. Request offers, booking one of them and finally committing it. [version 2.0]  
+  
 When all of these process identifiers are not in the `booking` process identifiers, the `NORMAL` should be considered.
 
 These can be combined with other booking process identifiers (see also [[Access Methods]]):<br>
@@ -98,6 +99,9 @@ Support is straight forward and doesn't need any process identifiers (yet).
 # Payment
 Deposit and refunding issues must be communicated in the conditions, because it can depend on who (MP) booked the leg. The only identifier we added is 
 * CORRECTION_BY_EXTRA_COSTS: the estimated costs in the booking can directly be committed, the difference between the actual costs (calculated after the trip execution) will be communicated to the MP with a POST /payments/{id}/claim-extra-costs.
+* DEPOSIT: the TO requires a deposit before the trip can be executed. The process how to get it, is externally handled (NON-TOMP) [version 2.0]
+* PAY_WHEN_FINISHED: the TO requires a direct payment after the trip is finished [version 2.0]
+* UPFRONT_PAYMENT: the TO requires the payment before the trip starts. [version 2.0]
 
 # General
 General is straight forward and doesn't need any process identifiers (yet).
