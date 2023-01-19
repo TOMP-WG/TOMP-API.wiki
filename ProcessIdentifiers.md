@@ -36,7 +36,13 @@ In the planning we see a few options:
    * MANDATORY_TO_ADDRESS
 
 # Booking
-In the process of booking 2 scenarios are distinguished: 'NORMAL' and 'POSTPONED_COMMIT'. Both can be combined with these process identifiers (see also [[Access Methods]]):<br>
+The booking process itself can be described using these process identifiers:
+* POSTPONED_COMMIT: the booking is created, but has no full commitment. The status of the booking (directly after creation) is 'CONDITIONAL_CONFIRMED'. The TO has to confirm using the POST /bookings/{id}/events - COMMIT or to deny it, using the POST /bookings/{id}/events - DENY. This is applicable when the TO has to arrange required resources to fullfil the trip.  
+* ONE_STOP: a booking can be made directly, without requesting offers. This requires external information (from GBFS, GTFS, NeTEx and so on); identifiers found in these sources can be applied in the booking process.
+* NORMAL: the default booking process is supported. Request offers, booking one of them and finally committing it.  
+When all of these process identifiers are not in the `booking` process identifiers, the `NORMAL` should be considered.
+
+These can be combined with other booking process identifiers (see also [[Access Methods]]):<br>
 * These identifiers tell you about what is the access code:<br>
   * ACCESS_CODE_QR: a QR code is provided to use during the execution in "token"
   * ACCESS_CODE_PDF: a PDF is provided to use during the execution in "token"
