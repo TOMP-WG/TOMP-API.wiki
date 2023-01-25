@@ -3,7 +3,12 @@
 These identifiers describe the possible process flows per module (some are module transcending) or is adding more detailed information that will be needed to make TO and MP operate with each other. Each identifier is described here briefly and more information is needed, you can navigate from there to a precise description, optionally with a sequence diagram. (In progress)
 
 # Operator Information
-The operator information module doesn't have a real process flow. Therefore we only provide process identifier DEFAULT.
+The availability endpoint has some parameters, that can be conditional required. Therefore these process identifiers have been introduced:
+* AVAILABILITY_REGION_MANDATORY: the parameter regionId is required when calling the availability endpoint
+* AVAILABILITY_STATION_MANDATORY: the parameter stationId is required when calling the availability endpoint
+* AVAILABILITY_ASSET_TYPE_MANDATORY: the parameter assetTypeId is required when calling the availability endpoint
+* AVAILABILITY_ON_SPOT: the parameters lon, lat & radius are required when calling the availability endpoint  
+When combining these labels, only ONE of them is required. For example, when you specified that the region is mandatory and the ON_SPOT is applicable as well, it doesn't mean you have to provide regionId and the lon, lat and radius. You only have to comply with one of these requirements.
 
 # Planning
 The described process identifiers below actually don't describe a process flow, but the requested usage of the endpoint /plannings/.
