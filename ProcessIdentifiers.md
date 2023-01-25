@@ -110,4 +110,5 @@ Deposit and refunding issues must be communicated in the conditions, because it 
 * UPFRONT_PAYMENT: the TO requires the payment before the trip starts. [version 2.0]
 
 # General
-General is straight forward and doesn't need any process identifiers (yet).
+General has - for now - one process identifier, but it is an important one, since it impacts all endpoints.
+* TO_OPERATOR_REQUIRED: in ALL the requests, the header 'addressed-to' field is mandatory (if this header field is specified). This is applicable when the TO is 'behind walls', like in a platform or in a broker/routing structure.
