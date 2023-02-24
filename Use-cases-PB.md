@@ -9,7 +9,7 @@ The end-user has found a specific asset on the street (like a free parking spot,
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Endpoint| `POST /bookings/one-stop`||
+|Endpoint| `POST /bookings/one-stop`| result.status = CONFIRMED (in case of AUTO_COMMIT) or PENDING (otherwise) |
 |Process identifier| booking.ONE_STOP ||
 |Process identifier| booking.AUTO_COMMIT | don't use this one in case you want to provide a 2-phase booking, see [PB3](#pb3) |
 
@@ -21,7 +21,7 @@ As a TO, you want to be able to serve multiple options for a trip request. Like 
 | Type | object | remarks |
 |---|---|---|
 |Endpoint| `POST /planning/offers`| provides the bookable options |
-|Endpoint| `POST /bookings`| book one of the options |
+|Endpoint| `POST /bookings`| book one of the options,  result.status = CONFIRMED (in case of AUTO_COMMIT) or PENDING (otherwise)  |
 |Process identifier| booking.NORMAL ||
 |Process identifier| booking.AUTO_COMMIT | don't use this one in case you want to provide a 2-phase booking, see [PB3](#pb3) |
 
