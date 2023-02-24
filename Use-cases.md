@@ -21,7 +21,7 @@ We will address each module, and in each module, we will enlist the known use ca
 |--|------|-----------------|-------------|
 |[PB1](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)|TO|enable external parties to book a specific asset|provide the asset|
 |[PB2](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb2)|TO|give multiple trip offers for a single 'leg'|serve the traveler|
-|[PB3](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb3)|TO|facilitate 2-phase booking|let the user (or reseller/MP) combine other legs into a chained trip|
+|[PB3](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb3)|TO|facilitate 2-phase booking (default, preferred)|let the user (or reseller/MP) combine other legs into a chained trip|
 |[PB4](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb4)|TO|allow cancelling a booking|release a claimed asset (and optionally refund something)|
 |[PB5](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb5)|TO|provide a digital ticket, together with the committed booking|provide proof (for inspection or entrance/exit) of travel rights|
 |[PB6](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb6)|MP|be able to communicate that the traveler is less abled|request a smooth ride, with assistance if needed|
