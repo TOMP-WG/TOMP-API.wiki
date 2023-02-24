@@ -55,7 +55,11 @@ We will address each module, and in each module, we will enlist the known use ca
 |[T7](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t7)|MP|inform the TO the traveler is delayed|take the delay into account|
 |[T8](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t8)|MP|inform the TO the traveler wants to use the asset a bit longer|take this into account (planning?)|
 |[T9](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t9)|TO|inform the MP that a specific asset has been assigned to the trip|give the MP the ability to control it|
-
+|[T10](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t10)|TO|inform the MP the progress of the trip|to show it on the end users map|
+|[T11](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t11)|TO|ask confirmation of the MP to switch to another asset|alter the leg (financial consequences)|
+|[T12](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t12)|TO|add ancillaries to a leg (like a helmet)|to add them to the bill|
+|[T13](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t13)|TO|remove ancillaries to a leg|make it possible to change ancillaries (exchanging helmets)|
+|[T14](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t14)|MP|indicate that the leg is near to ending|execute end-of-ride actions, like opening a fence|
 
 # Payment
 |ID| As a | I would like to | In order to |
