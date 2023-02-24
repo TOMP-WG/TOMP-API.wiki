@@ -52,6 +52,10 @@ We will address each module, and in each module, we will enlist the known use ca
 |[T4](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t4)|MP|close an asset with ending the leg|let the user end the leg|
 |[T5](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t5)|MP|directly open an asset directly after booking|reduce actions|
 |[T6](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t6)|TO|indicate the taxi is heading towards the pick up location|inform the user to prepare|
+|[T7](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t7)|MP|inform the TO the traveler is delayed|take the delay into account|
+|[T8](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t8)|MP|inform the TO the traveler wants to use the asset a bit longer|take this into account (planning?)|
+|[T9](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t9)|TO|inform the MP that a specific asset has been assigned to the trip|give the MP the ability to control it|
+
 
 # Payment
 |ID| As a | I would like to | In order to |
