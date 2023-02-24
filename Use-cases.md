@@ -1,5 +1,9 @@
 In this page, we will describe use cases and how they **MUST** be implemented, to avoid creating new dialects.
 
+_[Note: Obviously we should try to eliminate the creation of of TOMP (semantic) dialects as much as possible. At the same time we should carefully verify if by standardizing certain scenarios with mandatory flow implementations, we do not exclude too many parties who's business models for some reason do not seem to fit the standard semantics. In a recent WT2 discussion we considered several options:_
+_- treating the standardization strictness different for anonymous vs peer-to-peer connections_
+_- allow for operator side versioning of customized semantics]_
+
 We will address each module, and in each module, we will enlist the known use cases. Each use case will have a detailed explanation of what to implement.
 
 # Modules
