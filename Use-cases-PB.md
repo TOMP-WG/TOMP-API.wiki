@@ -33,3 +33,210 @@ An MP or reseller often combines multiple legs together to establish one trip. E
 | Type | object | remarks |
 |---|---|---|
 |Endpoint| `POST /bookings/{id}/events` | operation: COMMIT |
+
+## PB4 
+### Description
+As a TO I would like to allow canceling a booking in order to release a claimed asset (and optionally refund something).
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /bookings/{id}/events` | operation: CANCEL |
+
+## PB5 
+### Description
+As a TO I would like to provide a digital ticket, together with the committed booking in order to provide proof (for inspection or entrance/exit) of travel rights. 
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /bookings/{id}/events` | operation: COMMIT, provide the digital ticket in legs[0].ticket |
+
+## PB6 
+### Description
+As an MP I would like to be able to communicate that the traveler is less abled in order to request a smooth ride, with assistance if needed.
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /planning/offers` | In the request, the traveler's aspects can be specified, in the `requirements.abilities` (referring to the CROW traveler's dictionary). |
+
+## PB7 
+### Description
+As an MP I would like to indicate that the traveler brings along personal item(s), like a bike in order to facilitate that the items are transported as well.
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /planning/offers` | In the request, the traveler's aspects can be specified, in the `requirements.bringalong` (referring to the CROW traveler's dictionary). |
+
+## PB8 
+### Description
+As an MP I would like get a price indication for a personalized leg in order to inform the customer how much it will take to get there.
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /planning/inquiry` | This endpoint can be called without any consequences to the caller. It must mainly be fast, what might be more important than 100% accurate. |
+
+## PB9 
+### Description
+As a TO I would like to react on a booking, although I'm not completely convinced I can guarantee it (the so-called postponed commit scenario) in order to get some time to arrange everything needed to deliver the service.
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /planning/offer` | returns options |
+|Endpoint| `POST /bookings/` | result: the status of the booked option is 'CONDITIONAL_CONFIRMED' |
+|Process identifier| booking.POSTPONED_COMMIT | to indicate this process flow |
+
+## PB10 
+### Description
+As a TO I would like to confirm that the booking is confirmed in order to make the customer happy (related to PB9)
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /bookings/{id}/events` | operation: COMMIT, `SENT BY THE TO TO THE MP!`, the status of the booking will be 'CONFIRMED' |
+|Process identifier| booking.POSTPONED_COMMIT | to indicate this process flow |
+
+## PB11 
+### Description
+As a TO I would like to tell that the booking is NOT confirmed in order to give the MP/reseller time to arrange something else (related to PB9)
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /bookings/{id}/events` | operation: DENY, `SENT BY THE TO TO THE MP!`, the status of the booking will be 'RELEASED' |
+|Process identifier| booking.POSTPONED_COMMIT | to indicate this process flow |
+
+## PB12 
+### Description
+As a TO I would like to inform that you can book my assets in the future in order to use my services in the right way.
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Process identifier| planning.PLANNING_BASED | 'departureTime' can be 'now', it doesn't require to be in the far future. |
+
+## PB13 
+### Description
+As a TO I would like to inform that you can find my assets on a map for direct usage (free-floating) in order to use my services in the right way.
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Process identifier| planning.ASSET_BASED | |
+
+## PB14 
+### Description
+As a TO I would like to inform you that you can find my assets in specific locations (stations, hubs) in order to use my services in the right way.
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Process identifier| planning.LOCATION_BASED | |
+
+## PB15 
+### Description
+As a TO I would like instruct that you have to supply an estimated distance you want to travel in order to serve assets with enough fuel, battery power.
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Process identifier| planning.USE_ESTIMATED_DISTANCE | |
+
+## PB16 
+### Description
+As a TO I would like to inform you how you can discover the asset's identifying name/id in order to use it directly in the booking process.
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Process identifier| planning.BLUETOOTH_SCAN | using a Bluetooth scan, you can find nearby assets and their IDs. Supply these in the field 'use_assets'.  |
+|Process identifier| planning.QR_SCAN | The ID of the asset can be found in a QR code on the asset. Supply the QR code content in the field 'use_assets'.|
+|Process identifier| planning.NFC_SCAN | The ID of the asset can be found using NFC. Supply the NFC content in the field 'use_assets'.|
+|Process identifier| planning.BARCODE_SCAN | The ID of the asset can be found in the barcode on the asset. Supply the barcode content in the field 'use_assets'.|
+|Process identifier| planning.MANUAL_ENTRY | The ID of the asset can be found somewhere on the asset, to be entered manually in the app. Supply the entered code in the field 'use_assets'.|
+|Process identifier| planning.EXACT_ID | The ID of the asset can be found in the data that is supplied for the map (/available-assets). Supply the ID in the field 'use_assets'.|
+
+## PB17 
+### Description
+As a TO I would like to get information about the previous leg in order to pick you up at the right location OR give discounts. In case you want to use it for discounts, you still have an agreement between the two organizations about the format.
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /planning/one-stop` | in the request there is `previousLegInfo`. |
+|Endpoint| `POST /planning/offers` | in the request there is `previousLegInfo`. |
+
+## PB18 
+### Description
+As a TO I would like to request neglectable time between the offer I serve and the booking request (no user interaction in between) in order to integrate with my existing back end.
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Process identifier| planning.ATOMIC_PLANNING_AND_BOOKING | |
+
+## PB19 
+### Description
+As a TO | request the age or other personal aspects | give legal ground to the booking
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /bookings/{id}/events` | operation: COMMIT |
+
+## PB20 
+### Description
+As a TO | request specific location information (like station or stop references, exact street address, ..) | avoid problems at the pick up or drop off locations
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /bookings/{id}/events` | operation: COMMIT |
+
+## PB21 
+### Description
+As a TO | request an arrival time, the departure time is less relevant | get the traveler on time on the destination
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /bookings/{id}/events` | operation: COMMIT |
+
+## PB22 
+### Description
+As a TO | request a first departure time | be able to create schedules
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /bookings/{id}/events` | operation: COMMIT |
+
+## PB23 
+### Description
+As a TO | request a time window where the complete trip has to be completed in | be able to create schedules
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /bookings/{id}/events` | operation: COMMIT |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
