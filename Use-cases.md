@@ -64,6 +64,7 @@ We will address each module, and in each module, we will enlist the known use ca
 |[T12](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t12)|TO|add ancillaries to a leg (like a helmet)|to add them to the bill|
 |[T13](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t13)|TO|remove ancillaries to a leg|make it possible to change ancillaries (exchanging helmets)|
 |[T14](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t14)|MP|indicate that the leg is near to ending|execute end-of-ride actions, like opening a fence|
+|[T15](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t15)|MP|fetch a digital ticket at inspection time|
 
 # Payment
 |ID| As a | I would like to | In order to |
