@@ -13,6 +13,9 @@ The end-user has found a specific asset on the street (like a free parking spot,
 |Process identifier| booking.ONE_STOP ||
 |Process identifier| booking.AUTO_COMMIT | don't use this one in case you want to provide a 2-phase booking, see [PB3](#pb3) |
 
+**Applies to**
+Mostly public transport & free-floating/zone-floating shared mobility providers (e.g. bikes, scooters, cars). But also parking operators. Actually, everything I can book 'here-and-now'.
+
 ## PB2
 ### Description
 As a TO, you want to be able to serve multiple options for a trip request. Like (PT case) serving a first-class or second-class ticket (or even day, week, or month tickets), (shared-car case) different types of cars, with or without insurance, etc.
@@ -25,6 +28,9 @@ As a TO, you want to be able to serve multiple options for a trip request. Like 
 |Process identifier| booking.NORMAL ||
 |Process identifier| booking.AUTO_COMMIT | don't use this one in case you want to provide a 2-phase booking, see [PB3](#pb3) |
 
+**Applies to**
+All
+
 ## PB3
 ### Description
 An MP or reseller often combines multiple legs together to establish one trip. Each part (legs) must be found and booked separately. In case one of the suppliers of the legs offers something, but during the booking process the offer is retracted, it cannot be confirmed. In that case, it might also be needed to roll back the other bookings. Therefore the default TOMP process provides a 2-phase booking. When you're not complying with it (and use 'AUTO_COMMIT'), the MP needs to CANCEL the booking, with possible financial consequences.
@@ -33,6 +39,9 @@ An MP or reseller often combines multiple legs together to establish one trip. E
 | Type | object | remarks |
 |---|---|---|
 |Endpoint| `POST /bookings/{id}/events` | operation: COMMIT |
+
+**Applies to**
+All TOs that want to integrate into MaaS, whilst keeping fines when cancelling a leg.
 
 ## PB4 
 ### Description
@@ -43,6 +52,9 @@ As a TO I would like to allow canceling a booking in order to release a claimed 
 |---|---|---|
 |Endpoint| `POST /bookings/{id}/events` | operation: CANCEL |
 
+**Applies to**
+All TOs that will refund cancelled trips before the trip is started
+
 ## PB5 
 ### Description
 As a TO I would like to provide a digital ticket, together with the committed booking in order to provide proof (for inspection or entrance/exit) of travel rights. 
@@ -51,6 +63,9 @@ As a TO I would like to provide a digital ticket, together with the committed bo
 | Type | object | remarks |
 |---|---|---|
 |Endpoint| `POST /bookings/{id}/events` | operation: COMMIT, provide the digital ticket in legs[0].ticket |
+
+**Applies to**
+PTO
 
 ## PB6 
 ### Description
@@ -61,6 +76,9 @@ As an MP I would like to be able to communicate that the traveler is less abled 
 |---|---|---|
 |Endpoint| `POST /planning/offers` | In the request, the traveler's aspects can be specified, in the `requirements.abilities` (referring to the CROW traveler's dictionary). |
 
+**Applies to**
+PTO, taxi, shared-cars, flight, ...
+
 ## PB7 
 ### Description
 As an MP I would like to indicate that the traveler brings along personal item(s), like a bike in order to facilitate that the items are transported as well.
@@ -70,6 +88,9 @@ As an MP I would like to indicate that the traveler brings along personal item(s
 |---|---|---|
 |Endpoint| `POST /planning/offers` | In the request, the traveler's aspects can be specified, in the `requirements.bringalong` (referring to the CROW traveler's dictionary). |
 
+**Applies to**
+PTO, taxi, flight
+
 ## PB8 
 ### Description
 As an MP I would like get a price indication for a personalized leg in order to inform the customer how much it will take to get there.
@@ -77,11 +98,14 @@ As an MP I would like get a price indication for a personalized leg in order to 
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Endpoint| `POST /planning/inquiry` | This endpoint can be called without any consequences to the caller. It must mainly be fast, what might be more important than 100% accurate. |
+|Endpoint| `POST /planning/inquiry` | This endpoint can be called without any consequences to the caller. It must mainly be fast, which might be more important than 100% accurate. |
+
+**Applies to**
+Every operator using dynamic pricing.
 
 ## PB9 
 ### Description
-As a TO I would like to react on a booking, although I'm not completely convinced I can guarantee it (the so-called postponed commit scenario) in order to get some time to arrange everything needed to deliver the service.
+As a TO I would like to respond to a booking request, although I'm not completely convinced I can guarantee it (the so-called postponed commit scenario) in order to get some time to arrange everything needed to deliver the service.
 
 **Implementation**
 | Type | object | remarks |
@@ -89,6 +113,9 @@ As a TO I would like to react on a booking, although I'm not completely convince
 |Endpoint| `POST /planning/offer` | returns options |
 |Endpoint| `POST /bookings/` | result: the status of the booked option is 'CONDITIONAL_CONFIRMED' |
 |Process identifier| booking.POSTPONED_COMMIT | to indicate this process flow |
+
+**Applies to**
+Taxi
 
 ## PB10 
 ### Description
@@ -100,6 +127,9 @@ As a TO I would like to confirm that the booking is confirmed in order to make t
 |Endpoint| `POST /bookings/{id}/events` | operation: COMMIT, `SENT BY THE TO TO THE MP!`, the status of the booking will be 'CONFIRMED' |
 |Process identifier| booking.POSTPONED_COMMIT | to indicate this process flow |
 
+**Applies to**
+MP that wants to use taxis
+
 ## PB11 
 ### Description
 As a TO I would like to tell that the booking is NOT confirmed in order to give the MP/reseller time to arrange something else (related to PB9)
@@ -110,6 +140,9 @@ As a TO I would like to tell that the booking is NOT confirmed in order to give 
 |Endpoint| `POST /bookings/{id}/events` | operation: DENY, `SENT BY THE TO TO THE MP!`, the status of the booking will be 'RELEASED' |
 |Process identifier| booking.POSTPONED_COMMIT | to indicate this process flow |
 
+**Applies to**
+MP that wants to use taxis
+
 ## PB12 
 ### Description
 As a TO I would like to inform that you can book my assets in the future in order to use my services in the right way.
@@ -119,14 +152,20 @@ As a TO I would like to inform that you can book my assets in the future in orde
 |---|---|---|
 |Process identifier| planning.PLANNING_BASED | 'departureTime' can be 'now', it doesn't require to be in the far future. |
 
+**Applies to**
+Shared cars, trains, buses, bikes, ..
+
 ## PB13 
 ### Description
-As a TO I would like to inform that you can find my assets on a map for direct usage (free-floating) in order to use my services in the right way.
+As a TO I would like to inform you that you can find my assets on a map for direct usage (free-floating) in order to use my services in the right way.
 
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
 |Process identifier| planning.ASSET_BASED | |
+
+**Applies to**
+Bike, scooter operators, street parking
 
 ## PB14 
 ### Description
@@ -137,6 +176,9 @@ As a TO I would like to inform you that you can find my assets in specific locat
 |---|---|---|
 |Process identifier| planning.LOCATION_BASED | |
 
+**Applies to**
+Station based operators, trains, buses, (taxis), off-street parking, ..
+
 ## PB15 
 ### Description
 As a TO I would like instruct that you have to supply an estimated distance you want to travel in order to serve assets with enough fuel, battery power.
@@ -145,6 +187,9 @@ As a TO I would like instruct that you have to supply an estimated distance you 
 | Type | object | remarks |
 |---|---|---|
 |Process identifier| planning.USE_ESTIMATED_DISTANCE | |
+
+**Applies to**
+Shared cars, e-bikes
 
 ## PB16 
 ### Description
@@ -160,6 +205,9 @@ As a TO I would like to inform you how you can discover the asset's identifying 
 |Process identifier| planning.MANUAL_ENTRY | The ID of the asset can be found somewhere on the asset, to be entered manually in the app. Supply the entered code in the field 'use_assets'.|
 |Process identifier| planning.EXACT_ID | The ID of the asset can be found in the data that is supplied for the map (/available-assets). Supply the ID in the field 'use_assets'.|
 
+**Applies to**
+Scooters, bikes, buses, parking
+
 ## PB17 
 ### Description
 As a TO I would like to get information about the previous leg in order to pick you up at the right location OR give discounts. In case you want to use it for discounts, you still have an agreement between the two organizations about the format.
@@ -170,6 +218,9 @@ As a TO I would like to get information about the previous leg in order to pick 
 |Endpoint| `POST /planning/one-stop` | in the request there is `previousLegInfo`. |
 |Endpoint| `POST /planning/offers` | in the request there is `previousLegInfo`. |
 
+**Applies to**
+Taxi, bus, parking
+
 ## PB18 
 ### Description
 As a TO I would like to request neglectable time between the offer I serve and the booking request (no user interaction in between) in order to integrate with my existing back end.
@@ -178,6 +229,11 @@ As a TO I would like to request neglectable time between the offer I serve and t
 | Type | object | remarks |
 |---|---|---|
 |Process identifier| planning.ATOMIC_PLANNING_AND_BOOKING | |
+
+**Applies to**
+Mostly bikes
+
+##**TODO**##
 
 ## PB19 
 ### Description
