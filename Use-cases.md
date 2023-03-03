@@ -68,10 +68,16 @@ We will address each module, and in each module, we will enlist the known use ca
 # Payment
 |ID| As a | I would like to | In order to |
 |--|------|-----------------|-------------|
+|P1|TO|communicate the payment details to the MP|get paid, with a clear substantiation of the costs|
+|P2|MP|request the final costs of a single leg at the end of the trip|report it to the end user|
+|P3|TO|be able to claim extra costs related to a leg, like fines or additional usage|report later on, not on the trip end|
 
 # Support
 |ID| As a | I would like to | In order to |
 |--|------|-----------------|-------------|
+|S1|MP|report a broken asset during usage|inform the TO to contact the end user|
+|S2|TO|ask permission to exchange the asset for another one|let the MP agree to make e.g. additional costs|
+|S3|MP|request the status of a reported issue|inform the end user|
 
 # Operator Information  
 |ID| As a | I would like to | In order to |
