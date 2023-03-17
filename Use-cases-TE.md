@@ -19,6 +19,7 @@ As a routing structure, I request information where to deliver the messages. The
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
+|[[Process identifier]] | TO_OPERATOR_REQUIRED | |
 |Endpoint| ALL | all endpoint calls must be accomodated with the addressee |
 
 **Applies to**  
