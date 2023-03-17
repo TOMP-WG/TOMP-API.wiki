@@ -233,8 +233,6 @@ As a TO I would like to request neglectable time between the offer I serve and t
 **Applies to**
 Mostly bikes
 
-##**TODO**##
-
 ## PB19 
 ### Description
 As a TO | request the age or other personal aspects | give legal ground to the booking
@@ -242,8 +240,11 @@ As a TO | request the age or other personal aspects | give legal ground to the b
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Endpoint| `POST /planning/offers` | in the resultset the booking.legs.conditions a requiredBookingData object must be specified |
+|Endpoint| `POST /planning/offers` | in the resultset the booking.legs.conditions a requiredBookingData object must be specified **OR** |
+| [[Process identifier]] | planning.MANDATORY_TRAVELER_AGE | when this is specified, this applies to all offers | 
 |Endpoint| `POST /bookings/` | in the request 'customer.age' (or other required field) must be supplied | 
+
+##**TODO**##
 
 ## PB20 
 ### Description
