@@ -242,7 +242,8 @@ As a TO | request the age or other personal aspects | give legal ground to the b
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Endpoint| `POST /bookings/{id}/events` | operation: COMMIT |
+|Endpoint| `POST /planning/offers` | in the resultset the booking.legs.conditions a requiredBookingData object must be specified |
+|Endpoint| `POST /bookings/` | in the request 'customer.age' (or other required field) must be supplied | 
 
 ## PB20 
 ### Description
