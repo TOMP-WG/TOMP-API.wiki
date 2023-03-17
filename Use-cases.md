@@ -9,20 +9,12 @@ _- allow for operator side versioning of customized semantics]_
 We will address each module, and in each module, we will enlist the known use cases. Each use case will have a detailed explanation of what to implement.
 
 # Modules
-* [Technical](#Technical)
 * [Planning & Booking](#Planning--Booking)
 * [Trip execution](#trip-execution)
+* [Operator Information](#operator-information)
 * [Payment](#payment)
 * [Support](#support)
-* [Operator Information](#operator-information)
-
-# Technical
-[back to top](#modules)
-|ID| As a | I would like to | In order to |
-|--|------|-----------------|-------------|
-|[TE1](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-TE#te1)|TO|Describe my implementation|facilitate external parties to use my implementation|
-|[TE2](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-TE#te2)|Broker/router/platform|request the addressee in the request ('addresssed-to' field)|deliver the request at the correct TO|
-|[TE3](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-TE#te3)|TO|inform the outer world that my backend is properly running|facilitate a trustable connection|
+* [Technical](#Technical)
 
 # Planning & Booking  
 [back to top](#modules)
@@ -89,6 +81,18 @@ We will address each module, and in each module, we will enlist the known use ca
 |[T17](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t17)|TO|request proof of a correct off-boarding process|have proof of corrrect usage|
 |[T18](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t18)|TO|inform the MP of the events during the trip|control the process on TO side (likely taxi/on-demand scenario)|
 
+# Operator Information  
+[back to top](#modules)
+|ID| As a | I would like to | In order to |
+|--|------|-----------------|-------------|
+|[O1](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o1)|TO|publish where you can find my assets (stations or free-floating)|make them rentable|
+|[O2](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o2)|TO|publish the times when you can use my assets|make them rentable|
+|[O3](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o3)|TO|give general information about my operation|provide contact details|
+|[O4](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o4)|TO|inform about event|inform end users|
+|[O5](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o5)|TO|give policy information, like parking areas or operational areas|instruct the end user|
+|[O6](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o6)|TO|give general information about prices|make it possible choose for my assets|
+|[O7](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o7)|TO|specify that I'm publishing my information using an external standard, like NeTEx, GBFS, GTFS and so on|inform the outer world (users, planning apps)|
+
 # Payment
 [back to top](#modules)
 |ID| As a | I would like to | In order to |
@@ -108,14 +112,10 @@ We will address each module, and in each module, we will enlist the known use ca
 |S2|TO|ask permission to exchange the asset for another one|let the MP agree to make e.g. additional costs|
 |S3|MP|request the status of a reported issue|inform the end user|
 
-# Operator Information  
+# Technical
 [back to top](#modules)
 |ID| As a | I would like to | In order to |
 |--|------|-----------------|-------------|
-|[O1](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o1)|TO|publish where you can find my assets (stations or free-floating)|make them rentable|
-|[O2](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o2)|TO|publish the times when you can use my assets|make them rentable|
-|[O3](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o3)|TO|give general information about my operation|provide contact details|
-|[O4](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o4)|TO|inform about event|inform end users|
-|[O5](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o5)|TO|give policy information, like parking areas or operational areas|instruct the end user|
-|[O6](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o6)|TO|give general information about prices|make it possible choose for my assets|
-|[O7](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o7)|TO|specify that I'm publishing my information using an external standard, like NeTEx, GBFS, GTFS and so on|inform the outer world (users, planning apps)|
+|[TE1](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-TE#te1)|TO|Describe my implementation|facilitate external parties to use my implementation|
+|[TE2](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-TE#te2)|Broker/router/platform|request the addressee in the request ('addresssed-to' field)|deliver the request at the correct TO|
+|[TE3](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-TE#te3)|TO|inform the outer world that my backend is properly running|facilitate a trustable connection|
