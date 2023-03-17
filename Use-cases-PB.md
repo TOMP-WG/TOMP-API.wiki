@@ -1,6 +1,6 @@
 # Use cases Planning & Booking
 
-For the complete list of use cases, see [[Use cases]].
+[[Use cases]] > Use cases Planning & Booking.
 
 ## PB1
 ### Description
