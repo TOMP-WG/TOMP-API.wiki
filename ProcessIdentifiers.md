@@ -64,10 +64,14 @@ These can be combined with other booking process identifiers (see also [[Access 
   * ACCESS_TICKETSTOCK: a ticket is created in the ticket stock by the TO
   * ACCESS_CODE_BY_TO: the access code is created by the TO. This is the default (not necessary to add).
   * ACCESS_CODE_BY_MP: the access code is created by the MP. (not yet supported).
-  * ACCESS_CODE_IN_BOOKING: The QR, PDF, etc can be found in the booking result
+  * ACCESS_CODE_IN_BOOKING: The QR, PDF, etc can be found in the booking result 
   * ACCESS_CODE_IN_COMMIT_EVENT: The QR, PDF, etc can be found in the commit result
   * ACCESS_CODE_IN_PREPARE_EVENT: The QR, PDF, etc can be found in the trip execution - prepare result
-  * ACCESS_CODE_IN_ASSIGN_ASSET_EVENT: The QR, PDF, etc can be found in the result. Assigning an asset directly delivers the acces information (e.g. for opening lockers).
+  * ACCESS_CODE_IN_ASSIGN_ASSET_EVENT: The QR, PDF, etc can be found in the result. Assigning an asset directly delivers the acces information (e.g. for   
+opening lockers).
+  * ACCESS_CODE_IN_GET_LEG: the access code can be found in the result of GET /legs/{id}
+  * ACCESS_CODE_IN_GET_BOOKING: the access code can be found in the result of GET /bookings/{id}
+
 * These are generic identifiers:
   * ATOMIC_BOOKING_UNLOCKING: the booking, commit & unlock (from the trip execution module) should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario.
   * ATOMIC_BOOKING_SET_IN_USE: the booking, commit & /legs/events/ set-in-use should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario. 
