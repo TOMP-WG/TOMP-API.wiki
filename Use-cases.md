@@ -51,8 +51,7 @@ We will address each module, and in each module, we will enlist the known use ca
 |[PB22](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb22)|TO|request a first departure time|be able to create schedules|
 |[PB23](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb23)|TO|request a time window where the complete trip has to be completed in|be able to create schedules|
 |[PB24](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb24)|TO|tell the MP that assets are opened up directly after booking it|reduce actions (see T5)|
-|[PB25](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb25)|TO|inform where to find the ticket or access information|make it possible to inspect 
-it| 
+|[PB25](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb25)|TO|inform where to find the ticket or access information|make it possible to inspect it| 
 |[PB26](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb26)|TO|inform about the format of the tickets/access codes|to make it possible to open gates, assets, etc.|
 
 # Trip execution
