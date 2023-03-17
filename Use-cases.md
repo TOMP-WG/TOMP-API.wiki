@@ -60,6 +60,12 @@ We will address each module, and in each module, we will enlist the known use ca
 |[PB30](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb30)|TO|offer a trip with a scaled price|to sell the leg|
 |[PB31](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb31)|TO|offer a trip with a capped price|to sell the leg|
 |[PB32](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb32)|TO|offer a trip with an estimated price|to sell the leg|
+|[PB33](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb33)|Customer|pick a bike without having to first book it|use it|
+|[PB34](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb34)|Customer|be able to rent an asset even though I don't know
+when I want to return it|use it|
+|[PB35](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb35)|MP|want to be able to book parking spaces via TOMP|use it|
+|[PB36](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb36)|Customer|book a bike in a storage facility (with charging capability)|use it|
+|[PB37](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb37)|Customer|return the bike of PB36 to another storage facility|finish it|
 
 # Trip execution
 [back to top](#modules)
