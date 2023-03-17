@@ -9,5 +9,17 @@ As a TO I want to describe my implementation of the TOMP-API, to facilitate exte
 |---|---|---|
 |Endpoint| `POST /operator/meta`||
 
-**Applies to**
+**Applies to**  
 All modalities, and is especially applicable when acting in a data space or ecosystem.
+
+## TE2
+### Description
+As a routing structure, I request information where to deliver the messages. The ID of the TO must be in the header field 'addressed-to', so I can deliver it to the right address.
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| ALL | all endpoint calls must be accomodated with the addressee |
+
+**Applies to**  
+All modalities.
