@@ -252,7 +252,7 @@ As a TO | request specific location information (like station or stop references
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Endpoint| `POST /bookings/{id}/events` | operation: COMMIT |
+|Endpoint| `POST /bookings/ ` | In the booking request specific location information with the `bookingRequest.from` and `bookingRequest.to` that contain `place` objects. (`stopReference`, `stationId` or a `physicalAddress`). |
 
 ## PB21 
 ### Description
