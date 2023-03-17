@@ -26,14 +26,14 @@ We will address each module, and in each module, we will enlist the known use ca
 |[PB1](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)|TO|enable external parties to book a specific asset|provide the asset|
 |[PB2](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb2)|TO|give multiple trip offers for a single 'leg'|serve the traveler|
 |[PB3](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb3)|TO|facilitate 2-phase booking (default, preferred)|let the user (or reseller/MP) combine other legs into a chained trip|
-|[PB4](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb4)|TO|allow cancelling a booking|release a claimed asset (and optionally refund something)|
+|[PB4](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb4)|TO|allow to cancel a booking|release a claimed asset (and optionally refund something)|
 |[PB5](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb5)|TO|provide a digital ticket, together with the committed booking|provide proof (for inspection or entrance/exit) of travel rights|
 |[PB6](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb6)|MP|be able to communicate that the traveler is less abled|request a smooth ride, with assistance if needed|
 |[PB7](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb7)|MP|indicate that the traveler brings along personal item(s), like a bike|facilitate that the items are transported as well|
 |[PB8](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb8)|MP|get a price indication for a personalized leg|inform the customer how much it will take to get there|
 |[PB9](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb9)|TO|react on a booking, although I'm not completely convinced  I can guarantee it (the so-called `postponed commit scenario`)|get some time to arrange everything needed to deliver the service|
-|[PB10](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb10)|TO|confirm that the booking is confirmed|make the customer happy (related to PB9)|
-|[PB11](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb11)|TO|confirm that the booking is NOT confirmed|give the MP/reseller time to arrange something else (related to PB9)|
+|[PB10](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb10)|TO|inform that the booking is confirmed|make the customer happy (related to PB9)|
+|[PB11](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb11)|TO|inform that the booking is NOT confirmed|give the MP/reseller time to arrange something else (related to PB9)|
 |[PB12](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb12)|TO|inform that you can book my assets in the future|use my services in the right way|
 |[PB13](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb13)|TO|inform that you can find my assets on a map for direct usage (free-floating)|use my services in the right way|
 |[PB14](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb14)|TO|inform that you can find my assets in specific locations (stations, hubs)|use my services in the right way|
@@ -46,16 +46,18 @@ We will address each module, and in each module, we will enlist the known use ca
 |[PB21](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb21)|TO|request an arrival time, the departure time is less relevant|get the traveler on time on the destination|
 |[PB22](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb22)|TO|request a first departure time|be able to create schedules|
 |[PB23](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb23)|TO|request a time window where the complete trip has to be completed in|be able to create schedules|
+|[PB24](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t5)|TO|tell the MP that assets are opened up directly after booking it|reduce actions|
+
 
 # Trip execution
 |ID| As a | I would like to | In order to |
 |--|------|-----------------|-------------|
 |[T1](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t1)|MP|open a internet controlled bike|let the traveler us it|
-|[T2](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t2)|MP|open a internet bike with Bluetooth lock|let the traveler us it|
+|[T2](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t2)|MP|open a bike with Bluetooth lock|let the traveler us it|
 |[T3](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t3)|MP|close an asset without ending the leg|let the user pause|
 |[T4](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t4)|MP|close an asset with ending the leg|let the user end the leg|
-|[T5](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t5)|MP|directly open an asset directly after booking|reduce actions|
-|[T6](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t6)|TO|indicate the taxi is heading towards the pick up location|inform the user to prepare|
+|[T5](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t5)|MP|open an asset directly after booking|reduce actions|
+|[T6](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t6)|TO|indicate that the on-demand asset is heading to the pickup location|inform the user to prepare|
 |[T7](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t7)|MP|inform the TO the traveler is delayed|take the delay into account|
 |[T8](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t8)|MP|inform the TO the traveler wants to use the asset a bit longer|take this into account (planning?)|
 |[T9](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t9)|TO|inform the MP that a specific asset has been assigned to the trip|give the MP the ability to control it|
@@ -64,14 +66,20 @@ We will address each module, and in each module, we will enlist the known use ca
 |[T12](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t12)|TO|add ancillaries to a leg (like a helmet)|to add them to the bill|
 |[T13](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t13)|TO|remove ancillaries to a leg|make it possible to change ancillaries (exchanging helmets)|
 |[T14](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t14)|MP|indicate that the leg is near to ending|execute end-of-ride actions, like opening a fence|
-|[T15](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t15)|MP|fetch a digital ticket at inspection time|
+|[T15](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t15)|MP|fetch a digital ticket at inspection time|make inspection possible|
+|[T16](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t16)|TO|inform the end user that the on-demand assets will arrive shortly by phone|perform a good user experience|
+|[T17](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t17)|TO|request proof of a correct off-boarding process|have proof of corrrect usage|
+|[T18](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t18)|TO|inform the MP of the events during the trip|control the process on TO side (likely taxi/on-demand scenario)|
 
 # Payment
 |ID| As a | I would like to | In order to |
 |--|------|-----------------|-------------|
-|P1|TO|communicate the payment details to the MP|get paid, with a clear substantiation of the costs|
-|P2|MP|request the final costs of a single leg at the end of the trip|report it to the end user|
-|P3|TO|be able to claim extra costs related to a leg, like fines or additional usage|report later on, not on the trip end|
+|[P1](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-P#p1)|TO|communicate the payment details to the MP|get paid, with a clear substantiation of the costs|
+|[P2](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-P#p2)|MP|request the final costs of a single leg at the end of the trip|report it to the end user|
+|[P3](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-P#p3)|TO|be able to claim extra costs related to a leg, like fines or additional usage|report later on, not on the trip end|
+|[P4](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-P#p4)|TO|request a deposit up forehand|have a financial backup for the trip|
+|[P5](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-P#p5)|TO|request direct payment after finishing the trip|get paid instantly|
+|[P6](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-P#p6)|TO|request upfront payment|get paid without risks|
 
 # Support
 |ID| As a | I would like to | In order to |
