@@ -53,6 +53,12 @@ We will address each module, and in each module, we will enlist the known use ca
 |[PB24](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb24)|TO|tell the MP that assets are opened up directly after booking it|reduce actions (see T5)|
 |[PB25](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb25)|TO|inform where to find the ticket or access information|make it possible to inspect it| 
 |[PB26](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb26)|TO|inform about the format of the tickets/access codes|to make it possible to open gates, assets, etc.|
+|[PB27](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb27)|TO|offer a trip with a fixed price|to sell the leg|
+|[PB28](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb28)|TO|offer a trip with a flexible price related to the distance|to sell the leg|
+|[PB29](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb29)|TO|offer a trip with a flexible price related to the usage time|to sell the leg|
+|[PB30](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb30)|TO|offer a trip with a scaled price|to sell the leg|
+|[PB31](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb31)|TO|offer a trip with a capped price|to sell the leg|
+|[PB32](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb32)|TO|offer a trip with an estimated price|to sell the leg|
 
 # Trip execution
 [back to top](#modules)
