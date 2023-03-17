@@ -358,9 +358,10 @@ As a TO | tell the MP that assets are opened up directly after booking it | redu
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Endpoint| `API` | remark. |
+|[[Process identifier]]| planning.ATOMIC_PLANNING_AND_BOOKING | The final planning and booking should be done without user intervention. |
 
 **Applies to**
+Locked share mobility (e.g shared bike that needs to be unlocked)
 
 [back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
