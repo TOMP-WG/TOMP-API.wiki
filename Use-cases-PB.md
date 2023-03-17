@@ -1,6 +1,7 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Use cases]] > Use cases Planning & Booking
 
 ## PB1
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 ### Description
 The end-user has found a specific asset on the street (like a free parking spot, a bike, or shared car) or a route planner has returned all needed information to book an asset (like a tram line, bus, or train seat). This information is enough to book the asset directly.
 
