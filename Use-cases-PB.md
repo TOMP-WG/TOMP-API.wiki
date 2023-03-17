@@ -1,7 +1,6 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Use cases]] > Use cases Planning & Booking
 
 ## PB1
-[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 ### Description
 The end-user has found a specific asset on the street (like a free parking spot, a bike, or shared car) or a route planner has returned all needed information to book an asset (like a tram line, bus, or train seat). This information is enough to book the asset directly.
 
@@ -14,6 +13,8 @@ The end-user has found a specific asset on the street (like a free parking spot,
 
 **Applies to**
 Mostly public transport & free-floating/zone-floating shared mobility providers (e.g. bikes, scooters, cars). But also parking operators. Actually, everything I can book 'here-and-now'.
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
 ## PB2
 ### Description
@@ -30,6 +31,8 @@ As a TO, you want to be able to serve multiple options for a trip request. Like 
 **Applies to**
 All
 
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
 ## PB3
 ### Description
 An MP or reseller often combines multiple legs together to establish one trip. Each part (legs) must be found and booked separately. In case one of the suppliers of the legs offers something, but during the booking process the offer is retracted, it cannot be confirmed. In that case, it might also be needed to roll back the other bookings. Therefore the default TOMP process provides a 2-phase booking. When you're not complying with it (and use 'AUTO_COMMIT'), the MP needs to CANCEL the booking, with possible financial consequences.
@@ -41,6 +44,8 @@ An MP or reseller often combines multiple legs together to establish one trip. E
 
 **Applies to**
 All TOs that want to integrate into MaaS, whilst keeping fines when cancelling a leg.
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
 ## PB4 
 ### Description
@@ -54,6 +59,8 @@ As a TO I would like to allow canceling a booking in order to release a claimed 
 **Applies to**
 All TOs that will refund cancelled trips before the trip is started
 
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
 ## PB5 
 ### Description
 As a TO I would like to provide a digital ticket, together with the committed booking in order to provide proof (for inspection or entrance/exit) of travel rights. 
@@ -65,6 +72,8 @@ As a TO I would like to provide a digital ticket, together with the committed bo
 
 **Applies to**
 PTO
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
 ## PB6 
 ### Description
@@ -78,6 +87,8 @@ As an MP I would like to be able to communicate that the traveler is less abled 
 **Applies to**
 PTO, taxi, shared-cars, flight, ...
 
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
 ## PB7 
 ### Description
 As an MP I would like to indicate that the traveler brings along personal item(s), like a bike in order to facilitate that the items are transported as well.
@@ -90,6 +101,8 @@ As an MP I would like to indicate that the traveler brings along personal item(s
 **Applies to**
 PTO, taxi, flight
 
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
 ## PB8 
 ### Description
 As an MP I would like get a price indication for a personalized leg in order to inform the customer how much it will take to get there.
@@ -101,6 +114,8 @@ As an MP I would like get a price indication for a personalized leg in order to 
 
 **Applies to**
 Every operator using dynamic pricing.
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
 ## PB9 
 ### Description
@@ -116,6 +131,8 @@ As a TO I would like to respond to a booking request, although I'm not completel
 **Applies to**
 Taxi
 
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
 ## PB10 
 ### Description
 As a TO I would like to confirm that the booking is confirmed in order to make the customer happy (related to PB9)
@@ -128,6 +145,8 @@ As a TO I would like to confirm that the booking is confirmed in order to make t
 
 **Applies to**
 MP that wants to use taxis
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
 ## PB11 
 ### Description
@@ -142,6 +161,8 @@ As a TO I would like to tell that the booking is NOT confirmed in order to give 
 **Applies to**
 MP that wants to use taxis
 
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
 ## PB12 
 ### Description
 As a TO I would like to inform that you can book my assets in the future in order to use my services in the right way.
@@ -153,6 +174,8 @@ As a TO I would like to inform that you can book my assets in the future in orde
 
 **Applies to**
 Shared cars, trains, buses, bikes, ..
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
 ## PB13 
 ### Description
@@ -166,6 +189,8 @@ As a TO I would like to inform you that you can find my assets on a map for dire
 **Applies to**
 Bike, scooter operators, street parking
 
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
 ## PB14 
 ### Description
 As a TO I would like to inform you that you can find my assets in specific locations (stations, hubs) in order to use my services in the right way.
@@ -178,6 +203,8 @@ As a TO I would like to inform you that you can find my assets in specific locat
 **Applies to**
 Station based operators, trains, buses, (taxis), off-street parking, ..
 
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
 ## PB15 
 ### Description
 As a TO I would like instruct that you have to supply an estimated distance you want to travel in order to serve assets with enough fuel, battery power.
@@ -189,6 +216,8 @@ As a TO I would like instruct that you have to supply an estimated distance you 
 
 **Applies to**
 Shared cars, e-bikes
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
 ## PB16 
 ### Description
@@ -207,6 +236,8 @@ As a TO I would like to inform you how you can discover the asset's identifying 
 **Applies to**
 Scooters, bikes, buses, parking
 
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
 ## PB17 
 ### Description
 As a TO I would like to get information about the previous leg in order to pick you up at the right location OR give discounts. In case you want to use it for discounts, you still have an agreement between the two organizations about the format.
@@ -220,6 +251,8 @@ As a TO I would like to get information about the previous leg in order to pick 
 **Applies to**
 Taxi, bus, parking
 
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
 ## PB18 
 ### Description
 As a TO I would like to request neglectable time between the offer I serve and the booking request (no user interaction in between) in order to integrate with my existing back end.
@@ -231,6 +264,8 @@ As a TO I would like to request neglectable time between the offer I serve and t
 
 **Applies to**
 Mostly bikes
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
 ## PB19 
 ### Description
@@ -245,6 +280,8 @@ As a TO | request the age or other personal aspects | give legal ground to the b
 
 **Applies to**
 e.g Age restricted mobility: Car, E-bike, scooter.
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
 ## PB20 
 ### Description
@@ -264,6 +301,8 @@ As a TO | request specific location information (like station or stop references
 **Applies to**
 Station based operators, trains, buses. Taxi.
 
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
 ## PB21 
 ### Description
 As a TO | request an arrival time, the departure time is less relevant | get the traveler on time on the destination
@@ -276,6 +315,8 @@ As a TO | request an arrival time, the departure time is less relevant | get the
 
 **Applies to**
 All mobility not operated by the customer.
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
 ## PB22 
 ### Description
@@ -290,6 +331,8 @@ As a TO | request a first departure time | be able to create schedules
 **Applies to**
 All mobility not operated by the customer.
 
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
 ## PB23 
 ### Description
 As a TO | request a time window where the complete trip has to be completed in | be able to create schedules
@@ -300,6 +343,11 @@ As a TO | request a time window where the complete trip has to be completed in |
 |Endpoint| `POST /planning/offers` | In planning request give a `departureTime` and `arrivalTime`. |
 | [[Process identifier]] | planning.MANDATORY_DEPARTURE_TIME | together with planning.MANDATORY_ARRIVAL_TIME require a time window on all offers.
 | [[Process identifier]] | planning.MANDATORY_ARRIVAL_TIME | together with planning.MANDATORY_DEPARTURE_TIME require a time window on all offers.
+
+**Applies to**
+All mobility not operated by the customer.
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
 
 
