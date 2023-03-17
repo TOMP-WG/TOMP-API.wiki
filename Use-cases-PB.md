@@ -242,7 +242,8 @@ As a TO | request the age or other personal aspects | give legal ground to the b
 | [[Process identifier]] | planning.MANDATORY_TRAVELER_AGE | when this is specified, this applies to all offers | 
 |Endpoint| `POST /bookings/` | in the request 'customer.age' (or other required field) must be supplied | 
 
-##**TODO**##
+**Applies to**
+e.g Age restricted mobility: Car, E-bike, scooter.
 
 ## PB20 
 ### Description
