@@ -113,3 +113,4 @@ We will address each module, and in each module, we will enlist the known use ca
 |[O4](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o4)|TO|inform about event|inform end users|
 |[O5](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o5)|TO|give policy information, like parking areas or operational areas|instruct the end user|
 |[O6](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o6)|TO|give general information about prices|make it possible choose for my assets|
+|[O7](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o7)|TO|specify that I'm publishing my information using an external standard, like NeTEx, GBFS, GTFS and so on|inform the outer world (users, planning apps)|
