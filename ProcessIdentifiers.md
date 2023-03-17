@@ -98,6 +98,7 @@ The trip execution is the most complex one here.
 * TO_CONTROLLED: the TO (e.g. taxi) will send the SET_IN_USE and FINISH events to the MP.
 * OFF_BOARDING_REQUIRED: The TO requires offboarding evidence in the FINISH event.
 * SUPPLIES_CALL_SERVICE: when a telephone number is supplied at booking time, this number will be (automatically) called a few minutes in advance, before the asset arrives at the `to` location.
+* AUTO_UNLOCK: after the booking process has ended (by /bookings/{id}/events - COMMIT OR by the AUTO_COMMIT), the assets is UNLOCKED directly by the TO.
 
 # Support
 Support is straight forward and doesn't need any process identifiers (yet).
