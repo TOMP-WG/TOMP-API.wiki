@@ -100,4 +100,9 @@ We will address each module, and in each module, we will enlist the known use ca
 [back to top](#modules)
 |ID| As a | I would like to | In order to |
 |--|------|-----------------|-------------|
-|O1|TO|publish my system information|be reachable to the public|
+|[O1](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o1)|TO|publish where you can find my assets (stations or free-floating)|make them rentable|
+|[O2](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o2)|TO|publish the times when you can use my assets|make them rentable|
+|[O3](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o3)|TO|give general information about my operation|provide contact details|
+|[O4](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o4)|TO|inform about event|inform end users|
+|[O5](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o5)|TO|give policy information, like parking areas or operational areas|instruct the end user|
+|[O6](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-O#o6)|TO|give general information about prices|make it possible choose for my assets|
