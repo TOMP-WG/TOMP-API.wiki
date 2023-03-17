@@ -253,6 +253,15 @@ As a TO | request specific location information (like station or stop references
 | Type | object | remarks |
 |---|---|---|
 |Endpoint| `POST /bookings/ ` | In the booking request specific location information with the `bookingRequest.from` and `bookingRequest.to` that contain `place` objects. (`stopReference`, `stationId` or a `physicalAddress`). |
+| [[Process identifier]] | planning.MANDATORY_FROM_STATION_ID | require mandatory from station id. |
+| [[Process identifier]] | planning .MANDATORY_TO_STATION_ID | require mandatory to station id. |
+| [[Process identifier]] | planning.MANDATORY_FROM_STOP_REFERENCE | require mandatory from stop reference (e.g stopReference: NL:S:13121110 or stopReference: BE:S:79640040). |
+| [[Process identifier]] | planning.MANDATORY_TO_STOP_REFERENCE | require mandatory to stop reference (e.g `stopReference`: NL:S:13121110 or `stopReference`: BE:S:79640040).
+| [[Process identifier]] | planning.MANDATORY_FROM_ADDRESS | require mandatory from address (e.g a taxi service might want to implement this).
+| [[Process identifier]] | planning.MANDATORY_TO_ADDRESS | require mandatory to address (e.g a taxi service might want to implement this).
+
+**Applies to**
+Station based operators, trains, buses. Taxi.
 
 ## PB21 
 ### Description
@@ -261,7 +270,11 @@ As a TO | request an arrival time, the departure time is less relevant | get the
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Endpoint| `POST /bookings/{id}/events` | operation: COMMIT |
+|Endpoint| `POST /planning/offers ` | In the planning request give a `arrivalTime`. If only the arrival time is specified, this is an implicit request for a guaranteed arrival at that time. |
+| [[Process identifier]] | planning.MANDATORY_ARRIVAL_TIME | when this is specified this applies to alle offers. |
+
+**Applies to**
+All mobility not operated by the customer.
 
 ## PB22 
 ### Description
@@ -270,7 +283,11 @@ As a TO | request a first departure time | be able to create schedules
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Endpoint| `POST /bookings/{id}/events` | operation: COMMIT |
+|Endpoint| `POST /planning/offers ` | In the planning request give a `departureTime` |
+| [[Process identifier]] | planning.MANDATORY_DEPARTURE_TIME | when this is specified this applies to alle offers. |
+
+**Applies to**
+All mobility not operated by the customer.
 
 ## PB23 
 ### Description
@@ -279,8 +296,9 @@ As a TO | request a time window where the complete trip has to be completed in |
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Endpoint| `POST /bookings/{id}/events` | operation: COMMIT |
-
+|Endpoint| `POST /planning/offers` | In planning request give a `departureTime` and `arrivalTime`. |
+| [[Process identifier]] | planning.MANDATORY_DEPARTURE_TIME | together with planning.MANDATORY_ARRIVAL_TIME require a time window on all offers.
+| [[Process identifier]] | planning.MANDATORY_ARRIVAL_TIME | together with planning.MANDATORY_DEPARTURE_TIME require a time window on all offers.
 
 
 
