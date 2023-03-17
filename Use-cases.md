@@ -17,6 +17,7 @@ We will address each module, and in each module, we will enlist the known use ca
 * [Operator Information](#operator-information)
 
 # Technical
+[back to top](#modules)
 |ID| As a | I would like to | In order to |
 |--|------|-----------------|-------------|
 |[TE1](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-TE#te1)|TO|Describe my implementation|facilitate external parties to use my implementation|
@@ -49,10 +50,13 @@ We will address each module, and in each module, we will enlist the known use ca
 |[PB21](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb21)|TO|request an arrival time, the departure time is less relevant|get the traveler on time on the destination|
 |[PB22](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb22)|TO|request a first departure time|be able to create schedules|
 |[PB23](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb23)|TO|request a time window where the complete trip has to be completed in|be able to create schedules|
-|[PB24](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t5)|TO|tell the MP that assets are opened up directly after booking it|reduce actions|
-
+|[PB24](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb24)|TO|tell the MP that assets are opened up directly after booking it|reduce actions (see T5)|
+|[PB25](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb25)|TO|inform where to find the ticket or access information|make it possible to inspect 
+it| 
+|[PB26](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb26)|TO|inform about the format of the tickets/access codes|to make it possible to open gates, assets, etc.|
 
 # Trip execution
+[back to top](#modules)
 |ID| As a | I would like to | In order to |
 |--|------|-----------------|-------------|
 |[T1](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t1)|MP|open a internet controlled bike|let the traveler us it|
@@ -75,6 +79,7 @@ We will address each module, and in each module, we will enlist the known use ca
 |[T18](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t18)|TO|inform the MP of the events during the trip|control the process on TO side (likely taxi/on-demand scenario)|
 
 # Payment
+[back to top](#modules)
 |ID| As a | I would like to | In order to |
 |--|------|-----------------|-------------|
 |[P1](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-P#p1)|TO|communicate the payment details to the MP|get paid, with a clear substantiation of the costs|
@@ -85,6 +90,7 @@ We will address each module, and in each module, we will enlist the known use ca
 |[P6](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-P#p6)|TO|request upfront payment|get paid without risks|
 
 # Support
+[back to top](#modules)
 |ID| As a | I would like to | In order to |
 |--|------|-----------------|-------------|
 |S1|MP|report a broken asset during usage|inform the TO to contact the end user|
@@ -92,6 +98,7 @@ We will address each module, and in each module, we will enlist the known use ca
 |S3|MP|request the status of a reported issue|inform the end user|
 
 # Operator Information  
+[back to top](#modules)
 |ID| As a | I would like to | In order to |
 |--|------|-----------------|-------------|
 |O1|TO|publish my system information|be reachable to the public|
