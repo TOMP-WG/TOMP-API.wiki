@@ -96,6 +96,7 @@ As an end user I want to inform the TO I'm late.
 | Type | object | remarks |
 |---|---|---|
 |Endpoint| POST /legs/{id}/events | Operation: TIME_POSTPONE |
+
 **Applies to**  
 All modalities
 
@@ -122,7 +123,7 @@ As a TO I want to inform the MP that a specific asset has been assigned to the t
 |---|---|---|
 |Endpoint| POST /legs/{id}/events | Operation: ASSIGN_ASSET |
 
-**Applies to**
+**Applies to**  
 Bike, scooter, shared-car, kick-scooter
 
 ## T10 
@@ -138,53 +139,95 @@ As a TO I want to inform the MP the progress of the trip, to show it on the end 
 **Applies to**  
 All
 
-## TODO ##
-
 ## T11 
 [back to top](#Use-cases-T)  
 ### Description
-| TO | ask confirmation of the MP to switch to another asset | alter the leg (financial consequences)
+As a TO I want to ask confirmation of the MP to switch to another asset, in order to alter the leg, with possible financial consequences.
+
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-**Applies to**
+|Endpoint|POST /legs/{id}/confirmation| |
+
+**Applies to**  
+All
+
 ## T12 
 [back to top](#Use-cases-T)  
 ### Description
-| TO | add ancillaries to a leg (like a helmet) | to add them to the bill
+As a TO I want to add ancillaries to a leg (like a helmet).
+
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-**Applies to**
+|Endpoint| POST /legs/{id}/ancillaries/{category}/{number} | the category & number are referring to the [traveler's dictionary](https://github.com/TOMP-WG/TOMP-API/blob/master/documents/CROW%20passenger%20characteristics%20V2.0.xlsx)
+
+**Applies to**  
+Bikes, scooters, kick-scooters
+
 ## T13 
 [back to top](#Use-cases-T)  
 ### Description
-| TO | remove ancillaries to a leg | make it possible to change ancillaries (exchanging helmets)
+As a TO I want to remove ancillaries to a leg in order to make it possible to change ancillaries (exchanging helmets)
+
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-**Applies to**
+|Endpoint| DELETE /legs/{id}/ancillaries/{category}/{number} | the category & number are referring to the [traveler's dictionary](https://github.com/TOMP-WG/TOMP-API/blob/master/documents/CROW%20passenger%20characteristics%20V2.0.xlsx)|
+
+**Applies to**   
+Bikes, scooters, kick-scooters
+
 ## T14 
 [back to top](#Use-cases-T)  
 ### Description
-| MP | indicate that the leg is near to ending | execute end-of-ride actions, like opening a fence
+As an MP I want to communicate to the TO that a leg is ending, in order to execute end-of-ride actions, like opening a fence / charging pole
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-**Applies to**
+|Endpoint| POST /legs/{id}/events | Operation: START_FINISHING |
+
+**Applies to**  
+All
+
 ## T15 
 [back to top](#Use-cases-T)  
 ### Description
-| MP | fetch a digital ticket at inspection time
+As an MP I want to fetch a digital ticket at inspection time.
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
+|[[Process identifier]]|`booking.ACCESS_CODE_IN_BOOKING`||
+|Endpoint| POST /bookings/ | `booking.ACCESS_CODE_IN_BOOKING`: already supplied in the resulting booking, not preferred |
+|||
+|[[Process identifier]]|`booking.ACCESS_CODE_IN_COMMIT_EVENT`||
+|Endpoint| POST /bookings/{id}/events - COMMIT | `booking.ACCESS_CODE_IN_COMMIT_EVENT`: already supplieding in the result booking, preferred in case of a static digital ticket |
+|||
+|[[Process identifier]]|`booking.ACCESS_CODE_IN_PREPARE_EVENT`||
+|Endpoint| POST /legs/{id}/events - PREPARE | `booking.ACCESS_CODE_IN_PREPARE_EVENT`: already supplied in the result booking, not preferred |
+|||
+|[[Process identifier]]|`booking.ACCESS_CODE_IN_ASSIGN_ASSET_EVENT`||
+|Endpoint| POST /legs/{id}/events - ASSIGN_ASSET | `booking.ACCESS_CODE_IN_ASSIGN_ASSET_EVENT`: already supplied in the result booking, not preferred |
+|||
+|[[Process identifier]]|`booking.ACCESS_CODE_IN_GET_LEG`||
+|Endpoint| GET /legs/{id} | Can be used to provide dynamic tickets |
+|||
+|[[Process identifier]]|`booking.ACCESS_CODE_IN_GET_BOOKING`||
+|Endpoint| GET /bookings/{id} | not preferred, you still have to look up the leg |
+
 **Applies to**
+Public transport
+
+## TODO ##
+
 ## T16 
 [back to top](#Use-cases-T)  
 ### Description
-| MP | fetch a digital ticket at inspection time
+As a TO I want to inform the end user that the on-demand assets will arrive shortly by phone
+
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
+|[[Process identifier]] | `SUPPLIES_CALL_SERVICE`| used in combination with requiredBookingData - phone_numbers |
+
 **Applies to**
