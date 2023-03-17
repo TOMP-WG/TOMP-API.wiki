@@ -255,7 +255,7 @@ As a TO | request specific location information (like station or stop references
 |Endpoint| `POST /bookings/ ` | In the booking request specific location information with the `bookingRequest.from` and `bookingRequest.to` that contain `place` objects. (`stopReference`, `stationId` or a `physicalAddress`). |
 | [[Process identifier]] | planning.MANDATORY_FROM_STATION_ID | require mandatory from station id. |
 | [[Process identifier]] | planning .MANDATORY_TO_STATION_ID | require mandatory to station id. |
-| [[Process identifier]] | planning.MANDATORY_FROM_STOP_REFERENCE | require mandatory from stop reference (e.g stopReference: NL:S:13121110 or stopReference: BE:S:79640040). |
+| [[Process identifier]] | planning.MANDATORY_FROM_STOP_REFERENCE | require mandatory from stop reference (e.g `stopReference`: NL:S:13121110 or stopReference: BE:S:79640040). |
 | [[Process identifier]] | planning.MANDATORY_TO_STOP_REFERENCE | require mandatory to stop reference (e.g `stopReference`: NL:S:13121110 or `stopReference`: BE:S:79640040).
 | [[Process identifier]] | planning.MANDATORY_FROM_ADDRESS | require mandatory from address (e.g a taxi service might want to implement this).
 | [[Process identifier]] | planning.MANDATORY_TO_ADDRESS | require mandatory to address (e.g a taxi service might want to implement this).
