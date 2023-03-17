@@ -22,6 +22,7 @@ We will address each module, and in each module, we will enlist the known use ca
 |--|------|-----------------|-------------|
 |[TE1](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-TE#te1)|TO|Describe my implementation|facilitate external parties to use my implementation|
 |[TE2](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-TE#te2)|Broker/router/platform|request the addressee in the request ('addresssed-to' field)|deliver the request at the correct TO|
+|[TE3](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-TE#te3)|TO|inform the outer world that my backend is properly running|facilitate a trustable connection|
 
 # Planning & Booking  
 [back to top](#modules)
