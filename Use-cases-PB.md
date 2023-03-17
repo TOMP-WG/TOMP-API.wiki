@@ -269,7 +269,7 @@ Mostly bikes
 
 ## PB19 
 ### Description
-As a TO | request the age or other personal aspects | give legal ground to the booking
+As a TO | request the age or other personal aspects | give legal ground to the booking.
 
 **Implementation**
 | Type | object | remarks |
@@ -305,7 +305,7 @@ Station based operators, trains, buses. Taxi.
 
 ## PB21 
 ### Description
-As a TO | request an arrival time, the departure time is less relevant | get the traveler on time on the destination
+As a TO | request an arrival time, the departure time is less relevant | get the traveler on time on the destination.
 
 **Implementation**
 | Type | object | remarks |
@@ -320,7 +320,7 @@ All mobility not operated by the customer.
 
 ## PB22 
 ### Description
-As a TO | request a first departure time | be able to create schedules
+As a TO | request a first departure time | be able to create schedules.
 
 **Implementation**
 | Type | object | remarks |
@@ -335,7 +335,7 @@ All mobility not operated by the customer.
 
 ## PB23 
 ### Description
-As a TO | request a time window where the complete trip has to be completed in | be able to create schedules
+As a TO | request a time window where the complete trip has to be completed in | be able to create schedules.
 
 **Implementation**
 | Type | object | remarks |
@@ -349,18 +349,186 @@ All mobility not operated by the customer.
 
 [back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
+**TODO:**
 
+## PB24
+### Description
+As a TO | tell the MP that assets are opened up directly after booking it | reduce actions (see T5).
 
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `API` | remark. |
 
+**Applies to**
 
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
+## PB25
+### Description
+As a TO | inform where to find the ticket or access information | make it possible to inspect it.
 
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `API` | remark. |
 
+**Applies to**
 
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
+## PB26
+### Description
+As a TO | inform about the format of the tickets/access codes | to make it possible to open gates, assets, etc.
 
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `API` | remark. |
 
+**Applies to**
 
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
+## PB27
+### Description
+As a TO | offer a trip with a fixed price | to sell the leg
 
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `API` | remark. |
 
+**Applies to**
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
+## PB28
+### Description
+As a TO | offer a trip with a flexible price related to the distance | to sell the leg
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `API` | remark. |
+
+**Applies to**
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
+## PB29
+### Description
+As a TO | offer a trip with a flexible price related to the usage time | to sell the leg
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `API` | remark. |
+
+**Applies to**
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
+## PB30
+### Description
+As a TO | offer a trip with a scaled price | to sell the leg
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `API` | remark. |
+
+**Applies to**
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
+## PB31
+### Description
+As a TO | offer a trip with a capped price | to sell the leg
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `API` | remark. |
+
+**Applies to**
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
+## PB32
+### Description
+As a TO | offer a trip with an estimated price | to sell the leg
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `API` | remark. |
+
+**Applies to**
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
+## PB33
+### Description
+As a customer | pick a bike without having to first book it | use it
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `API` | remark. |
+
+**Applies to**
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
+## PB34
+### Description
+As a customer |
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `API` | remark. |
+
+**Applies to**
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
+## PB35
+### Description
+As a MP |
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `API` | remark. |
+
+**Applies to**
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
+## PB36
+### Description
+As a customer |
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `API` | remark. |
+
+**Applies to**
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
+## PB37
+### Description
+As a customer |
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `API` | remark. |
+
+**Applies to**
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
