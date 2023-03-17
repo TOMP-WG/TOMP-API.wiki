@@ -80,6 +80,8 @@ We will address each module, and in each module, we will enlist the known use ca
 |[T16](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t16)|TO|inform the end user that the on-demand assets will arrive shortly by phone|perform a good user experience|
 |[T17](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t17)|TO|request proof of a correct off-boarding process|have proof of corrrect usage|
 |[T18](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t18)|TO|inform the MP of the events during the trip|control the process on TO side (likely taxi/on-demand scenario)|
+|[T19](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t19)|TO|give instructions to the end user|instruct how to operate the asset|
+|[T20](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t19)|TO|supply sales information to the end user|inform e.g. upcoming reductions|
 
 # Operator Information  
 [back to top](#modules)
