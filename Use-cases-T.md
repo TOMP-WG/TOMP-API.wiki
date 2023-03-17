@@ -1,21 +1,37 @@
 # Use cases Trip execution
-For the complete list of use cases, see [[Use cases]].
+[[Use cases]] > Use cases Trip execution
 
 ## T1
+[back to top](#Use-cases-T)
 ### Description
-T1 | MP | open a internet controlled bike | let the traveler us it
-**Implementation**
+As an MP I want to request the TO to open an asset, like a bike, so the end user can start using it. Instructions can be shown in advance. (See T16)
+
+**Implementation**  
 | Type | object | remarks |
 |---|---|---|
-**Applies to**
+|Endpoint| POST /legs/{id}/events | Operation: SET_IN_USE|
+|[[Process Identifier]]| `tripExecution.LOCK_UNLOCK_REMOTELY` | to indicate that it must be opened remotely by the TO |
+
+**Applies to**  
+Bike, scooters, shared-cars, PT gates
 
 ## T2 
+[back to top](#Use-cases-T)  
 ### Description
-As an MP I would like to open a internet bike with Bluetooth lock in order to let the traveler us it
-**Implementation**
+As an MP I would like to open a bike with Bluetooth lock in order to let the traveler us it. Bluetooth operations are nowadays done using SDK or external app solutions.
+
+**Implementation**  
 | Type | object | remarks |
 |---|---|---|
+|Endpoint| POST /legs/{id}/events | Operation: SET_IN_USE|
+|[[Process Identifier]]| `tripExecution.LOCK_UNLOCK_APP` | to indicate that it must be opened by an app |
+|[[Process Identifier]]| `tripExecution.LOCK_UNLOCK_BLUETOOTH` | in case the Bluetooth operations are known by the MP |
+|[[Process Identifier]]| `tripExecution.LOCK_UNLOCK_OWN_SDK` | requires that the MP app has the SDK incorporated |
+|[[Process Identifier]]| `tripExecution.LOCK_UNLOCK_DEEPLINK` | requires that the end user installs (automatically) the app of the TO to unlock/lock the asset |
+
 **Applies to**
+
+
 T3 | MP | close an asset without ending the leg | let the user pause
 **Implementation**
 | Type | object | remarks |
@@ -81,3 +97,9 @@ T15 | MP | fetch a digital ticket at inspection time
 | Type | object | remarks |
 |---|---|---|
 **Applies to**
+T15 | MP | fetch a digital ticket at inspection time
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+**Applies to**
+
