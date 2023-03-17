@@ -62,7 +62,7 @@ We will address each module, and in each module, we will enlist the known use ca
 [back to top](#modules)
 |ID| As a | I would like to | In order to |
 |--|------|-----------------|-------------|
-|[T1](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t1)|MP|open a internet controlled bike|let the traveler us it|
+|[T1](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t1)|MP|open a internet controlled asset|let the traveler us it|
 |[T2](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t2)|MP|open a bike with Bluetooth lock|let the traveler us it|
 |[T3](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t3)|MP|close an asset without ending the leg|let the user pause|
 |[T4](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t4)|MP|close an asset with ending the leg|let the user end the leg|
