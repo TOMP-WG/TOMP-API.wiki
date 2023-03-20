@@ -4,12 +4,13 @@ On this page, we will try to describe the relevant use cases per modality, so yo
 
 |Modality|Must|Should|Could|Would|Remark|
 |---|---|---|---|---|---|
-|Bike|||||
-|Scooter|||||
-|Taxi|||||
-|Train|||||
-|Bus|||||
-|Shared-car|||||
-|On-demand service|||||
+|Bike|PB1, PB13 *or* PB14|PB3, PB16|PB4, PB15|PB8|
+|Scooter|PB1, PB13 *or* PB14|PB3, PB16|PB, PB154|PB8|
+|Taxi|PB1, PB2, PB12|PB3, PB6, PB17|PB4, PB7, PB9, PB10, PB11|PB8|
+|Train|PB1, PB2, PB12|PB3, PB5, PB6, PB7, PB17|PB4|PB8|
+|Bus|PB1|PB3, PB5, PB6, PB12, PB17|PB4, PB7|PB8|
+|Parking spot|PB1|PB3, PB13, PB17|PB4, PB5|PB8|
+|Shared-car|PB1, PB2|PB3|PB4, PB6, PB15|PB7, PB8, PB16|
+|On-demand service|PB1|PB3|PB4, PB6|PB7, PB8|
 
 
