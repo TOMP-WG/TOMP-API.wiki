@@ -201,7 +201,7 @@ As a TO I would like to inform you that you can find my assets in specific locat
 |Process identifier| planning.LOCATION_BASED | |
 
 **Applies to**
-Station based operators, trains, buses, (taxis), off-street parking, ..
+Station-based operators, trains, buses, (taxis), off-street parking, ..
 
 [back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
@@ -269,7 +269,7 @@ Mostly bikes
 
 ## PB19 
 ### Description
-As a TO | request the age or other personal aspects | give legal ground to the booking.
+As a TO I would like to  request the age or other personal aspects in order to give legal ground to the booking.
 
 **Implementation**
 | Type | object | remarks |
@@ -285,7 +285,7 @@ e.g Age restricted mobility: Car, E-bike, scooter.
 
 ## PB20 
 ### Description
-As a TO | request specific location information (like station or stop references, exact street address, ..) | avoid problems at the pick up or drop off locations
+As a TO I would like to request specific location information (like station or stop references, exact street address, ..) in order to avoid problems at the pickup or drop off locations
 
 **Implementation**
 | Type | object | remarks |
@@ -305,7 +305,7 @@ Station based operators, trains, buses. Taxi.
 
 ## PB21 
 ### Description
-As a TO | request an arrival time, the departure time is less relevant | get the traveler on time on the destination.
+As a TO I would like to  request an arrival time, the departure time is less relevant in order to get the traveler on time on the destination.
 
 **Implementation**
 | Type | object | remarks |
@@ -320,7 +320,7 @@ All mobility not operated by the customer.
 
 ## PB22 
 ### Description
-As a TO | request a first departure time | be able to create schedules.
+As a TO I would like to  request a first departure time in order to be able to create schedules.
 
 **Implementation**
 | Type | object | remarks |
@@ -335,7 +335,7 @@ All mobility not operated by the customer.
 
 ## PB23 
 ### Description
-As a TO | request a time window where the complete trip has to be completed in | be able to create schedules.
+As a TO I would like to  request a time window where the complete trip has to be completed in in order to be able to create schedules.
 
 **Implementation**
 | Type | object | remarks |
@@ -353,7 +353,7 @@ All mobility not operated by the customer.
 
 ## PB24
 ### Description
-As a TO | tell the MP that assets are opened up directly after booking it | reduce actions (see T5).
+As a TO I would like to  tell the MP that assets are opened up directly after booking it in order to reduce actions (see T5).
 
 **Implementation**
 | Type | object | remarks |
@@ -367,7 +367,7 @@ Locked share mobility (e.g shared bike that needs to be unlocked)
 
 ## PB25
 ### Description
-As a TO | inform where to find the ticket or access information | make it possible to inspect it.
+As a TO I would like to inform where to find the ticket or access information in order to make it possible to inspect it.
 
 **Implementation**
 | Type | object | remarks |
@@ -380,7 +380,7 @@ As a TO | inform where to find the ticket or access information | make it possib
 
 ## PB26
 ### Description
-As a TO | inform about the format of the tickets/access codes | to make it possible to open gates, assets, etc.
+As a TO I would like to inform about the format of the tickets/access codes in order to to make it possible to open gates, assets, etc.
 
 **Implementation**
 | Type | object | remarks |
@@ -393,7 +393,7 @@ As a TO | inform about the format of the tickets/access codes | to make it possi
 
 ## PB27
 ### Description
-As a TO | offer a trip with a fixed price | to sell the leg
+As a TO I would like to  offer a trip with a fixed price in order to to sell the leg
 
 **Implementation**
 | Type | object | remarks |
@@ -406,7 +406,7 @@ As a TO | offer a trip with a fixed price | to sell the leg
 
 ## PB28
 ### Description
-As a TO | offer a trip with a flexible price related to the distance | to sell the leg
+As a TO I would like to  offer a trip with a flexible price related to the distance in order to to sell the leg
 
 **Implementation**
 | Type | object | remarks |
@@ -419,7 +419,7 @@ As a TO | offer a trip with a flexible price related to the distance | to sell t
 
 ## PB29
 ### Description
-As a TO | offer a trip with a flexible price related to the usage time | to sell the leg
+As a TO I would like to offer a trip with a flexible price related to the usage time in order to to sell the leg
 
 **Implementation**
 | Type | object | remarks |
@@ -432,7 +432,7 @@ As a TO | offer a trip with a flexible price related to the usage time | to sell
 
 ## PB30
 ### Description
-As a TO | offer a trip with a scaled price | to sell the leg
+As a TO I would like to  offer a trip with a scaled price in order to to sell the leg
 
 **Implementation**
 | Type | object | remarks |
@@ -445,7 +445,7 @@ As a TO | offer a trip with a scaled price | to sell the leg
 
 ## PB31
 ### Description
-As a TO | offer a trip with a capped price | to sell the leg
+As a TO I would like to offer a trip with a capped price in order to sell the leg
 
 **Implementation**
 | Type | object | remarks |
@@ -458,7 +458,7 @@ As a TO | offer a trip with a capped price | to sell the leg
 
 ## PB32
 ### Description
-As a TO | offer a trip with an estimated price | to sell the leg
+As a TO I would like to offer a trip with an estimated price in order to sell the leg
 
 **Implementation**
 | Type | object | remarks |
@@ -471,7 +471,7 @@ As a TO | offer a trip with an estimated price | to sell the leg
 
 ## PB33
 ### Description
-As a customer | pick a bike without having to first book it | use it
+As a customer I would like to pick a bike without having to first book it in order to use it
 
 **Implementation**
 | Type | object | remarks |
