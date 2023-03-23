@@ -8,8 +8,8 @@ The end-user has found a specific asset on the street (like a free parking spot,
 | Type | object | remarks |
 |---|---|---|
 |Endpoint| `POST /bookings/one-stop`| result.status = CONFIRMED (in case of AUTO_COMMIT) or PENDING (otherwise) |
-|Process identifier| booking.ONE_STOP ||
-|Process identifier| booking.AUTO_COMMIT | don't use this one in case you want to provide a 2-phase booking, see [PB3](#pb3) |
+|[[Process identifier]]| booking.ONE_STOP ||
+|[[Process identifier]]| booking.AUTO_COMMIT | don't use this one in case you want to provide a 2-phase booking, see [PB3](#pb3) |
 
 **Applies to**
 Mostly public transport & free-floating/zone-floating shared mobility providers (e.g. bikes, scooters, cars). But also parking operators. Actually, everything I can book 'here-and-now'.
@@ -25,8 +25,8 @@ As a TO, you want to be able to serve multiple options for a trip request. Like 
 |---|---|---|
 |Endpoint| `POST /planning/offers`| provides the bookable options |
 |Endpoint| `POST /bookings`| book one of the options,  result.status = CONFIRMED (in case of AUTO_COMMIT) or PENDING (otherwise)  |
-|Process identifier| booking.NORMAL ||
-|Process identifier| booking.AUTO_COMMIT | don't use this one in case you want to provide a 2-phase booking, see [PB3](#pb3) |
+|[[Process identifier]]| booking.NORMAL ||
+|[[Process identifier]]| booking.AUTO_COMMIT | don't use this one in case you want to provide a 2-phase booking, see [PB3](#pb3) |
 
 **Applies to**
 All
@@ -126,7 +126,7 @@ As a TO I would like to respond to a booking request, although I'm not completel
 |---|---|---|
 |Endpoint| `POST /planning/offer` | returns options |
 |Endpoint| `POST /bookings/` | result: the status of the booked option is 'CONDITIONAL_CONFIRMED' |
-|Process identifier| booking.POSTPONED_COMMIT | to indicate this process flow |
+|[[Process identifier]]| booking.POSTPONED_COMMIT | to indicate this process flow |
 
 **Applies to**
 Taxi
@@ -141,7 +141,7 @@ As a TO I would like to confirm that the booking is confirmed in order to make t
 | Type | object | remarks |
 |---|---|---|
 |Endpoint| `POST /bookings/{id}/events` | operation: COMMIT, `SENT BY THE TO TO THE MP!`, the status of the booking will be 'CONFIRMED' |
-|Process identifier| booking.POSTPONED_COMMIT | to indicate this process flow |
+|[[Process identifier]]| booking.POSTPONED_COMMIT | to indicate this process flow |
 
 **Applies to**
 MP that wants to use taxis
@@ -156,7 +156,7 @@ As a TO I would like to tell that the booking is NOT confirmed in order to give 
 | Type | object | remarks |
 |---|---|---|
 |Endpoint| `POST /bookings/{id}/events` | operation: DENY, `SENT BY THE TO TO THE MP!`, the status of the booking will be 'RELEASED' |
-|Process identifier| booking.POSTPONED_COMMIT | to indicate this process flow |
+|[[Process identifier]]| booking.POSTPONED_COMMIT | to indicate this process flow |
 
 **Applies to**
 MP that wants to use taxis
@@ -170,7 +170,7 @@ As a TO I would like to inform that you can book my assets in the future in orde
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Process identifier| planning.PLANNING_BASED | 'departureTime' can be 'now', it doesn't require to be in the far future. |
+|[[Process identifier]]| planning.PLANNING_BASED | 'departureTime' can be 'now', it doesn't require to be in the far future. |
 
 **Applies to**
 Shared cars, trains, buses, bikes, ..
@@ -184,7 +184,7 @@ As a TO I would like to inform you that you can find my assets on a map for dire
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Process identifier| planning.ASSET_BASED | |
+|[[Process identifier]]| planning.ASSET_BASED | |
 
 **Applies to**
 Bike, scooter operators, street parking
@@ -198,7 +198,7 @@ As a TO I would like to inform you that you can find my assets in specific locat
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Process identifier| planning.LOCATION_BASED | |
+|[[Process identifier]]| planning.LOCATION_BASED | |
 
 **Applies to**
 Station-based operators, trains, buses, (taxis), off-street parking, ..
@@ -212,7 +212,7 @@ As a TO I would like instruct that you have to supply an estimated distance you 
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Process identifier| planning.USE_ESTIMATED_DISTANCE | |
+|[[Process identifier]]| planning.USE_ESTIMATED_DISTANCE | |
 
 **Applies to**
 Shared cars, e-bikes
@@ -226,12 +226,12 @@ As a TO I would like to inform you how you can discover the asset's identifying 
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Process identifier| planning.BLUETOOTH_SCAN | using a Bluetooth scan, you can find nearby assets and their IDs. Supply these in the field 'use_assets'.  |
-|Process identifier| planning.QR_SCAN | The ID of the asset can be found in a QR code on the asset. Supply the QR code content in the field 'use_assets'.|
-|Process identifier| planning.NFC_SCAN | The ID of the asset can be found using NFC. Supply the NFC content in the field 'use_assets'.|
-|Process identifier| planning.BARCODE_SCAN | The ID of the asset can be found in the barcode on the asset. Supply the barcode content in the field 'use_assets'.|
-|Process identifier| planning.MANUAL_ENTRY | The ID of the asset can be found somewhere on the asset, to be entered manually in the app. Supply the entered code in the field 'use_assets'.|
-|Process identifier| planning.EXACT_ID | The ID of the asset can be found in the data that is supplied for the map (/available-assets). Supply the ID in the field 'use_assets'.|
+|[[Process identifier]]| planning.BLUETOOTH_SCAN | using a Bluetooth scan, you can find nearby assets and their IDs. Supply these in the field 'use_assets'.  |
+|[[Process identifier]]| planning.QR_SCAN | The ID of the asset can be found in a QR code on the asset. Supply the QR code content in the field 'use_assets'.|
+|[[Process identifier]]| planning.NFC_SCAN | The ID of the asset can be found using NFC. Supply the NFC content in the field 'use_assets'.|
+|[[Process identifier]]| planning.BARCODE_SCAN | The ID of the asset can be found in the barcode on the asset. Supply the barcode content in the field 'use_assets'.|
+|[[Process identifier]]| planning.MANUAL_ENTRY | The ID of the asset can be found somewhere on the asset, to be entered manually in the app. Supply the entered code in the field 'use_assets'.|
+|[[Process identifier]]| planning.EXACT_ID | The ID of the asset can be found in the data that is supplied for the map (/available-assets). Supply the ID in the field 'use_assets'.|
 
 **Applies to**
 Scooters, bikes, buses, parking
@@ -260,7 +260,7 @@ As a TO I would like to request neglectable time between the offer I serve and t
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Process identifier| planning.ATOMIC_PLANNING_AND_BOOKING | |
+|[[Process identifier]]| planning.ATOMIC_PLANNING_AND_BOOKING | |
 
 **Applies to**
 Mostly bikes
