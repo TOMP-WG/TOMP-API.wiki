@@ -7,7 +7,6 @@ _But, on the other hand, in a peer-2-peer solution, EVERY ENDPOINT can be used o
 # What do I have to implement on TO side?
 As said before, the endpoints to implement are depending on your modality and the [[use cases]] you want to support. To help you out, we've enlisted -per module- for each modality the use cases and classified them. To implement a MVP on TO side, you have to implement the MUST use cases at first.
 
-* [Examples](#examples)
 * [Plan & book](#plan--book) Required, unless agreed differently in a peer-2-peer solution
 * [Trip execution](#Trip-execution) Required, except when using deeplink solutions or in case of PT with static tickets
 * [Operator information](#operator-information) Optional, can be exchanged with other standards
@@ -15,7 +14,7 @@ As said before, the endpoints to implement are depending on your modality and th
 * [Payment](#payment) Required in an ecosystem/dataspace
 * [Support](#support) Optional
 
-## Examples
+## Some examples
 How should you read these tables? Go over the modules, look at your modality, and pick the 'MUST' use cases as first as your minimal viable product. Two examples:
 
 ### Bus
@@ -38,7 +37,7 @@ Summarized, you have to implement TE1, PB1 and PB13, T1 and T4. This will end up
 * T4: `POST /legs/{id}/events` - FINISH
 
 ## Plan & Book
-This module is required.
+This module is required unless agreed on in a peer-2-peer solution. If you look at the 'MUST' column, you'll find out that an MVP can be arranged with 2 use cases to implement. This will result in 1, 2, or sometimes 3 endpoints to implement.
 
 |Modality|Must|Should|Could|Would|
 |---|---|---|---|---|
@@ -52,7 +51,7 @@ This module is required.
 |On-demand service|PB1|PB3|PB4, PB6|PB7, PB8|
 
 ## Trip execution
-This module is required when cooperating in an ecosystem/dataspace, or can be used in a peer-2-peer solution. 
+This module is required, except when using deeplink solutions or in case of PT with static tickets. An MVP must contain one or two use cases, depending on the modality. It will result in one or two endpoints.
 
 |Modality|Must|Should|Could|Would|
 |---|---|---|---|---|
@@ -66,13 +65,13 @@ This module is required when cooperating in an ecosystem/dataspace, or can be us
 |On-demand service|T18|T4, T6, T7, T12, T13, T16, T19|T5, T10, T17, T20|T9|
 
 ## Operator information
-This module is required when cooperating in an ecosystem/dataspace, or can be used in a peer-2-peer solution. 
+This module is required when cooperating in an ecosystem/dataspace, or can be used in a peer-2-peer solution. An MVP on this module, contains at least the `available-assets` endpoint.
 
 * use an external standard (NeTEx, GBFS, ..)  
 * OR you implement everything, with this priority:
   * available-assets
   * pricing-plans
-  * stations (if you have any, or hubs)
+  * stations (if you do have stations or hubs)
   * regions
   * information
   * operating-calendar & hours
@@ -90,15 +89,14 @@ Possible external standards
 |On-demand services| GBFS, GTFS-GOFS, IXSI5 |
 
 ## Techical
-This one is quite simple and independent of the modality. When acting in an ecosystem/dataspace, you MUST implement the 'meta' endpoint and SHOULD implement the 'ping'.
-
+This one is quite simple and independent of the modality. When acting in an ecosystem/dataspace, you MUST implement the 'meta' endpoint (MVP) and SHOULD implement the 'ping'.
 
 ## Payment
 Only applicable when cooperating in an ecosystem/data space or when you have agreed on it in a peer-2-peer solution.
-* journal-entry: MUST
+* journal-entry: MUST (MVP)
 * claim-extra-costs: SHOULD
 
 ## Support
 Only applicable when cooperating in an ecosystem/data space or when you have agreed on it in a peer-2-peer solution.
-* support: MUST
+* support: MUST (MVP)
 * support/{id}/status: SHOULD
