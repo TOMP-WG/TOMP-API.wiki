@@ -501,6 +501,8 @@ Bike
 
 [back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
+**TODO**
+
 ## PB34
 ### Description
 As a customer, I would like to be able to rent an asset even though I don't know when I want to return it in order to use it.
