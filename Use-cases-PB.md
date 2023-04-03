@@ -510,9 +510,10 @@ As a customer, I would like to be able to rent an asset even though I don't know
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Endpoint| `API` | remark. |
+|Endpoint| `POST /bookings/one-stop` | The concept 'booking' relates as well to direct sales (being able to use it directly) as to reservation. If no arrivalTime is given the time the user intends to stop using the asset (implicit request for arrival guarantee) |
 
-**Applies to**  
+**Applies to**
+Shared mobilities
 
 [back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
@@ -523,7 +524,7 @@ As a MP I want to be able to book parking spaces via TOMP to use it.
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Endpoint| `API` | remark. |
+|Endpoint| `POST /bookings` | Check if the TO provides parking spaces you can book with `/operator/information` and read the systeminformation -> productType. If it has parking you can book parking space with this TO through the `POST /bookings` endpoint and the ID the TO provided.|
 
 **Applies to**  
 
