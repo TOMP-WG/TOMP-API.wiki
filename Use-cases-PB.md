@@ -524,9 +524,11 @@ As a MP I want to be able to book parking spaces via TOMP to use it.
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Endpoint| `POST /bookings` | Check if the TO provides parking spaces you can book with `/operator/information` and read the systeminformation -> productType. If it has parking you can book parking space with this TO through the `POST /bookings` endpoint and the ID the TO provided.|
+|Endpoint| `GET /operator/information` | Check if the TO provides parking spaces you can book and read the systeminformation -> productType. If it has parking you can book parking space with this TO through the `POST /bookings` endpoint and the ID the TO provided.|
+|Endpoint| `POST /bookings` | Use this API to book the parking space you found with the API above. |
 
-**Applies to**  
+**Applies to**
+Parking
 
 [back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
@@ -537,9 +539,11 @@ As a customer I would like to book a bike in a storage facility (with charging c
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Endpoint| `API` | remark. |
+|Endpoint| `/oparator/stations` | Get the station information of the operator. In this case you will be looking for systeminformation -> isChargingStation to be true.|
+|Endpoint| `POST /bookings` | Use this API to make a booking for the station that contains a charging station you found in the API above.|
 
-**Applies to**  
+**Applies to**
+Electric vehicles
 
 [back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
@@ -550,8 +554,9 @@ As a customer I would like to return the bike of PB36 to another storage facilit
 **Implementation**
 | Type | object | remarks |
 |---|---|---|
-|Endpoint| `API` | remark. |
+|Endpoint| `/legs/{id}/events` | In the legEvent -> asset give a different station than the home station id. |
 
 **Applies to**  
+Bike
 
 [back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
