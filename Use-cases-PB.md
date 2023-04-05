@@ -117,6 +117,17 @@ Every operator using dynamic pricing.
 
 [back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
 
+## PB8A
+### Description  
+As an MP I would like to inform the TO in my booking request about the precise details of my trip plan (from a trip planner), including leg details and personal “extras” (half-price card, etc.) in order to enable the TO to compute an offer for the given trip plan, including an accurate price matching my personal extras.
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /planning/offer` | In the offer request the cards can be supplied in the travelers > cardTypes (you don't supply the card numbers, that's something you have to do in the booking request). |
+|Endpoint| `POST /bookings` | In the booking request you can supply the required information in the customer object (cards). **Remark** there is a problem until v1.4, you cannot supply cards for accompanying travelers. |
+
+
 ## PB9 
 ### Description
 As a TO I would like to respond to a booking request, although I'm not completely convinced I can guarantee it (the so-called postponed commit scenario) in order to get some time to arrange everything needed to deliver the service.
