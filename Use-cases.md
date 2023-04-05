@@ -28,6 +28,7 @@ We will address each module, and in each module, we will enlist the known use ca
 |[PB6](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb6)|MP|be able to communicate that the traveler is less abled|request a smooth ride, with assistance if needed|
 |[PB7](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb7)|MP|indicate that the traveler brings along personal item(s), like a bike|facilitate that the items are transported as well|
 |[PB8](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb8)|MP|get a price indication for a personalized leg|inform the customer how much it will take to get there|
+|[PB8A](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb8a)|MP|Inform the TO in my booking request about the precise details of my trip plan (from a trip planner), including leg details and personal “extras” (half-price card, etc.)|enable the TO to compute an offer for the given trip plan, including an accurate price matching my personal extras.|
 |[PB9](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb9)|TO|react on a booking, although I'm not completely convinced  I can guarantee it (the so-called `postponed commit scenario`)|get some time to arrange everything needed to deliver the service|
 |[PB10](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb10)|TO|inform that the booking is confirmed|make the customer happy (related to PB9)|
 |[PB11](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb11)|TO|inform that the booking is NOT confirmed|give the MP/reseller time to arrange something else (related to PB9)|
@@ -105,6 +106,10 @@ We will address each module, and in each module, we will enlist the known use ca
 |[P4](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-P#p4)|TO|request a deposit up forehand|have a financial backup for the trip|
 |[P5](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-P#p5)|TO|request direct payment after finishing the trip|get paid instantly|
 |[P6](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-P#p6)|TO|request upfront payment|get paid without risks|
+|P7|TO|have my invoice claim (payment details) for a given service registered by the Clearing House (CH) and the due amount paid into my clearing account|get paid ultimately for my services.|
+|P8|MP|approve an invoice claim of the TO for a given service (on behalf of one of my customers), resulting in a debit on my clearing account|pay for the service of the TO and pave the way for trip execution.|
+|P9|TO|get my credit (balance) in my clearing account transferred daily/weekly onto my bank account|ultimately have my money.|
+|P10|MP|transfer money daily/weekly into my clearing account so that the balance does not go below a prescribed minimum|pay for the services on behalf of my customers.|
 
 # Support
 [back to top](#modules)
