@@ -97,20 +97,28 @@ The trip execution is the most complex one here.
   * LOCK_UNLOCK_OWN_SDK
   * LOCK_UNLOCK_OTHER
 * USE_PREPARE_TO_INDICATE_START: the TO (taxi) will send a prepare event to the MP to indicate it started moving towards the pickup address.
-* ETA_NOTIFICATION: the TO will send ETA notifications to the MP. Whenever 'Arrived' is send as ETA message, the asset is a the pickup location. This ETA is up forehand of the trip, e.g. the taxi is coming to you and sends information about the time of arrival at YOUR pickup location. To send ETAs during the trip, use PROGRESS_NOTIFICATION.
-* PROGRESS_NOTIFICATION: the TO will send progress of the trip using POST /legs/{id}/progress
+* ETA_NOTIFICATION: the TO will send ETA notifications to the MP. Whenever 'Arrived' is sent as an ETA message, the asset is at the pickup location. This ETA is up forehand of the trip, e.g. the taxi is coming to you and sends information about the time of arrival at YOUR pickup location. To send ETAs during the trip, use PROGRESS_NOTIFICATION.
+* PROGRESS_NOTIFICATION: the TO will send the progress of the trip using POST /legs/{id}/progress
 * TO_CONTROLLED: the TO (e.g. taxi) will send the SET_IN_USE and FINISH events to the MP.
-* OFF_BOARDING_REQUIRED: The TO requires offboarding evidence in the FINISH event.
+* OFF_BOARDING_REQUIRED: The TO requires off-boarding evidence in the FINISH event.
 * SUPPLIES_CALL_SERVICE: when a telephone number is supplied at booking time, this number will be (automatically) called a few minutes in advance, before the asset arrives at the `to` location.
 * AUTO_UNLOCK: after the booking process has ended (by /bookings/{id}/events - COMMIT OR by the AUTO_COMMIT), the assets is UNLOCKED directly by the TO.
+* in some cases the location is required in the leg events. We have added these process identifiers to cope with it:
+  * LEG_EVENT_LOCATION_REQUIRED_SET_IN_USE: the location must be supplied when starting the leg
+  * LEG_EVENT_LOCATION_REQUIRED_PAUSE: the location must be supplied when pausing the leg
+  * LEG_EVENT_LOCATION_REQUIRED_OPEN_TRUNK: the location must be supplied when the trunk (/helmet box) is opened
+  * LEG_EVENT_LOCATION_REQUIRED_FINISH: the location must be supplied when the leg is ended
+  * LEG_EVENT_LOCATION_REQUIRED_TIME_EXTEND: the location must be supplied when the leg is extended in time (whenever possible of the asset)
+  * LEG_EVENT_LOCATION_REQUIRED_ASSIGN_ASSET: the location must be supplied when assigning an asset  
+  _There is no generic LEG_EVENT_LOCATION_REQUIRED process identifier: you have to be aware of what you are requesting. Sharing this information requires a need to share it (GDPR)._
 
 # Support
-Support is straight forward and doesn't need any process identifiers (yet).
+Support is straightforward and doesn't need any process identifiers (yet).
 
 # Payment
-Deposit and refunding issues must be communicated in the conditions, because it can depend on who (MP) booked the leg. The only identifier we added is 
+Deposit and refunding issues must be communicated in the conditions because it can depend on who (MP) booked the leg. The only identifier we added is 
 * CORRECTION_BY_EXTRA_COSTS: the estimated costs in the booking can directly be committed, the difference between the actual costs (calculated after the trip execution) will be communicated to the MP with a POST /payments/{id}/claim-extra-costs.
-* DEPOSIT: the TO requires a deposit before the trip can be executed. The process how to get it, is externally handled (NON-TOMP) [version 2.0]
+* DEPOSIT: the TO requires a deposit before the trip can be executed. The process of how to get it is externally handled (NON-TOMP) [version 2.0]
 * PAY_WHEN_FINISHED: the TO requires a direct payment after the trip is finished [version 2.0]
 * UPFRONT_PAYMENT: the TO requires the payment before the trip starts. [version 2.0]
 
