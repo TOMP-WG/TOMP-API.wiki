@@ -43,9 +43,9 @@ In the planning we see a few options:
 
 # Booking
 The booking process itself can be described using these process identifiers:
-* POSTPONED_COMMIT: the booking is created, but has no full commitment. The status of the booking (directly after creation) is 'CONDITIONAL_CONFIRMED'. The TO has to confirm using the POST /bookings/{id}/events - COMMIT or to deny it, using the POST /bookings/{id}/events - DENY. This is applicable when the TO has to arrange required resources to fullfil the trip. [version 2.0]  
-* ONE_STOP: a booking can be made directly, without requesting offers. This requires external information (from GBFS, GTFS, NeTEx and so on); identifiers found in these sources can be applied in the booking process. [version 2.0]
-* NORMAL: the default booking process is supported. Request offers, booking one of them and finally committing it. [version 2.0]  
+* POSTPONED_COMMIT: the booking is created, but has no full commitment. The status of the booking (directly after creation) is 'CONDITIONAL_CONFIRMED'. The TO has to confirm using the POST /bookings/{id}/events - COMMIT or to deny it, using the POST /bookings/{id}/events - DENY. This is applicable when the TO has to arrange the required resources to fulfill the trip. [version 2.0]  
+* ONE_STOP: a booking can be made directly, without requesting offers. This requires external information (from GBFS, GTFS, NeTEx and so on); identifiers found in these sources can be applied in the booking process. [version 1.4]
+* NORMAL: the default booking process is supported. Request offers, book one of them and finally commit it. [version 1.4]  
   
 When all of these process identifiers are not in the `booking` process identifiers, the `NORMAL` should be considered.
 
@@ -66,11 +66,13 @@ These can be combined with other booking process identifiers (see also [[Access 
   * ACCESS_CODE_BY_MP: the access code is created by the MP. (not yet supported).
   * ACCESS_CODE_IN_BOOKING: The QR, PDF, etc can be found in the booking result 
   * ACCESS_CODE_IN_COMMIT_EVENT: The QR, PDF, etc can be found in the commit result
-  * ACCESS_CODE_IN_PREPARE_EVENT: The QR, PDF, etc can be found in the trip execution - prepare result
-  * ACCESS_CODE_IN_ASSIGN_ASSET_EVENT: The QR, PDF, etc can be found in the result. Assigning an asset directly delivers the acces information (e.g. for   
+  * ACCESS_CODE_IN_PREPARE_EVENT: The QR, PDF, etc can be found in the trip execution - prepare the result
+  * ACCESS_CODE_IN_ASSIGN_ASSET_EVENT: The QR, PDF, etc can be found in the result. Assigning an asset directly delivers the access information (e.g. for   
 opening lockers).
   * ACCESS_CODE_IN_GET_LEG: the access code can be found in the result of GET /legs/{id}
   * ACCESS_CODE_IN_GET_BOOKING: the access code can be found in the result of GET /bookings/{id}
+
+* ALLOW_EXTEND_BOOKING_EXPIRY_TIME: this TO allows to extend the expiry time of the booking. In the header of the booking response, there is an expiry time (required). Whenever it is near this expiry time, the MP can request a new expiry time. When it has done too often, the TO can decide not to grant the request. [version 1.5]   
 
 * These are generic identifiers:
   * ATOMIC_BOOKING_UNLOCKING: the booking, commit & unlock (from the trip execution module) should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario.
