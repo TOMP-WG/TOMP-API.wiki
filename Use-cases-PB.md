@@ -530,7 +530,7 @@ Shared mobilities
 
 ## PB35
 ### Description
-As a MP I want to be able to book parking spaces via TOMP to use it.
+As an MP, I want to be able to book parking spaces via TOMP to use it.
 
 **Implementation**
 | Type | object | remarks |
@@ -545,7 +545,7 @@ Parking
 
 ## PB36
 ### Description
-As a customer I would like to book a bike in a storage facility (with charging capability) in order to use it.
+As a customer, I would like to book a bike in a storage facility (with charging capability) in order to use it.
 
 **Implementation**
 | Type | object | remarks |
@@ -560,7 +560,7 @@ Electric vehicles
 
 ## PB37
 ### Description
-As a customer I would like to return the bike of PB36 to another storage facility in order to finish the trip.
+As a customer, I would like to return the bike of PB36 to another storage facility in order to finish the trip.
 
 **Implementation**
 | Type | object | remarks |
@@ -569,5 +569,35 @@ As a customer I would like to return the bike of PB36 to another storage facilit
 
 **Applies to**  
 Bike
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
+## PB38
+### Description
+As a customer, I would like to pay for a parking session with a MaaS app in order to make use easier
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /bookings/one-stop` | In the booking request a valid (and registered) license plate must be supplied |
+|[[Process identifier]]| booking.PICK_UP_THE_BILL | The user payment will be handled by the MP, the MP will pay for the parking session to the TO |
+
+**Applies to**  
+Parking
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
+## PB39
+### Description
+As a customer, I would like to redirect the payment to the MaaS provider for the usage of an asset in order to make use easier
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /bookings/one-stop` | In the booking request a valid customer payment card & asset ID (in the 'useAssets' field) must be supplied |
+|[[Process identifier]]| booking.PICK_UP_THE_BILL | The user payment will be handled by the MP, the MP will pay for the parking session to the TO |
+
+**Applies to**  
+All, where external access methods are available to use assets (like bank cards, NFC cards, ..)
 
 [back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
