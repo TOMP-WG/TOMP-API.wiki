@@ -58,6 +58,7 @@ We will address each module, and in each module, we will enlist the known use ca
 |[PB35](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb35)|MP|want to be able to book parking spaces via TOMP|use it|
 |[PB36](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb36)|Customer|book a bike in a storage facility (with charging capability)|use it|
 |[PB37](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb37)|Customer|return the bike of PB36 to another storage facility|finish it|
+|[PB38](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb38)|Customer|want to pay a parking session with a MaaS app|make use easier|
 
 # Trip execution
 [back to top](#modules)
