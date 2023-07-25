@@ -16,24 +16,24 @@ The latest released version is Dragonfly - 1.4.1. The OpenApi (former: swagger) 
 <ul><li> [[Contribution]]
 <li> [[Participants|https://tomp-wg.org/?page_id=186]] ([[short descriptions per organisation|Participants]])
 <li> [[Reference implementation|https://github.com/TOMP-WG/TOMP-REF]] - an example Github project with implementations
-<li> [[Example implemantation|https://tomp.dat.nl]] - the running environment, just to experiment with a web client as MP. Due to Log4J issues temporary out of order. 
-<li> [[Quickstart Operator Information]] - A docker based quick start, the Operator Information can be implemented by only supplying some JSON files.</ul>
+<li> [[Example implementation|https://tomp.dat.nl]] - the running environment, just to experiment with a web client as MP. Due to Log4J issues temporarily out of order. 
+<li> [[Quickstart Operator Information]] - A docker-based quick start, the Operator Information can be implemented by only supplying some JSON files.</ul>
 </td></tr></table>
 
 # Workflow
-The actual workflow of the TOMP-API is simple. The scenario for a __planned trip__: gather information about the known TOs, create best routes, propose them to the end user, book and go! Payment as dessert.  
+The actual workflow of the TOMP-API is simple. The scenario for a __planned trip__: gather information about the known TOs, create the best routes, propose them to the end user, book and go! Payment as dessert.  
 
 If the end user __doesn't want to plan__ ("pick up and go"), the actual activity diagram stays the same, the only thing that changes is that the planning doesn't need to look for availability, but can directly request an offer for an asset, providing the asset it wants to use. This approach is also supported in (version 1.4.0 and above) the 'one-stop-booking' (a.k.a. simplified booking process).
 
 <img align="right" src="https://github.com/TOMP-WG/website/blob/master/wiki/images/planned%20trip%201.4.0.png" width="550">
 
 ## Operator information
-> Information about the operator. Where does it operate, what are its opening hours. Most of these endpoints contain static data, except for the available-assets. [[more...|Operator information]]  
+> Information about the operator. Where does it operate, and what are its opening hours? Most of these endpoints contain static data, except for the available-assets. [[more...|Operator information]]  
 
 ## Planning phase
-> The planning phase actually consists out of 1 endpoint but has 2 modes: one for the routing (returns options, without registering anything) and one for getting offers (creates offers that can be booked, with a generated id for the complete life cycle). Completely controlled by one query parameter: booking-intent. 
+> The planning phase actually consists of 1 endpoint but has 2 modes: one for the routing (returns options, without registering anything) and one for getting offers (creates offers that can be booked, with a generated id for the complete life cycle). Completely controlled by one query parameter: booking-intent. 
 * In version 1.3 this is split into the endpoints 'inquiry' and 'offer'. 
-* In version 1.4 the planning phase can be skipped when all booking information is already provided in 'static' information (using Operator Information Module or external data source, like GBFS, NeTEx or alike)
+* In version 1.4 the planning phase can be skipped when all booking information is already provided in 'static' information (using Operator Information Module or external data source, like GBFS, NeTEx or like)
 [[more...|Planning phase]] 
 
 ## Booking phase
@@ -48,7 +48,7 @@ After all the TOs have responded positively to the bookings, each TO has to be c
 > Before a leg can be started, access data can be needed. In this event, the MP requests access information or just informs the TO that the leg is going to start. This can also be used to open lockers. [[more...|Trip execution phase - prepare]]  
 
 ### Start
-> Starting a booked 'leg' is dependant on the type of transport ('modality'). A taxi company will send start information indirectly to the end user, while opening a bike will be initiated by the end-user. [[more...|Trip execution phase - start]]  
+> Starting a booked 'leg' is dependent on the type of transport ('modality'). A taxi company will send start information indirectly to the end user, while opening a bike will be initiated by the end user. [[more...|Trip execution phase - start]]  
 
 ### En route
 > While using the asset, there are all kinds of events possible. E.g. the end-user can pause the asset. [[more...|Trip execution phase - on route]]  
@@ -66,20 +66,20 @@ After all the TOs have responded positively to the bookings, each TO has to be c
 ## Per modality
 * [[Bike|How do I implement a bike operator]] - a generic scenario description for (shared) bike operators
 * [[Taxi|How do I implement a taxi operator]] - a generic scenario description for taxi operators 
-* [[Moped|How do I implement a micromobility operator]] - a generic scenario description for (shared) micro-mobility operators 
+* [[Moped|How do I implement a micro-mobility operator]] - a generic scenario description for (shared) micro-mobility operators 
 * [[Train|How do I implement a public transport operator]] - a generic scenario description for PT operators
 * [[Metro|How do I implement a public transport operator]] - a generic scenario description for PT operators
 * [[Bus|How do I implement a public transport operator]] - a generic scenario description for PT operators
-* [[Parking facility|How do I implement a parking facility (offstreet)]] - a generic scenario description for Parking facilities
+* [[Parking facility|How do I implement a parking facility (off street)]] - a generic scenario description for Parking facilities
 * [[Shared car|How do I implement a shared car operator]] - a generic scenario description for shared car operators
 
 ## Other
 * [[Process identifiers|ProcessIdentifiers]] - the 'care labels', describing the specific process requirements of the TO
-* [[Specifying locations|Specify pick up or drop off locations]] - how to specify a pick-up or drop off location
+* [[Specifying locations|Specify pick up or drop off locations]] - how to specify a pick-up or drop-off location
 * [[GDPR|GDPR compliant]] - GDPR aspects
 * [[Specify Deeplink]] - how to use deep links in combination with the TOMP-API
 * [[Specify access information or inspection information]] - how to communicate tickets or access information
-* [[Offboarding process]] - how to request offboarding proof
+* [[Offboarding process]] - how to request off-boarding proof
 * [[Generating code using OpenAPI editor]] - how to generate code (tips & tricks) 
 * [[Cooperation with other standards]] - like GBFS, GTFS, NeTEx, APDS, ...
 
