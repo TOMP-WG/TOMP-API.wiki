@@ -66,11 +66,11 @@ After all the TOs have responded positively to the bookings, each TO has to be c
 ## Per modality
 * [[Bike|How do I implement a bike operator]] - a generic scenario description for (shared) bike operators
 * [[Taxi|How do I implement a taxi operator]] - a generic scenario description for taxi operators 
-* [[Moped|How do I implement a micro-mobility operator]] - a generic scenario description for (shared) micro-mobility operators 
+* [[Moped|How do I implement a micromobility operator]] - a generic scenario description for (shared) micro-mobility operators 
 * [[Train|How do I implement a public transport operator]] - a generic scenario description for PT operators
 * [[Metro|How do I implement a public transport operator]] - a generic scenario description for PT operators
 * [[Bus|How do I implement a public transport operator]] - a generic scenario description for PT operators
-* [[Parking facility|How do I implement a parking facility (off street)]] - a generic scenario description for Parking facilities
+* [[Parking facility|How do I implement a parking facility (offstreet)]] - a generic scenario description for Parking facilities
 * [[Shared car|How do I implement a shared car operator]] - a generic scenario description for shared car operators
 
 ## Other
