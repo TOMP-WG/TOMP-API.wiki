@@ -17,6 +17,6 @@ In the endpoint /operator/available-assets it's possible to list collections of 
   }
 ]
 ```
-But, if you want to facilitate displaying your assets on a map, you must of course should assets and their location. This is non-GDPR compliant if you use every time the same id or name for the same asset.
+But, if you want to facilitate displaying your assets on a map, you must of course should list assets and their locations. This is non-GDPR compliant if you use every time the same id or name for the same asset.
 
 The solution of GBFS 2.0 is also embraced by the TOMP-API: rotating asset ids. As soon a trip is ended, the asset should get a new id. This way it becomes harder to trace the bikes.
