@@ -14,7 +14,7 @@ By using these three perspectives, the chances are increased that all necessary 
 | User | Customer wanting to make a journey |
 | Maas Provider | Provider of travel advice, information, booking and invoicing |
 | Transport Operator | Owner of (any) transport assets. This can be a bike-sharing or car-sharing platform, public transport operators, taxi companies, ferry operators etc. |
-| Required for MaaS | Yes = mandatoryConditional = mandatory for some operators Optional = mandatory for no operators |
+| Required for MaaS | Yes = mandatory Conditional = mandatory for some operators Optional = mandatory for no operators |
 | Existing API description | Shows which API was used as the basis for implementing this user story. Which are mentioned in the A.3 – APIs available on the transportation ecosystem |
 | User | Competence = is the user ableConditions = is the user compliantAuthentication = confirmation of identity/profile/token |
 
