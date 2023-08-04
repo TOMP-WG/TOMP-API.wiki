@@ -2,6 +2,9 @@
 Welcome to the TOMP-API WIKI pages. This page contains the information for implementing the TOMP-API. The [[Blueprint|Introduction]] describes in free format the idea of how the TOMP API was set up.  
   
 The latest released version is Dragonfly - 1.4.1. The OpenApi (former: swagger) file can be found [[here|https://github.com/TOMP-WG/TOMP-API/blob/master/TOMP-API.yaml]]. The upcoming release might be 2.0 (Q1 2024), but when needed, a version 1.5 can be released in between.
+
+### What functionality does the TOMP-API cover? 
+Look at our [[Use cases]].  
 <table style="border-width:0px"><tr style="border-width:0px"><td style="border-width:0px;min-width:50%">
 <h2>General</h2>
 <ul>
