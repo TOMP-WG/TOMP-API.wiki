@@ -2,6 +2,7 @@
 **Introduction**  
     - [[Roadmap]]  
     - [[Semantic versioning|Semantic versioning in the TOMP API]]  
+    - [[Use cases]]  
     - [[Changes per version|Changes]]  
     - [[Contribution]]  
     - [[Participants|A6 Adoption and Implementation of the TOMP API]]  
