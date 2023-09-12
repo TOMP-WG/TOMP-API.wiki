@@ -9,8 +9,8 @@ Planning based TOMP usage is the original scenario. The plannings endpoint can b
   "to": { "coordinates": {"lng": 6.169639,"lat": 52.253279} },
   "startTime": "2020-06-24T07:12:03.000Z",
   "endTime": "2020-06-24T07:20:03.000Z",
-  "travellers": 1,
-  "users": [ ... ]
+  "nrOfTravelers": 1,
+  "travelers": [ ... ]
 }
 
 (v1.1 and above)
@@ -21,8 +21,8 @@ POST https://exampleTO.com​/planning/inquiry
   "to": { "coordinates": {"lng": 6.169639,"lat": 52.253279} },
   "startTime": "2020-06-24T07:12:03.000Z",
   "endTime": "2020-06-24T07:20:03.000Z",
-  "travellers": 1,
-  "users": [ ... ]
+  "nrOfTravelers": 1,
+  "travelers": [ ... ]
 }
 
 ```
