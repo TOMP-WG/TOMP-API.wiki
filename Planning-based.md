@@ -2,7 +2,7 @@
 
 Planning based TOMP usage is the original scenario. The plannings endpoint can be called during the routing, to find out if it's likely that the TO has assets to move people from A to B at a specific time. Extra information of the end user can be provided (if requested, see [[ProcessIdentifiers]]).
 ```
-POST https://exampleTO.com​/plannings/?booking-intent=false
+(v1.0) POST https://exampleTO.com​/plannings/?booking-intent=false
 {
   "from": { "coordinates": { "lng": 6.169639,"lat": 52.253279} },
   "radius": 100,
@@ -12,6 +12,19 @@ POST https://exampleTO.com​/plannings/?booking-intent=false
   "travellers": 1,
   "users": [ ... ]
 }
+
+(v1.1 and above)
+POST https://exampleTO.com​/planning/inquiry
+{
+  "from": { "coordinates": { "lng": 6.169639,"lat": 52.253279} },
+  "radius": 100,
+  "to": { "coordinates": {"lng": 6.169639,"lat": 52.253279} },
+  "startTime": "2020-06-24T07:12:03.000Z",
+  "endTime": "2020-06-24T07:20:03.000Z",
+  "travellers": 1,
+  "users": [ ... ]
+}
+
 ```
 
 ## Request
