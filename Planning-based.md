@@ -13,7 +13,7 @@ Planning based TOMP usage is the original scenario. The plannings endpoint can b
   "travelers": [ ... ]
 }
 
-(v1.1 and above)
+(v1.3 and above)
 POST https://exampleTO.com​/planning/inquiry
 {
   "from": { "coordinates": { "lng": 6.169639,"lat": 52.253279} },
@@ -24,8 +24,8 @@ POST https://exampleTO.com​/planning/inquiry
   "nrOfTravelers": 1,
   "travelers": [ ... ]
 }
-
 ```
+When using ?booking-intent=true or /planning/offers, the IDs in the result of the booking and its legs are required! If you return only one leg per booking, use the same ID for the booking and the leg. This makes things a lot more easy in production.
 
 ## Request
 | field | required | description |
@@ -51,11 +51,11 @@ POST https://exampleTO.com​/planning/inquiry
 __Booking object__
 | field | required | description | 
 | ----- | -------- | ----------- | 
-| id | | Mandatory with booking-intent=true; A unique identifier for the TO to know this booking by |
-| from | | Departure location, can be slightly different from the requested 'from'. It is the exact location the leg will start. |
-| to | | Arrival location, can be slightly different from the requested 'to'. It is the exact location the leg will end. |
+| id | | Mandatory with booking-intent=true (or offer endpoint); A unique identifier for the TO to identify this booking |
+| from | | Departure location, can be slightly different from the requested 'from'. It is the exact location where the leg will start. |
+| to | | Arrival location, can be slightly different from the requested 'to'. It is the exact location where the leg will end. |
 | customer | | The customer, doesn't need to travel. Most likely the customer will be (one of) the traveler(s). |
 | state | | The life-cycle state of the booking (from NEW to FINISHED). NEW, PENDING, REJECTED, RELEASED, EXPIRED, CONDITIONAL_CONFIRMED, CONFIRMED, CANCELLED, STARTED, FINISHED. When returned from a planning call, the state should be NEW. When booked (result of POST /bookings/{id}), it should be PENDING, when committed (result of /bookings/{id}/events COMMIT) the status should be CONFIRMED or CONDITIONAL_CONFIRMED (see [[Postponed commit]] |
 | legs | * | an array of legs (=part of a trip by one asset). A booking can contain multiple legs (with a transfer between the legs). The first leg should have the same ID as the booking, for convenience. |
-pricing	| | The price of the trip. Can be a fixed one, but can also consist out of multiple parts (partly fixed, partly price per km, minute etc.). For each traveler in the request there should be at least one fare part (see [[Fare construction]]). |
+pricing	| | The price of the trip. Can be a fixed one, but can also consist of multiple parts (partly fixed, partly price per km, minute etc.). For each traveler in the request, there should be at least one fare part (see [[Fare construction]]). |
 | extraData | |  free format object, for specific communication between MP and TO |
