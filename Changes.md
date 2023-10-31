@@ -1,4 +1,31 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Changes]]
+
+### 1.5.0 - Dragonfly (release date: 2023/12/??)
+In this version, some extensions have been made to support the trip execution & payment even better. An exact description of the steps to be taken (like opening lockers, connecting to chargers, which event to send, etc) is added. Also, a distinction is made between fares during pauses and when travelling.  
+
+For the rest, additional fields have been added to communicate additional information between TO and MP, or to search for information on each others' side.
+
+Major extensions:
+- You can specify the atomic steps to take during OnBoarding, OffBoarding, Pausing and Resuming a trip (#480)
+- Pausing a leg without locking the asset (#498)
+- Handle a different fare when paused (#501)
+
+**Feature requests**
+- #480 Self-describing actions (added conditions & added 'steps' in meta-endpoint)
+- #481 Extend booking expiry time (added new event type)
+- #482 Required location in events (added process identifier)
+- #483 Asset replacement and early asset return (added actual times)
+- #498 Pause without locking
+- #499 Add assets in progress events
+- #500 Add filters in GET /bookings/ endpoint
+- #501 Payment in paused state
+
+**Change requests**
+- #478 stationId or regionId required in available assets (added process identifiers)
+
+**Bugs**
+- #492 The /bookings/one-stop request body is missing the callbackUrl field. 
+
 ### 1.4.0 - Dragonfly (release date: 2022/12/01)
 Major extensions:
 - The one-stop booking process for public transport and map-oriented assets (#462)
