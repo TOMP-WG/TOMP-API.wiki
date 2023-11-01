@@ -1,9 +1,11 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Changes]]
 
 ### 1.5.0 - Dragonfly (release date: 2023/12/??)
+*Improved trip execution*  
 In this version, some extensions have been made to support the trip execution & payment even better. An exact description of the steps to be taken (like opening lockers, connecting to chargers, which event to send, etc) is added. Also, a distinction is made between fares during pauses and when travelling.  
 
-For the rest, additional fields have been added to communicate additional information between TO and MP, or to search for information on each others' side.
+*Improved communication*  
+Additional fields have been added to communicate additional information between TO and MP, or to get access to information on each other's side.
 
 Major extensions:
 - You can specify the atomic steps to take during OnBoarding, OffBoarding, Pausing and Resuming a trip (#480)
