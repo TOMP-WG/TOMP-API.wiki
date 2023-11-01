@@ -29,8 +29,9 @@ Major extensions:
 - #478 stationId or regionId required in available assets (added process identifiers)
 
 **Bugs**
+- #472 /payment/journal-entry in version 1.3.0 has incomplete category enum in query parameter (textual)
 - #492 The /bookings/one-stop request body is missing the callbackUrl field. 
-- #502 Journal entries category in Swagger file is not updated
+- #502 Journal entries category in Swagger file is not updated (textual)
 
 ### 1.4.0 - Dragonfly (release date: 2022/12/01)
 Major extensions:
