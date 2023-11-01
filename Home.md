@@ -1,7 +1,7 @@
 # Introduction
 Welcome to the TOMP-API WIKI pages. This page contains the information for implementing the TOMP-API. The [[Blueprint|Introduction]] describes in free format the idea of how the TOMP API was set up.  
   
-The latest released version is Dragonfly - 1.4.1. The OpenApi (former: swagger) file can be found [[here|https://github.com/TOMP-WG/TOMP-API/blob/master/TOMP-API.yaml]]. The upcoming release might be 2.0 (Q1 2024), but when needed, a version 1.5 can be released in between.
+The latest released version is Dragonfly - 1.4.1. The OpenApi (former: swagger) file can be found [[here|https://github.com/TOMP-WG/TOMP-API/blob/master/TOMP-API.yaml]]. The upcoming release will be 1.5.0 (December 2023).
 
 ### What functionality does the TOMP-API cover? 
 Look at our [[Use cases]].  
@@ -85,9 +85,3 @@ After all the TOs have responded positively to the bookings, each TO has to be c
 * [[Offboarding process]] - how to request off-boarding proof
 * [[Generating code using OpenAPI editor]] - how to generate code (tips & tricks) 
 * [[Cooperation with other standards]] - like GBFS, GTFS, NeTEx, APDS, ...
-
-## Eco system relations
-* [[Discovery service]]
-* [[Clearing house]]
-* [[Personal data store]]
-  * [[Blockchain - Verifiable credentials]] - How the TOMP-API can be used in verifying credentials.
