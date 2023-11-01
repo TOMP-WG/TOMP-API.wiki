@@ -19,7 +19,7 @@ Major extensions:
 - #480 Self-describing actions (added conditions & added 'steps' in meta-endpoint)
 - #481 Extend booking expiry time (added new event type)
 - #482 Required location in events (added process identifier)
-- #483 Asset replacement and early asset return (added actual times)
+- #484 Asset replacement and early asset return (added actual times)
 - #498 Pause without locking
 - #499 Add assets in progress events
 - #500 Add filters in GET /bookings/ endpoint
@@ -27,6 +27,7 @@ Major extensions:
 
 **Change requests**
 - #478 stationId or regionId required in available assets (added process identifiers)
+- #489 Support additional leg event
 
 **Bugs**
 - #472 /payment/journal-entry in version 1.3.0 has incomplete category enum in query parameter (textual)
@@ -70,7 +71,7 @@ Major extensions:
 - #460 Invalid reference to older version
 
 ### 1.3.0 - Dragonfly
-We tried to keep the API backward compatible and succeeded. Major extensions are for:
+We tried to keep the API backwards compatible and succeeded. Major extensions are for:
 - alignment with GOFS (402, 399, 398, 395, 396)
 - added ancillaries (357)
 - alignment with blockchain solutions (390, 391)
