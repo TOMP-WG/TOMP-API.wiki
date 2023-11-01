@@ -1,6 +1,9 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Changes]]
 
 ### 1.5.0 - Dragonfly (release date: 2023/12/??)
+*Use cases described*  
+In the section [[Use cases]] we enlisted quite a few use cases, each of them with a clarification and how to implement it.
+
 *Improved trip execution*  
 In this version, some extensions have been made to support the trip execution & payment even better. An exact description of the steps to be taken (like opening lockers, connecting to chargers, which event to send, etc) is added. Also, a distinction is made between fares during pauses and when travelling.  
 
