@@ -30,6 +30,7 @@ Major extensions:
 
 **Bugs**
 - #492 The /bookings/one-stop request body is missing the callbackUrl field. 
+- #502 Journal entries category in Swagger file is not updated
 
 ### 1.4.0 - Dragonfly (release date: 2022/12/01)
 Major extensions:
