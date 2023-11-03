@@ -601,3 +601,17 @@ As a customer, I would like to redirect the payment to the MaaS provider for the
 All, where external access methods are available to use assets (like bank cards, NFC cards, ..)
 
 [back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
+
+## PB40
+### Description
+As a customer, I would like to travel, although I'm in a wheelchair in order to go from A to B
+
+**Implementation**
+| Type | object | remarks |
+|---|---|---|
+|Endpoint| `POST /bookings/one-stop` OR `POST /planning/offer` and `POST /bookings/` | In the booking request there must be an indication in the traveller's 'requirements' field, referring to the traveller's dictionary. In this case, HR-01. |
+
+**Applies to**  
+All, TOs should take these travel requirements into account.
+
+[back to top](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb1)
