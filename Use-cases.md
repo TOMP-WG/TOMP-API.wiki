@@ -60,6 +60,7 @@ We will address each module, and in each module, we will enlist the known use ca
 |[PB37](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb37)|Customer|return the bike of PB36 to another storage facility|finish it|
 |[PB38](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb38)|Customer|to pay a parking session with a MaaS app|make use easier|
 |[PB39](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb39)|Customer|to redirect the payment to the MaaS provider for the usage of an asset|make use easier|
+|[PB40](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb40)|Customer|travel, although I'm in a wheelchair|go from A to B|
 
 # Trip execution
 [back to top](#modules)
