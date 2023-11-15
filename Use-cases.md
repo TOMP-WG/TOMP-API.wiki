@@ -61,6 +61,8 @@ We will address each module, and in each module, we will enlist the known use ca
 |[PB38](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb38)|Customer|to pay a parking session with a MaaS app|make use easier|
 |[PB39](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb39)|Customer|to redirect the payment to the MaaS provider for the usage of an asset|make use easier|
 |[PB40](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-PB#pb40)|Customer|travel, although I'm in a wheelchair|go from A to B|
+|PB41|MP|extend the expiry time of a booking|request more time to handle operations like end-user payment|
+|PB42|TO|need the stationId or regionId when planning|have exact location(s) to use in the planning|
 
 # Trip execution
 [back to top](#modules)
@@ -87,6 +89,11 @@ We will address each module, and in each module, we will enlist the known use ca
 |[T19](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t19)|TO|give instructions to the end user|instruct how to operate the asset|
 |[T20](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t19)|TO|supply sales information to the end user|inform e.g. upcoming reductions|
 |T21|TO|give an overview to the end user of registered damage of the asset|check before using the asset (see also S4)|
+|T22|TO|specify the steps (onboarding, offboarding, pausing etc) the MP has to take to operate with me|guarantee a seamless travel|
+|T23|TO|use another fare when pausing|make the use of the asset more attractive|
+|T24|TO|pause the asset, without locking it||
+|T25|TO|make the location in the events required|know where my asset is when events occur|
+|T26|TO/MP|report e.g. the battery charge during the ride|inform the end-user when to return|
 
 # Operator Information  
 [back to top](#modules)
