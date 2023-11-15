@@ -86,6 +86,7 @@ We will address each module, and in each module, we will enlist the known use ca
 |[T18](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t18)|TO|inform the MP of the events during the trip|control the process on TO side (likely taxi/on-demand scenario)|
 |[T19](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t19)|TO|give instructions to the end user|instruct how to operate the asset|
 |[T20](https://github.com/TOMP-WG/TOMP-API/wiki/Use-cases-T#t19)|TO|supply sales information to the end user|inform e.g. upcoming reductions|
+|T21|TO|give an overview to the end user of registered damage of the asset|check before using the asset (see also S4)|
 
 # Operator Information  
 [back to top](#modules)
@@ -121,6 +122,7 @@ We will address each module, and in each module, we will enlist the known use ca
 |S1|MP|report a broken asset during usage|inform the TO to contact the end user|
 |S2|TO|ask permission to exchange the asset for another one|let the MP agree to make e.g. additional costs|
 |S3|MP|request the status of a reported issue|inform the end user|
+|S4|End user|report damage at the asset before the leg starts|avoid becoming fined|
 
 # Technical
 [back to top](#modules)
