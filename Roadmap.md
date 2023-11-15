@@ -15,14 +15,16 @@ The TOMP WG consists out of 4 sub-work groups. Each workgroup has its own roadma
 2022 Q1: version 1.3, changes to cope with MaaS ecosystem - Interoperability with GTFS-GOFS,  
          verifying personal information using blockchain.
 
-2022 Q4: (planned 1st December): version 1.4, additional functionality, dependent on requests from the market:
+2022 Q4: version 1.4, additional functionality, dependent on requests from the market:
         - simplifying the booking process (alternative booking process)
         - integration with other standards (GBFS, GTFS, NeTEx, APDS, ...)
 
-2023 (planned): version 2.0, milestone 'Elephant'. Embedding into (pan)-European MaaS ecosystems.
-        - (self) certification
-        - personal data exchange within ecosystem (eIDAS 2.0)
-        - further alignment with GBFS, GTFS, NeTEx, MDS, CDS, etc.
+2023 Q4: version 1.5, additional functionality
+        - added use case library
+        - improved trip execution (and specification of necessary steps)
+        - extra search facilities
+
+2024 (planned): version 2.0, milestone 'Elephant'. Embedding into (pan)-European MaaS ecosystems.
 
 ```
 Each API version can also contain extra functionality, but until the release of 'Elephant' we try to avoid breaking changes and they will be backward compatible with the initial release of 'Dragonfly' (1.0).
