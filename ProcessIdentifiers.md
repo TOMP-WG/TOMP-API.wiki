@@ -57,13 +57,14 @@ These can be combined with other booking process identifiers (see also [[Access 
   * ACCESS_CODE_DEEPLINK: a deep link is provided to use during the execution in "token"
   * ACCESS_CODE_AZTEC: an Aztec code is provided to use during the execution in "token"
   * ACCESS_CODE_AXA_EKEY_OTP: an EKey token is provided to use during the execution in "token"
-  * ACCESS_CODE_PHYSICAL_KEY: a description where to pick up the physical key is provided to use during the execution in "token"
+  * ACCESS_CODE_PHYSICAL_KEY: a description of where to pick up the physical key is provided to use during the execution in "token"
   * ACCESS_CODE_BARCODE: a barcode is provided to use during the execution in "token"
-  * ACCESS_CODE_HTML: a HTML page is provided to use during the execution in "token"
-* These identifiers tell you about the location of the access code:<br>
+  * ACCESS_CODE_HTML: an HTML page is provided to use during the execution in "token"
+* These identifiers tell you about the source of the access code:<br>
   * ACCESS_TICKETSTOCK: a ticket is created in the ticket stock by the TO
   * ACCESS_CODE_BY_TO: the access code is created by the TO. This is the default (not necessary to add).
   * ACCESS_CODE_BY_MP: the access code is created by the MP. (not yet supported).
+* These identifiers tell you how to obtain the access code:<br>
   * ACCESS_CODE_IN_BOOKING: The QR, PDF, etc can be found in the booking result 
   * ACCESS_CODE_IN_COMMIT_EVENT: The QR, PDF, etc can be found in the commit result
   * ACCESS_CODE_IN_PREPARE_EVENT: The QR, PDF, etc can be found in the trip execution - prepare the result
@@ -121,11 +122,11 @@ Support is straightforward and doesn't need any process identifiers (yet).
 
 # Payment
 Deposit and refunding issues must be communicated in the conditions because it can depend on who (MP) booked the leg. The only identifier we added is 
-* CORRECTION_BY_EXTRA_COSTS: the estimated costs in the booking can directly be committed, the difference between the actual costs (calculated after the trip execution) will be communicated to the MP with a POST /payments/{id}/claim-extra-costs.
+* CORRECTION_BY_EXTRA_COSTS: the estimated costs in the booking can directly be committed, and the difference between the actual costs (calculated after the trip execution) will be communicated to the MP with a POST /payments/{id}/claim-extra-costs.
 * DEPOSIT: the TO requires a deposit before the trip can be executed. The process of how to get it is externally handled (NON-TOMP) [version 2.0]
 * PAY_WHEN_FINISHED: the TO requires a direct payment after the trip is finished [version 2.0]
 * UPFRONT_PAYMENT: the TO requires the payment before the trip starts. [version 2.0]
 
 # General
-General has - for now - one process identifier, but it is an important one, since it impacts all endpoints.
+General has - for now - one process identifier, but it is an important one since it impacts all endpoints.
 * TO_OPERATOR_REQUIRED: in ALL the requests, the header 'addressed-to' field is mandatory (if this header field is specified). This is applicable when the TO is 'behind walls', like in a platform or in a broker/routing structure.
