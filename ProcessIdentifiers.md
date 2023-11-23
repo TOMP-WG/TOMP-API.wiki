@@ -72,11 +72,14 @@ opening lockers).
   * ACCESS_CODE_IN_GET_LEG: the access code can be found in the result of GET /legs/{id}
   * ACCESS_CODE_IN_GET_BOOKING: the access code can be found in the result of GET /bookings/{id}
 
-* ALLOW_EXTEND_BOOKING_EXPIRY_TIME: this TO allows to extend the expiry time of the booking. In the header of the booking response, there is an expiry time (required). Whenever it is near this expiry time, the MP can request a new expiry time. When it has done too often, the TO can decide not to grant the request. [version 1.5]  
+* ALLOW_EXTEND_BOOKING_EXPIRY_TIME: this TO allows an extension of the expiry time of the booking. In the header of the booking response, there is an expiry time (required). Whenever it is near this expiry time, the MP can request a new expiry time. When it is done too often, the TO can decide not to grant the request. [version 1.5]  
 * PICK_UP_THE_BILL: this TO takes care of all functionality, except for the payment part. When booking, there must be a valid license plate of a parked car in the 'useAssets' field. It is also possible to supply a payment method using the customer->cards. The returned booking is usually FINISHED [proposed in v1.5]. 
-* ATOMIC_BOOKING_UNLOCKING: the booking, commit & unlock (from the trip execution module) should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario. The returned booking is STARTED.
+
 * ATOMIC_BOOKING_SET_IN_USE: the booking, commit & /legs/events/ set-in-use should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario. The returned booking is STARTED.
-* AUTO_COMMIT: the booking will result in a committed booking, not expecting any /bookings/{id}/events - COMMIT message. This implies that -when canceling a chain of legs- this leg requires to CANCEL the leg.  
+* AUTO_COMMIT: the booking will result in a committed booking, not expecting any /bookings/{id}/events - COMMIT message. This implies that -when cancelling a chain of legs- this leg requires to CANCEL the leg.  
+
+
+* **Deprecated** ATOMIC_BOOKING_UNLOCKING: the booking, commit & unlock (from the trip execution module) should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario. The returned booking is STARTED.
 
 These identifiers can be used in combination (therefore there is an array of processIdentifiers in the API):
 ```
