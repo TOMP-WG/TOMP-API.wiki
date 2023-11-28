@@ -105,9 +105,9 @@ The trip execution is the most complex one here.
 * ETA_NOTIFICATION: the TO will send ETA notifications to the MP. Whenever 'Arrived' is sent as an ETA message, the asset is at the pickup location. This ETA is up forehand of the trip, e.g. the taxi is coming to you and sends information about the time of arrival at YOUR pickup location. To send ETAs during the trip, use PROGRESS_NOTIFICATION.
 * PROGRESS_NOTIFICATION: the TO will send the progress of the trip using POST /legs/{id}/progress
 * TO_CONTROLLED: the TO (e.g. taxi) will send the SET_IN_USE and FINISH events to the MP.
-* OFF_BOARDING_REQUIRED: The TO requires off-boarding evidence in the FINISH event.
+* OFF_BOARDING_REQUIRED: The TO requires off-boarding evidence in the FINISH event. __DEPRECATED__ Use the offBoarding steps [[process steps]].
 * SUPPLIES_CALL_SERVICE: when a telephone number is supplied at booking time, this number will be (automatically) called a few minutes in advance, before the asset arrives at the `to` location.
-* AUTO_UNLOCK: after the booking process has ended (by /bookings/{id}/events - COMMIT OR by the AUTO_COMMIT), the assets is UNLOCKED directly by the TO.
+* AUTO_UNLOCK: after the booking process has ended (by /bookings/{id}/events - COMMIT OR by the AUTO_COMMIT), the assets is UNLOCKED directly by the TO. __DEPRECATED__ Use the ATOMIC_BOOKING_SET_IN_USE process identifier.
 * in some cases the location is required in the leg events. We have added these process identifiers to cope with it:
   * LEG_EVENT_LOCATION_REQUIRED_SET_IN_USE: the location must be supplied when starting the leg
   * LEG_EVENT_LOCATION_REQUIRED_PAUSE: the location must be supplied when pausing the leg
