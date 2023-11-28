@@ -5,9 +5,8 @@ The booking phase is more complex: in a transactional way the MP has to book all
 ## Default workflow
 > First, the default workflow for booking is described. This is generic for every booking. Book the offer from the [[Planning phase]], for each leg in the trip, and after that, commit all the legs. [[more...|Booking phase#Default booking workflow]]  
 
-## No immediate confirmation
-> The generic flow will be changed a little to cope with TOs that cannot directly guarantee the leg ("Postponed commit scenario"). Instead of ending a booking in a `CONFIRMED` state, the state be `CONDITIONAL_CONFIRMED`. The MP has to wait for a `COMMIT` or a `DENY` from the TO side. [[more...|Cope with ‘Postponed commit’]]  
-See also [[Postponed commit in planning phase|Postponed commit]].  
+## One-stop booking
+> The one-stop booking was introduced in version 1.4, to optimize the booking flow for many operators, who don't work with offers. The 'offer' can be constructed from external sources (like GBFS, GTFS, NeTEx or many others), and in the booking request you can request a bike of a specific type or a specific asset. [[more...|Booking phase#One-stop workflow]]
 
 ## Personal data for validation
 > The TO can request personal information for validation or to check it's terms and conditions. This can be done by returning a specific condition in the planning phase, this information has to be delivered in the booking. [[more...|Cope with 'Required data']]  
@@ -18,7 +17,7 @@ See also [[Require data in planning phase|Requiring specific data]].
 
 <img align="right" src="https://github.com/TOMP-WG/website/blob/master/wiki/images/default-booking-process.png">
 
-## Default booking workflow
+### Default booking workflow
 __Step 1:__ The MP wants to book the selected leg from the planning phase. 
 ```http
 POST https://exampleTO.com/bookings/
@@ -35,7 +34,8 @@ The result must be a booking in `PENDING` state, unless it is rejected by the TO
   ...
 }
 ```
-  
+Remark: the state could also become CONFIRMED (or IN_USE) when using the process identifier `AUTO_COMMIT` (or `ATOMIC_BOOKING_SET_IN_USE`). See [[processIdentifiers]]
+
 __Step 2:__ After sending the request to all needed TO's - and they all responded positively, the MP will have to send a POST request with the operation `COMMIT` in it to change the booking-option into a real booking.
 
 ```http
@@ -59,5 +59,14 @@ POST https://exampleTO.com/bookings/746ac-48792bb-746dac3/events/
   "operation": "CANCEL"
 }
 ```
+### One-stop workflow
+The one-stop workflow uses another endpoint to book: POST /bookings/one-stop, instead of POST /bookings/. The request looks quite similar to the planning request, but additional information is required:
+- OR useAsset (to indicate which asset you want to book, like a license plate or external visible reference) OR useAssetType (derived from a routeplanner or external data sets, like GBFS' asset-types).
+- required booking information, like a driver's license or discount cards. This information is the same as normally supplied in the booking process.
+
+## No immediate confirmation
+> The generic flow will be changed a little to cope with TOs that cannot directly guarantee the leg ("Postponed commit scenario"). Instead of ending a booking in a `CONFIRMED` state, the state be `CONDITIONAL_CONFIRMED`. The MP has to wait for a `COMMIT` or a `DENY` from the TO side. [[more...|Cope with ‘Postponed commit’]]  
+See also [[Postponed commit in planning phase|Postponed commit]].  
+
 ## Objects
 The main objects in this phase are the [[BookingRequest]], the [[Booking object]] and the [[BookingOperation]].
