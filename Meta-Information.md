@@ -36,3 +36,16 @@ This is an example response:
   }
 ]
 ```
+
+# Steps
+Since version 1.5.0, we included the [[process steps]] in the meta endpoint:
+```json
+  "steps": {
+      "planning": [ { ... } ],
+      "booking": [ { ... } ],
+      "onboarding": [ { ... } ],
+      "offboarding": [ { ... } ],
+      "pausing": [ { ... } ],
+      "resuming": [ { ... } ]
+    }
+```
