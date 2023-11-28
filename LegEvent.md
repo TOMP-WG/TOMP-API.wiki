@@ -16,13 +16,13 @@ _FINISH_ will end this leg (see (4.6) in process flow) [TO and MP]
 | event | * | The 'event type', see above | 
 | comment| | free text, should match Content-Language |
 | url | | this field is only used to provide URI's containing proof for leaving the asset behind in an appropriate way, START\_FINISHING or FINISH. |
-| asset	| | the asset related to the event. Is optional, only mandatory in case of ASSIGN_ASSET |
+| asset	| | the asset related to the event. Is optional, only mandatory in case of ASSIGN_ASSET or when one of the process Identifiers starting with `LEG_EVENT_LOCATION_REQUIRED_` is used.  |
 
 ```
-POST /legs/{id}/events
-{
-  "time": "2021-04-14T15:54:58.324Z",
-  "event": "PREPARE"
-}
+POST /legs/{id}/events  
+{ "time": "2021-04-14T15:54:58.324Z", "event": "PREPARE" }
 ```
 This event could be used to indicate to the TO that the end-user is preparing to start the leg. The result can contain the needed information to open an asset.
+
+__Details__  
+See [[Process Identifiers|ProcessIdentifiers]]
