@@ -1,6 +1,6 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Changes]]
 
-### 1.5.0 - Dragonfly (release date: 2023/12/??)
+### 1.5.0 - Dragonfly (release date: 2023/12/20)
 *Use cases described*  
 In the section [[Use cases]] we enlisted quite a few use cases, each of them with a clarification and how to implement it.
 
