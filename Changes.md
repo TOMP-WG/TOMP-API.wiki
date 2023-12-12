@@ -24,6 +24,7 @@ Major extensions:
 - #499 Add assets in progress events
 - #500 Add filters in GET /bookings/ endpoint
 - #501 Payment in paused state
+- #516 Damages (see also [[Damage]])
 
 **Change requests**
 - #478 stationId or regionId required in available assets (added process identifiers)
