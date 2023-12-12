@@ -9,9 +9,9 @@ In order to be not accountable for damages already existent the user needs to ch
 
 ## Example
 ```
-        "damage": {
+"damages": [ {
             "vehicleComponent": "FRONT",
             "description": "front bumper lower grill loose",
             "pictures": [ "https://car.sharing.com/files/X16072016Z.png", "https://car.sharing.com/files/X16072016Z.png" ]
-        }
+        } ]
 ```
