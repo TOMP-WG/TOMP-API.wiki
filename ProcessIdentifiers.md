@@ -12,7 +12,7 @@ The availability endpoint has some parameters, that can be conditionally require
 When combining these labels, only ONE of them is required. For example, when you specified that the region is mandatory and the ON_SPOT is applicable as well, it doesn't mean you have to provide regionId AND the lon, lat and radius. You only have to comply with one of these requirements (but you of course may supply them all).
 
 # Planning
-The described process identifiers below actually don't describe a process flow, but the requested usage of the endpoint /plannings/.
+The described process identifiers below actually don't describe a process flow, but the requested usage of the endpoints /planning/inquiries and /planning/offers.
 In the planning we see a few options: 
 * PLANNING_BASED: the planning is made to go from A to B. The 'from' is mandatory, the 'to' is optional. Either departureTime or arrivalTime should be present. If you specify arrivalTime you should also specify 'to'.
 * ASSET_BASED: the planning is made based on an asset(s) ('I want to use this bike'). The planning request's useAssets array contains an asset id from the operator information module. This one should be accompanied by one (or multiple) of those:
