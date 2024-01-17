@@ -10,7 +10,7 @@
 ||?|for pedestrians||
 |assetClass|MODE|Any means of transport|These classes are taken from the NeTeX standard, but ALL and UNKNOWN are removed. On the other hand, OTHER and PARKING are added.|
 |assetType|VEHICLE TYPE|for things on wheels or boats||
-||TRANSPORT TYPE|for things on wheels or boats||
+||TRANSPORT TYPE|for things on wheels or boats| ? Is this really part of TM? In which MODEL?|
 ||??|the rest||
 |assetProperties|VEHICLE EQUIPMENT PROFILE|some overlap, a lot of details don't match|Aspects of an asset or assetType. Most aspects are optional and should only be used when applicable.|
 |assetAccessMethods|??|should be something like a fulfilment, but does it match?||
