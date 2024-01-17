@@ -6,11 +6,11 @@ In the TOMP-API, we allow to book assets and asset types that are specified in o
 ```json
 "endpoints": [
 { "method": "GET", "externalType": "GBFS", "path": "https://some-external.url/GBFS/vehicle_status.json",
-  "useAssets": ["vehicle_status.vehicle_id"], "status": "IMPLEMENTED" },
+  "useAssets": ["vehicle_status.vehicle_id" "visualID"], "status": "IMPLEMENTED" },
 { "method": "POST", "path": "https://some-external.url/TOMP/v1/bookings", "status": "IMPLEMENTED" }
 ]
 ```
-You indicate that the field 'useAssets' in the offer request or in the one-stop booking request can contain IDs from your GBFS file 'vehicle_status', from the field 'vehicle_id'.  
+You indicate that the field 'useAssets' in the offer request or the one-stop booking request can contain IDs from your GBFS file 'vehicle_status', from the field 'vehicle_id'. OR you can supply a visual ID on the bike. 
 
 **Example 2**: a scheduled ferry, using NeTEx to publish their operations.
 
