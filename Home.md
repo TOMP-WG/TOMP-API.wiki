@@ -5,7 +5,11 @@ The latest released version is Dragonfly - 1.5.0. The OpenApi (former: swagger) 
 
 ### What functionality does the TOMP-API cover? 
 Look at our [[Use cases]].  
-<table style="border-width:0px"><tr style="border-width:0px"><td style="border-width:0px;min-width:50%">
+
+### Work in progress
+We've started with version 2.0.0, and we have described a few guidelines to start with: [[Guidelines version 2.0.0]]
+
+<table style="border:none"><tr style="border:none"><td style="border:none;min-width:50%">
 <h2>General</h2>
 <ul>
 <li> [[Roadmap]] - the roadmap items for upcoming period
