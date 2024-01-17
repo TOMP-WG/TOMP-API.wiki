@@ -11,52 +11,52 @@ On this page we'll enlist all the known endpoints of the TOMP v1.5.0. We'll writ
 ### Planning/booking
 |Endpoint|Ideas|Decision|
 |-----------|-----------|-----|
-|POST /planning/inquiries|Is it needed? Drop it?||
-|POST /planning/offers|Make it Transmodel compliant||
-|POST /bookings/one-stop|Make it Transmodel compliant||
-|POST /bookings|Make it Transmodel compliant||
-|POST /bookings/{id}/events|Make it Transmodel compliant||
-|GET /bookings/{id}|* Make it Transmodel compliant<br>* Add reporting functionality (event log, progress, notifications, ...) ||
+|POST /planning/inquiries|Drop it||
+|POST /planning/offers|Make it Transmodel compliant<br>_POST /offers_||
+|POST /bookings/one-stop|Make it Transmodel compliant<br>_POST /bookings/one-stop_||
+|POST /bookings|Make it Transmodel compliant<br>_POST /bookings/{id}_||
+|POST /bookings/{id}/events|Make it Transmodel compliant<br>_POST /bookings/{id}/operations/{operation}_||
+|GET /bookings/{id}|* Make it Transmodel compliant<br>* Add reporting functionality (event log, progress, notifications, ...)<br>_GET /bookings/{id}_ ||
 
 ### Trip execution
 |Endpoint|Ideas|Decision|
 |-----------|-----------|-----|
 |All trip execution endpoints|Add /bookings/{id}/ in front of them to refer to a leg in a booking||
-|GET /legs/{id}/available-assets|* Make it Transmodel compliant<br>* make it also usable for seat reservation||
-|GET /legs/{id}|Incorporate it in /bookings/{id}/||
-|PUT /legs/{id}|Drop it. Altering a leg should be done using the /legs/{id}/events endpoint ||
-|POST /legs/{id}/ancillaries/{category}/{number}|* Make it Transmodel compliant OR<br> * migrate it to the /legs/{id}/events endpoint||
-|DELETE /legs/{id}/ancillaries/{category}/{number}|* Make it Transmodel compliant OR<br> * migrate it to the /legs/{id}/events endpoint||
-|POST /legs/{id}/events|Make it Transmodel compliant||
-|GET /legs/{id}/progress|Integrate it into the GET /bookings/{id}||
-|POST /legs/{id}/progress|Drop it||
-|POST /legs/{id}/confirmation|* Drop it OR<br> * migrate it to the /legs/{id}/events endpoint||
+|GET /legs/{id}/available-assets|* Make it Transmodel compliant<br>* make it also usable for seat reservation<br>_GET /bookings/{id}/legs/{lid}/available-assets_||
+|GET /legs/{id}|Incorporate it in /bookings/{id}/<br> -||
+|PUT /legs/{id}|Drop it. Altering a leg should be done using the /legs/{id}/events endpoint<br> - ||
+|POST /legs/{id}/ancillaries/{category}/{number}|* Make it Transmodel compliant OR<br> * migrate it to the /legs/{id}/events endpoint<br>_POST /bookings/{id}/legs/{lid}/operations/ADD_ANCILLARY_||
+|DELETE /legs/{id}/ancillaries/{category}/{number}|* Make it Transmodel compliant OR<br> * migrate it to the /legs/{id}/events endpoint<br>_POST /bookings/{id}/legs/{lid}/operations/REMOVE_ANCILLARY_||
+|POST /legs/{id}/events|Make it Transmodel compliant<br>_POST /bookings/{id}/legs/{lid}/operations/{operation}_||
+|GET /legs/{id}/progress|Integrate it into the GET /bookings/{id}<br>-||
+|POST /legs/{id}/progress|Drop it<br>-||
+|POST /legs/{id}/confirmation|* Drop it OR<br> * migrate it to the /legs/{id}/events endpoint<br>_POST /bookings/{id}/legs/{lid}/operations/REQUEST_CONFIRMATION_||
 
 ### Operator information
 |Endpoint|Ideas|Decision|
 |-----------|-----------|-----|
 |Almost every operator information endpoints should be dropped, start using external standards||
-|GET /operator/ping|Maintain as is||
-|GET /operator/meta|Make it Transmodel compliant||
+|GET /operator/ping|Maintain as is<br>_GET /discovery_||
+|GET /operator/meta|Make it Transmodel compliant<br>_GET /ping_||
 |others|drop||
 
 ### support
 |Endpoint|Ideas|Decision|
 |-----------|-----------|-----|
-|POST /support|Make it Transmodel compliant||
-|POST /support/{id}/status|Make it Transmodel compliant||
+|POST /support|Make it Transmodel compliant<br>_POST /bookings/{id}/legs/{lid}/support_||
+|GET /support/{id}/status|Make it Transmodel compliant<br>_GET /bookings/{id}/legs/{lid}/support_||
 
 ### payment
 |Endpoint|Ideas|Decision|
 |-----------|-----------|-----|
-|GET /payment/journal-entry|Make it Transmodel compliant||
-|POST /payment/{id}/claim-extra-costs|migrate it to /legs/{id}/events||
+|GET /payment/journal-entry|Make it Transmodel compliant<br>_GET /journal-entries_||
+|POST /payment/{id}/claim-extra-costs|migrate it to /legs/{id}/events<br>_POST /bookings/{id}/legs/{id}/operations/CLAIM_COSTS_||
 
 ### general
 |Endpoint|Ideas|Decision|
 |-----------|-----------|-----|
-|GET /bookings/{id}/notifications|merge it into the GET /bookings/{id}||
-|POST /bookings/{id}/notifications|merge it into the POST /legs/{id}/events||
+|GET /bookings/{id}/notifications|merge it into the GET /bookings/{id}<br>-||
+|POST /bookings/{id}/notifications|merge it into the POST /legs/{id}/events<br>_POST /bookings/{id}/legs/{id}/operations/NOTIFY_||
 
 # Simplifying Concepts
 We should consider renaming all concepts to Transmodel equivalents. If there are multiple candidates, we must make change proposals for Transmodel (to adopt our concept).  
@@ -75,9 +75,3 @@ We also propose to use real UUIDs instead of free format IDs. The only exception
 |Conditions|Additional conditions will be replacing some fields from the assetProperties||
 |BookingRequest|Allow multiple 'previousLegs' instead of just the previous one||
 |Error|Allow multiple errors in the results||
-| |Add new concept 'LogEntry'||
-|endpoint|Rename to serviceDescription||
-|supportStatus|Rename to supportTicket||
-|offerRequest|Rename to travelRequest or tripRequest||
-|offerResponse|Rename to travelOptionsResponse||
-
