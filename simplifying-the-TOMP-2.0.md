@@ -6,7 +6,7 @@ Secondly, we have introduced in the past versions **functionality that is hardly
 Thirdly, some concepts are needlessly complex. We'll propose **[[a more simple solution|https://github.com/TOMP-WG/TOMP-API/wiki/simplifying-the-TOMP-2.0#simplifying-concepts]]** for them. 
 
 # Endpoints 
-On this page we'll enlist all the known endpoints of the TOMP v1.5.0. We'll write our ideas on what should happen with these endpoints in version 2.0. If you have other considerations, please add them!
+On this page we'll enlist all the known endpoints of the TOMP v1.5.0. We'll write our ideas on what should happen with these endpoints in version 2.0. If you have other considerations, please [[report|https://github.com/TOMP-WG/TOMP-API/issues/new/choose]] them!
 
 ### Planning/booking
 |Endpoint|Ideas|Decision|
