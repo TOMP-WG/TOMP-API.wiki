@@ -31,7 +31,7 @@ On this page we'll enlist all the known endpoints of the TOMP v1.5.0. We'll writ
 |POST /legs/{id}/events|Make it Transmodel compliant<br>_POST /bookings/{id}/legs/{lid}/operations/{operation}_||
 |GET /legs/{id}/progress|Integrate it into the GET /bookings/{id}<br>-||
 |POST /legs/{id}/progress|Drop it<br>-||
-|POST /legs/{id}/confirmation|* Drop it OR<br> * migrate it to the /legs/{id}/events endpoint<br>_POST /bookings/{id}/legs/{lid}/operations/REQUEST_CONFIRMATION_||
+|POST /legs/{id}/confirmation|* Drop it OR<br> * migrate it to the /legs/{id}/events endpoint<br>_POST /bookings/{id}/legs/{lid}/operations/CONFIRM_REPLACE_ASSET_<br>_POST /bookings/{id}/legs/{lid}/operations/CONFIRM_START_LEG_||
 
 ### Operator information
 |Endpoint|Ideas|Decision|
