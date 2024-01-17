@@ -1,0 +1,83 @@
+# Context
+We have found out in the past few years that there are quite a few other standards out there in the (Mobility) world that are more or less related to the working field of the TOMP-API. And since our mission contains alignment as one of the key aspects, we will move towards a new version, **taking other standards into account**, not redoing/reinventing functionality that they have as well. This **[[decreases the number of endpoints|https://github.com/TOMP-WG/TOMP-API/wiki/simplifying-the-TOMP-2.0#endpoints]]** we have nowadays.  
+
+Secondly, we have introduced in the past versions **functionality that is hardly or not used**. Therefore, we want to use this page as well: we will describe here endpoints we want to drop, resulting also in a **[[decrease of endpoints|https://github.com/TOMP-WG/TOMP-API/wiki/simplifying-the-TOMP-2.0#endpoints]]**, to make it easier to understand and implement the TOMP-API.
+
+Thirdly, some concepts are needlessly complex. We'll propose **[[a more simple solution|https://github.com/TOMP-WG/TOMP-API/wiki/simplifying-the-TOMP-2.0#simplifying-concepts]]** for them. 
+
+# Endpoints 
+On this page we'll enlist all the known endpoints of the TOMP v1.5.0. We'll write our ideas on what should happen with these endpoints in version 2.0. If you have other considerations, please add them!
+
+### Planning/booking
+|Endpoint|Ideas|Decision|
+|-----------|-----------|-----|
+|POST /planning/inquiries|Is it needed? Drop it?||
+|POST /planning/offers|Make it Transmodel compliant||
+|POST /bookings/one-stop|Make it Transmodel compliant||
+|POST /bookings|Make it Transmodel compliant||
+|POST /bookings/{id}/events|Make it Transmodel compliant||
+|GET /bookings/{id}|* Make it Transmodel compliant<br>* Add reporting functionality (event log, progress, notifications, ...) ||
+
+### Trip execution
+|Endpoint|Ideas|Decision|
+|-----------|-----------|-----|
+|All trip execution endpoints|Add /bookings/{id}/ in front of them to refer to a leg in a booking||
+|GET /legs/{id}/available-assets|* Make it Transmodel compliant<br>* make it also usable for seat reservation||
+|GET /legs/{id}|Incorporate it in /bookings/{id}/||
+|PUT /legs/{id}|Drop it. Altering a leg should be done using the /legs/{id}/events endpoint ||
+|POST /legs/{id}/ancillaries/{category}/{number}|* Make it Transmodel compliant OR<br> * migrate it to the /legs/{id}/events endpoint||
+|DELETE /legs/{id}/ancillaries/{category}/{number}|* Make it Transmodel compliant OR<br> * migrate it to the /legs/{id}/events endpoint||
+|POST /legs/{id}/events|Make it Transmodel compliant||
+|GET /legs/{id}/progress|Integrate it into the GET /bookings/{id}||
+|POST /legs/{id}/progress|Drop it||
+|POST /legs/{id}/confirmation|* Drop it OR<br> * migrate it to the /legs/{id}/events endpoint||
+
+### Operator information
+|Endpoint|Ideas|Decision|
+|-----------|-----------|-----|
+|Almost every operator information endpoints should be dropped, start using external standards||
+|GET /operator/ping|Maintain as is||
+|GET /operator/meta|Make it Transmodel compliant||
+|others|drop||
+
+### support
+|Endpoint|Ideas|Decision|
+|-----------|-----------|-----|
+|POST /support|Make it Transmodel compliant||
+|POST /support/{id}/status|Make it Transmodel compliant||
+
+### payment
+|Endpoint|Ideas|Decision|
+|-----------|-----------|-----|
+|GET /payment/journal-entry|Make it Transmodel compliant||
+|POST /payment/{id}/claim-extra-costs|migrate it to /legs/{id}/events||
+
+### general
+|Endpoint|Ideas|Decision|
+|-----------|-----------|-----|
+|GET /bookings/{id}/notifications|merge it into the GET /bookings/{id}||
+|POST /bookings/{id}/notifications|merge it into the POST /legs/{id}/events||
+
+# Simplifying Concepts
+We should consider renaming all concepts to Transmodel equivalents. If there are multiple candidates, we must make change proposals for Transmodel (to adopt our concept).  
+
+## In general
+In general, we should consider adding HATEOAS links, that will allow us to see in a response what the possible next steps are. For instance, when you call POST /bookings/, the result will be a booking and a set of operations (COMMIT, CANCEL) and how to call them.  
+We also propose to use real UUIDs instead of free format IDs. The only exceptions are the external ID of e.g. GBFS.
+
+|Concept|Ideas|Decision|
+|-----------|-----------|-----|
+|Booking|Represents in most cases only 1 leg. Merge LEG and BOOKING, with an option for additional LEGs.||
+|Booking|Drop the functionality of multiple legs in one booking, it will simplify the endpoints a lot!! ||
+|AssetProperties+Asset|Merging both concepts, so you don't have an additional field 'sharedProperties'.||
+|AssetProperties|Splitting them into car, bike and other property sets, describing state, cargo and eco details.||
+|AssetType|will be a reference to external data sources||
+|Conditions|Additional conditions will be replacing some fields from the assetProperties||
+|BookingRequest|Allow multiple 'previousLegs' instead of just the previous one||
+|Error|Allow multiple errors in the results||
+| |Add new concept 'LogEntry'||
+|endpoint|Rename to serviceDescription||
+|supportStatus|Rename to supportTicket||
+|offerRequest|Rename to travelRequest or tripRequest||
+|offerResponse|Rename to travelOptionsResponse||
+
