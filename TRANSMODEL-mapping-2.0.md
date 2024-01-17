@@ -4,7 +4,7 @@
 |amountOfMoney|?FARE PRICE?|It seems the TOMP has a separate concept, where TM has incorporated it||
 |asset|VEHICLE|for things on wheels or boats||
 ||PARKING BAY|for parking||
-||CYCLE STORAGE EQUIPMENT|A specialisation of PLACE EQUIPMENT describing cycle parking equipment: e.g. bike lockers||
+||CYCLE STORAGE EQUIPMENT||A specialisation of PLACE EQUIPMENT describing cycle parking equipment: e.g. bike lockers|
 ||VEHICLE CHARGING EQUIPMENT|for charging poles||
 ||?|for a seat||
 ||?|for pedestrians||
