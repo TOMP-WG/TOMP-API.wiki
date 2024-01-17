@@ -24,7 +24,7 @@ On this page we'll enlist all the known endpoints of the TOMP v1.5.0. We'll writ
 |-----------|-----------|-----|
 |All trip execution endpoints|Add /bookings/{id}/ in front of them to refer to a leg in a booking||
 |GET /legs/{id}/available-assets|* Make it Transmodel compliant<br>* make it also usable for seat reservation<br>_GET /bookings/{id}/legs/{lid}/available-assets_||
-|GET /legs/{id}|Incorporate it in /bookings/{id}/<br> -||
+|GET /legs/{id}|Incorporate it in /bookings/{id}/ OR<br>maybe not. It contains possible HATEOAS links for each leg. In the booking it doesn't||
 |PUT /legs/{id}|Drop it. Altering a leg should be done using the /legs/{id}/events endpoint<br> - ||
 |POST /legs/{id}/ancillaries/{category}/{number}|* Make it Transmodel compliant OR<br> * migrate it to the /legs/{id}/events endpoint<br>_POST /bookings/{id}/legs/{lid}/operations/ADD_ANCILLARY_||
 |DELETE /legs/{id}/ancillaries/{category}/{number}|* Make it Transmodel compliant OR<br> * migrate it to the /legs/{id}/events endpoint<br>_POST /bookings/{id}/legs/{lid}/operations/REMOVE_ANCILLARY_||
