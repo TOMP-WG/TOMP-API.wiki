@@ -71,7 +71,7 @@ We also propose to use real UUIDs instead of free format IDs. The only exception
 |Booking|Represents in most cases only 1 leg. Merge LEG and BOOKING, with an option for additional LEGs.||
 |Booking|Drop the functionality of multiple legs in one booking, it will simplify the endpoints a lot!! ||
 |AssetProperties+Asset|Merging both concepts, so you don't have an additional field 'sharedProperties'.||
-|AssetProperties|Splitting them into car, bike and other property sets, describing state, cargo and eco details.||
+|AssetProperties|Splitting them into car, bike and other property sets, describing state, cargo and eco details. Or should we consider formalizing the using the external data formats (like GBFSproperties, NeTExproperties, etc)?||
 |AssetType|will be a reference to external data sources||
 |Conditions|Additional conditions will be replacing some fields from the assetProperties||
 |BookingRequest|Allow multiple 'previousLegs' instead of just the previous one||
