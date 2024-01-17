@@ -22,3 +22,34 @@ You indicate that the field 'useAssets' in the offer request or the one-stop boo
 ]
 ```
 The ferry operator allows you to book using the IDs of the route or routelink, when you supply and ID one of these in the field 'useAssetTypes'.
+
+## Allowed values  
+for useAssetTypes:
+```
+              # GBFS
+              "vehicle_types.vehicle_type_id",
+              # GTFS
+              "routes.route_id",
+              "trips.trip_id",
+              # NeTEx
+              "Route.id",
+              "RouteLink.id",
+              "Line.id",
+              "TimingLink.id",
+              "TimingPattern.id",
+              "ServicePattern.id",
+              "JourneyPattern.id",
+              # OSDM Online
+              "CoachLayout.layoutId::Compartment.number::PlacePosition.number"  
+```
+
+for useAssets:
+```
+              # common, identifying codes/names on assets, QR codes
+              "visualId",
+              # GBFS
+              "free_bike_status.bike_id",
+              "vehicle_status.vehicle_id"
+              # GTFS
+              # NeTEx -> spot IDs?
+```
