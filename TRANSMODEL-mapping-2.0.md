@@ -4,11 +4,11 @@
 |amountOfMoney|?FARE PRICE?|It seems the TOMP has a separate concept, where TM has incorporated it||
 |asset|VEHICLE|for things on wheels or boats||
 ||PARKING BAY|for parking||
-||CYCLE STORAGE EQUIPMENT|for bike lockers||
+||CYCLE STORAGE EQUIPMENT|A specialisation of PLACE EQUIPMENT describing cycle parking equipment: e.g. bike lockers||
 ||VEHICLE CHARGING EQUIPMENT|for charging poles||
 ||?|for a seat||
 ||?|for pedestrians||
-|assetClass|MODE||These classes are taken from the NeTeX standard, but ALL and UNKNOWN are removed. On the other hand, OTHER and PARKING are added.|
+|assetClass|MODE|Any means of transport|These classes are taken from the NeTeX standard, but ALL and UNKNOWN are removed. On the other hand, OTHER and PARKING are added.|
 |assetType|VEHICLE TYPE|for things on wheels or boats||
 ||TRANSPORT TYPE|for things on wheels or boats||
 ||??|the rest||
