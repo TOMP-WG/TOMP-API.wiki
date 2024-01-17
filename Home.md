@@ -7,7 +7,10 @@ The latest released version is Dragonfly - 1.5.0. The OpenApi (former: swagger) 
 Look at our [[Use cases]].  
 
 ### Work in progress
-We've started with version 2.0.0, and we have described a few guidelines to start with: [[Guidelines version 2.0.0]]
+We've started with version 2.0.0, and we have described a few guidelines to start with: [[Guidelines version 2.0.0]].  
+* You can also look at our ideas about [[simplifying the TOMP 2.0]], and leave your opinion about each of them!
+* Look also at the [[TRANSMODEL mapping 2.0]] exercise, where we try to map each TOMP concept to Transmodel.
+
 
 <table style="border:none"><tr style="border:none"><td style="border:none;min-width:50%">
 <h2>General</h2>
