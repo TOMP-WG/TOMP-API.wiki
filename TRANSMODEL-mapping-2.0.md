@@ -1,5 +1,5 @@
 |TOMP concept|TRANSMODEL candidate|Remarks|Description|
-|---|---|---|
+|---|---|---|---|
 |address|POSTAL ADDRESS|pretty good match, most attributes are there|street address, including number OR PO box number, eventually extended with internal reference like room number|
 |amountOfMoney|?FARE PRICE?|It seems the TOMP has a separate concept, where TM has incorporated it||
 |asset|VEHICLE|for things on wheels or boats||
