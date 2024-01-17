@@ -3,21 +3,21 @@
 |address|POSTAL ADDRESS|pretty good match, most attributes are there|street address, including number OR PO box number, eventually extended with internal reference like room number|
 |amountOfMoney|?FARE PRICE?|It seems the TOMP has a separate concept, where TM has incorporated it||
 |asset|VEHICLE|for things on wheels or boats||
-|asset|PARKING BAY|for parking||
-|asset|CYCLE STORAGE EQUIPMENT|for bike lockers||
-|asset|VEHICLE CHARGING EQUIPMENT|for charging poles||
-|asset|?|for a seat||
-|asset|?|for pedestrians||
+||PARKING BAY|for parking||
+||CYCLE STORAGE EQUIPMENT|for bike lockers||
+||VEHICLE CHARGING EQUIPMENT|for charging poles||
+||?|for a seat||
+||?|for pedestrians||
 |assetClass|MODE||These classes are taken from the NeTeX standard, but ALL and UNKNOWN are removed. On the other hand, OTHER and PARKING are added.|
 |assetType|VEHICLE TYPE|for things on wheels or boats||
-|assetType|TRANSPORT TYPE|for things on wheels or boats||
-|assetType|??|the rest||
+||TRANSPORT TYPE|for things on wheels or boats||
+||??|the rest||
 |assetProperties|VEHICLE EQUIPMENT PROFILE|some overlap, a lot of details don't match|Aspects of an asset or assetType. Most aspects are optional and should only be used when applicable.|
 |assetAccessMethods|??|should be something like a fulfilment, but does it match?||
 |bankAccount|?|||
 |booking|TRAVEL SPECIFICATION||The booking information describing the state and details of an agreed-upon trip|
-|booking|CUSTOMER PURCHASE PACKAGE||The booking information describing the state and details of an agreed-upon trip|
-|booking|SALES OFFER PACKAGE||The booking information describing the state and details of an agreed-upon trip|
+||CUSTOMER PURCHASE PACKAGE||The booking information describing the state and details of an agreed-upon trip|
+||SALES OFFER PACKAGE||The booking information describing the state and details of an agreed-upon trip|
 |bookingOperation|?||operation on the booking|
 |bookingRequest|TRIP REQUEST|Is not correct, it is a creation of a booking|A booking requested by the MP|
 |bookingState|?||The life-cycle state of the booking|
