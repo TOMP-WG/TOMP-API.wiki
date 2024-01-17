@@ -1,9 +1,10 @@
 # Context
 We have found out in the past few years that there are quite a few other standards out there in the (Mobility) world that are more or less related to the working field of the TOMP-API. And since our mission contains alignment as one of the key aspects, we will move towards a new version, **taking other standards into account**, not redoing/reinventing functionality that they have as well. This **[[decreases the number of endpoints|https://github.com/TOMP-WG/TOMP-API/wiki/simplifying-the-TOMP-2.0#endpoints]]** we have nowadays.  
 
-Secondly, we have introduced in the past versions **functionality that is hardly or not used**. Therefore, we want to use this page as well: we will describe here endpoints we want to drop, resulting also in a **[[decrease of endpoints|https://github.com/TOMP-WG/TOMP-API/wiki/simplifying-the-TOMP-2.0#endpoints]]**, to make it easier to understand and implement the TOMP-API.
+Secondly, we have introduced in the past versions **functionality that is hardly or not used**. Therefore, we want to use this page as well: we will describe here endpoints we want to drop, resulting also in a **[[decrease of endpoints|https://github.com/TOMP-WG/TOMP-API/wiki/simplifying-the-TOMP-2.0#endpoints]]**, to make it easier to understand and implement the TOMP-API.  
+This also applies to the **postponed-commit scenario**, it can be dropped.
 
-Thirdly, some concepts are needlessly complex. We'll propose **[[a more simple solution|https://github.com/TOMP-WG/TOMP-API/wiki/simplifying-the-TOMP-2.0#simplifying-concepts]]** for them. 
+Thirdly, some concepts are needlessly complex. We'll propose **[[a more simple solution|https://github.com/TOMP-WG/TOMP-API/wiki/simplifying-the-TOMP-2.0#simplifying-concepts]]** for them.  
 
 # Endpoints 
 On this page we'll enlist all the known endpoints of the TOMP v1.5.0. We'll write our ideas on what should happen with these endpoints in version 2.0. If you have other considerations, please [[report|https://github.com/TOMP-WG/TOMP-API/issues/new?assignees=&labels=&projects=&template=feature_request.md&title=%5BSIMPLIFY+REQUEST%5D+]] them!
