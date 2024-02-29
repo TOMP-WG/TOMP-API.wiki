@@ -64,15 +64,29 @@ We should consider renaming all concepts to Transmodel equivalents. If there are
 
 ## In general
 In general, we should consider adding HATEOAS links, that will allow us to see in a response what the possible next steps are. For instance, when you call POST /bookings/, the result will be a booking and a set of operations (COMMIT, CANCEL) and how to call them.  
-We also propose to use real UUIDs instead of free format IDs. The only exceptions are the external ID of e.g. GBFS.
 
 |Concept|Ideas|Decision|
 |-----------|-----------|-----|
 |Booking|Represents in most cases only 1 leg. Merge LEG and BOOKING, with an option for additional LEGs.||
 |Booking|Drop the functionality of multiple legs in one booking, it will simplify the endpoints a lot!! ||
 |AssetProperties+Asset|Merging both concepts, so you don't have an additional field 'sharedProperties'.||
-|AssetProperties|Splitting them into car, bike and other property sets, describing state, cargo and eco details. Or should we consider formalizing the using the external data formats (like GBFSproperties, NeTExproperties, etc)?||
 |AssetType|will be a reference to external data sources||
 |Conditions|Additional conditions will be replacing some fields from the assetProperties||
 |BookingRequest|Allow multiple 'previousLegs' instead of just the previous one||
 |Error|Allow multiple errors in the results||
+
+# Renaming concepts
+There are a few concepts that can be renamed (according to Transmodel wordings, _**to be discussed**_):
+* booking => travelPackage or trip (all concepts starting with 'booking' will be renamed accordingly, like bookingState => tripState)
+* legEvent => legOperation
+* connectedLegInfo => legSummary
+* assetClass => mode
+* suboperator => operator
+* fare => tariff (aka fareStructure)
+* farePart => fareStructureElement
+* address => postalAddress
+* token => travelDocument
+* condition => usageParameter
+* information => interaction
+
+Bottom line, the impact of simplifying the API will be much larger than this renaming-exercise.
