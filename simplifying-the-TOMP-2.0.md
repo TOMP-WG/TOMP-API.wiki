@@ -72,10 +72,15 @@ In general, we should consider adding HATEOAS links, that will allow us to see i
 |Booking|Represents in most cases only 1 leg. Merge LEG and BOOKING, with an option for additional LEGs.||
 |Booking|Drop the functionality of multiple legs in one booking, it will simplify the endpoints a lot!! ||
 |AssetProperties+Asset|Merging both concepts, so you don't have an additional field 'sharedProperties'.||
-|AssetType|will be a reference to external data sources||
 |Conditions|Additional conditions will be replacing some fields from the assetProperties||
 |BookingRequest|Allow multiple 'previousLegs' instead of just the previous one||
 |Error|Allow multiple errors in the results||
+|AssetType|will be a reference to an external data source||
+|Station|will be a reference to an external data source (it already was, made it explicit)||
+|Stop|will be a reference to an external data source (it already was, made it explicit)||
+|Region|will be a reference to an external data source||
+|Requirement|will be a reference to an external data source (it already was, made it explicit)||
+|Asset|will remain as a concept, but can be supported/extended using an external data source||
 
 # Renaming concepts
 There are a few concepts that can be renamed (according to Transmodel wordings, _**to be discussed**_):
