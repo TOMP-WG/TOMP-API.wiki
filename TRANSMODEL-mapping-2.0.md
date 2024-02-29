@@ -12,7 +12,7 @@
 ||SITE ELEMENT|for everything geographical groupable||
 ||DECK (PLAN)?|seats||
 |assetProperties|VEHICLE EQUIPMENT PROFILE|some overlap, a lot of details don't match|Aspects of an asset or assetType. Most aspects are optional and should only be used when applicable.|
-|assetAccessMethods|TRAVEL DOCUMENT|should be something like a fulfilment||
+|assetAccessMethods|TYPE OF TRAVEL DOCUMENT|should be something like a fulfilment||
 |bankAccount|?|||
 |booking|TRAVEL SPECIFICATION||The booking information describing the state and details of an agreed-upon trip|
 ||CUSTOMER PURCHASE PACKAGE||The booking information describing the state and details of an agreed-upon trip|
