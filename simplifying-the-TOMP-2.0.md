@@ -81,19 +81,3 @@ In general, we should consider adding HATEOAS links, that will allow us to see i
 |Region|will be a reference to an external data source||
 |Requirement|will be a reference to an external data source (it already was, made it explicit)||
 |Asset|will remain as a concept, but can be supported/extended using an external data source||
-
-# Renaming concepts
-There are a few concepts that can be renamed (according to Transmodel wordings, _**to be discussed**_):
-* booking => travelPackage or trip (all concepts starting with 'booking' will be renamed accordingly, like bookingState => tripState)
-* legEvent => legOperation
-* connectedLegInfo => legSummary
-* assetClass => mode
-* suboperator => operator
-* fare => tariff (aka fareStructure)
-* farePart => fareStructureElement
-* address => postalAddress
-* token => travelDocument
-* condition => usageParameter
-* information => interaction
-
-Bottom line, the impact of simplifying the API will be much larger than this renaming-exercise.
