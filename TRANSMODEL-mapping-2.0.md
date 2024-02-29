@@ -1,19 +1,18 @@
 |TOMP concept|TRANSMODEL candidate|Remarks|Description|
 |---|---|---|---|
 |address|POSTAL ADDRESS|pretty good match, most attributes are there|street address, including number OR PO box number, eventually extended with internal reference like room number|
-|amountOfMoney|?FARE PRICE?|It seems the TOMP has a separate concept, where TM has incorporated it||
+|amountOfMoney|-|It seems the TOMP has a separate concept, where TM has incorporated it||
 |asset|VEHICLE|for things on wheels or boats||
 ||PARKING BAY|for parking||
 ||CYCLE STORAGE EQUIPMENT||A specialisation of PLACE EQUIPMENT describing cycle parking equipment: e.g. bike lockers|
 ||VEHICLE CHARGING EQUIPMENT|for charging poles||
-||?|for a seat||
-||?|for pedestrians||
+||PASSENGER SPOT|for a seat||
 |assetClass|MODE|Any means of transport|These classes are taken from the NeTeX standard, but ALL and UNKNOWN are removed. On the other hand, OTHER and PARKING are added.|
 |assetType|VEHICLE TYPE|for things on wheels or boats||
-||TRANSPORT TYPE|for things on wheels or boats| ? Is this really part of TM? In which MODEL?|
-||??|the rest||
+||SITE ELEMENT|for everything geographical groupable||
+||DECK (PLAN)?|seats||
 |assetProperties|VEHICLE EQUIPMENT PROFILE|some overlap, a lot of details don't match|Aspects of an asset or assetType. Most aspects are optional and should only be used when applicable.|
-|assetAccessMethods|??|should be something like a fulfilment, but does it match?||
+|assetAccessMethods|TRAVEL DOCUMENT|should be something like a fulfilment||
 |bankAccount|?|||
 |booking|TRAVEL SPECIFICATION||The booking information describing the state and details of an agreed-upon trip|
 ||CUSTOMER PURCHASE PACKAGE||The booking information describing the state and details of an agreed-upon trip|
@@ -49,8 +48,8 @@
 |endpointImplementation|?||a complete endpoint description, containing all endpoints, their status, but also the served scenarios and implemented process flows|
 |error|?||An error that the service may send|
 |extraCosts|?||Costs that the TO is charging the MP; credits are negative|
-|fare|?|| The total fare is the sum of all parts|
-|farePart|?|| This describes a part of the fare (or discount)|
+|fare|TARIFF (Fare structure)|| The total fare is the sum of all parts|
+|farePart|FARE STRUCTURE ELEMENT|| This describes a part of the fare (or discount)|
 |geojsonLine|?||An array  of WGS84 coordinate pairs|
 |geojsonPoint|?||Geojson Coordinate|
 |geojsonPolygon|?||Geojson representation of a polygon|
@@ -64,7 +63,7 @@
 |legEvent|?||event during the execution|
 |legProgress|?||provides current asset location & duration and distance of the current leg|
 |legState|?||status of a leg|
-|license|?||driver or usage license for a specific user. Contains the number and the assetType you're allowed to operate (e.g. driver license for CAR)|
+|license|?||driver or usage license for a specific user. Contains the number and the assetType you're allowed to operate (e.g. driver's license for CAR)|
 |licenseType|?||A category of license to use a certain asset class|
 |notification|?NOTICE?||notifies the MaaS operator of issues with a booking|
 |offBoardingStep|?||required steps during offboarding|
@@ -77,13 +76,15 @@
 |planningStep|?||this action allows to publish advertisements together with the proposed leg|
 |planning|TRIP DELIVERY||A travel planning with bookable options that fulfill the constraints of the planning|
 |processIdentifiers|?||describes the process and how to operate the API|
-|requirement|?||describes an (dis)ability or ancillary.|
+|requirement|MOBILITY NEED||In case of a disability|
+|requirement|ENCUMBRANCE NEED||In case of traveler equipment (bring alongs)|
+|requirement|VEHICLE EQUIPMENT||In case of an ancillary or asset equipment|
 |requirements|?||array of requirements|
 |resumingStep|?||actions to take when resuming|
 |scenario|?|(deprecated)|scenario|
 |stationInformation|?|GBFS concept||
-|stopReference|?||reference to a STOP PLACE|
-|suboperator|?||The operator of a leg or asset, in case this is not the TO itself but should be shown to the user|
+|stopReference|STOP PLACE||reference to a STOP PLACE|
+|suboperator|TRANSPORT ORGANISATION||The operator of a leg or asset, in case this is not the TO itself but should be shown to the user|
 |supportRequest|?||request for support|
 |supportStatus|?||the current status of support|
 |systemAlert|?|GBFS concept||
@@ -92,13 +93,13 @@
 |systemInformation|?|GBFS concept||
 |systemPricingPlan|?|GBFS concept||
 |systemRegion|?|GBFS concept||
-|token|FULFILMENT||The validity token (such as booking ID, travel ticket etc.) that MaaS clients will display to show their right to travel, or use to access an asset|
+|token|TRAVEL DOCUMENT||The validity token (such as booking ID, travel ticket etc.) that MaaS clients will display to show their right to travel, or use to access an asset|
 |tokenArray|?|||
-|tokenData|FULFILMENT|||
-|tokenDefault|FULFILMENT||Arbitrary data the TO may pass along the ticket to the client|
-|tokenDeeplink|?||deeplink info|
-|tokenEKey|?||Axa EKey information|
-|tokenQR|?||QR information|
+|tokenData|TRAVEL DOCUMENT|||
+|tokenDefault|TRAVEL DOCUMENT||Arbitrary data the TO may pass along the ticket to the client|
+|tokenDeeplink|TRAVEL DOCUMENT||deeplink info|
+|tokenEKey|TRAVEL DOCUMENT||Axa EKey information|
+|tokenQR|TRAVEL DOCUMENT||QR information|
 |chamberOfCommerceInfo|?|(used in GBFS part)||
-|traveler|?TRAVELER?||A generic description of a traveler, not including any identifying information|
+|traveler|INDIVIDUAL TRAVELER||A generic description of a traveler, not including any identifying information|
 
