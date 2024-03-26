@@ -69,6 +69,6 @@ The second digit of the error code stands for the type of error:
 | x202 | Expired | Availability of booking {} expired. | When the pending timer is finished and a new booking must be made in order to book this asset. |
 | x203 | Booking | Booking {} has started. | It is no longer possible to edit the details of this booking since the asset is already in use. |
 | x204 | Booking | Booking {} not found. | The specified booking cannot be found. |
-| x209 | Booking | User blocked | Booking not possible because the user is blocked |
+| x209 | Booking | User blocked | Booking not possible because the user is blocked by the TO |
 | x200 - x499 | Placeholder for functional errors |  |
 
