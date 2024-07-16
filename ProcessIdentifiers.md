@@ -116,7 +116,7 @@ The trip execution is the most complex one here.
   * LEG_EVENT_LOCATION_REQUIRED_FINISH: the location must be supplied when the leg is ended
   * LEG_EVENT_LOCATION_REQUIRED_TIME_EXTEND: the location must be supplied when the leg is extended in time (whenever possible of the asset)
   * LEG_EVENT_LOCATION_REQUIRED_ASSIGN_ASSET: the location must be supplied when assigning an asset  
-  * LEG_EVENT_LOCATION_IS_USER_LOCATION: the location of the user must be supplied in the asset.overriddenproperties.place. 
+  * LEG_EVENT_LOCATION_IS_USER_LOCATION: the location of the user must be supplied in the asset.overriddenproperties.place.  
   _There is no generic LEG_EVENT_LOCATION_REQUIRED process identifier: you have to be aware of what you are requesting. Sharing this information requires a need to share it (GDPR)._
 
 # Support
