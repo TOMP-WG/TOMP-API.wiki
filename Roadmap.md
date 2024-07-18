@@ -24,7 +24,16 @@ The TOMP WG consists out of 4 sub-work groups. Each workgroup has its own roadma
         - improved trip execution (and specification of necessary steps)
         - extra search facilities
 
-2024 (planned): version 2.0, milestone 'Elephant'. Embedding into (pan)-European MaaS ecosystems.
+2024 Q4: version 1.6 (planned), with additional functionality:
+        - added some functions for publishing terms & conditions
+        - draft version of customer account management
+        - small improvements for trip execution & support
+
+2025: version 2.0, milestone 'Elephant'
+        - Transmodel based
+        - possibility to buy products
+        - 'conventional' public transport functions like revoking tickets, reimbursements, and offers for a cancellation.
+        - revised Blueprint
 
 ```
 Each API version can also contain extra functionality, but until the release of 'Elephant' we try to avoid breaking changes and they will be backward compatible with the initial release of 'Dragonfly' (1.0).
