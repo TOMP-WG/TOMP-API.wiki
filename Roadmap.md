@@ -32,8 +32,13 @@ The TOMP WG consists out of 4 sub-work groups. Each workgroup has its own roadma
 2025: version 2.0, milestone 'Elephant'
         - Transmodel based
         - possibility to buy products
-        - 'conventional' public transport functions like revoking tickets, reimbursements, and offers for a cancellation.
+        - 'conventional' public transport functions like revoking tickets, reimbursements, and offers for cancellation.
         - revised Blueprint
 
+2025-2030: 
+        - Interoperability with other domains, like electricity and logistics
+        - act on technical developments, like data spaces, Linked Data, the usage of AI and digital wallets, but also storage 
+          and exchange of trip information using blockchain or blockchain technologies (like DIDs).
+
 ```
-Each API version can also contain extra functionality, but until the release of 'Elephant' we try to avoid breaking changes and they will be backward compatible with the initial release of 'Dragonfly' (1.0).
+Each API version can also contain extra functionality. Still, until the release of 'Elephant' we try to avoid breaking changes and they will be backwards compatible with the initial release of 'Dragonfly' (1.0).
