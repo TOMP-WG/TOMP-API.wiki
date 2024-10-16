@@ -1,5 +1,28 @@
 [home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Changes]]
 
+### 1.6.0 - Dragonfly (likely release date: 2024/12/20)
+*Contracts, conditions*  
+Extended functionality to specify pre-conditions, and how to handle these  
+
+*Communication*   
+Extended the "information object" to give more detailed informed to the MP.
+
+**Feature requests**
+- #540 Precondition Required
+  - added error code 428 (Precondition required), 
+  - added additional steps
+  - extended the information object (+ PLAIN_TEXT & HTML)
+  - added conditions on mandatory steps
+- #526 Terms & conditions
+  - extended the information object
+- #103 Add 'Code of conduct'
+- #532 Added a bounding box for available assets
+- #528 Refer to asset in support request
+
+**Change requests**
+- #533 ValidUntil on card object optional
+- #519 Required Personal data in the booking process
+
 ### 1.5.0 - Dragonfly (release date: 2023/12/20)
 *Use cases described*  
 In the section [[Use cases]] we enlisted quite a few use cases, each of them with a clarification and how to implement it.
