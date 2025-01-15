@@ -8,23 +8,23 @@ Extended functionality to specify pre-conditions, and how to handle these
 Extended the "information object" to give more detailed informed to the MP.
 
 **Feature requests**
-- #540 Precondition Required (V)
+- #540 Precondition Required
   - added error code 428 (Precondition required)
   - added additional steps
   - extended the information object (+ PLAIN_TEXT & HTML)
   - added conditions on mandatory steps
-- #526 Terms & conditions (V)
+- #526 Terms & conditions
   - extended the information object
-- #103 Add 'Code of conduct' (V)
-- #532 Added a bounding box for available assets (V)
-- #528 Refer to asset in support request (V)
-- #553 Transmit user location on events (V) Requires GDPR mitigating actions.
+- #103 Add 'Code of conduct'
+- #532 Added a bounding box for available assets
+- #528 Refer to asset in support request
+- #553 Transmit user location on events. Requires GDPR mitigating actions.
 
 **Change requests**
-- #533 ValidUntil on card object optional (V)
-- #519 Required Personal data in the booking process (V)
-- #530 Remove obsolete ATOMIC_PLANNING_AND_BOOKING process identifier (V)
-- #557 Cancel a pending booking (V)
+- #533 ValidUntil on card object optional
+- #519 Required Personal data in the booking process
+- #530 Remove obsolete ATOMIC_PLANNING_AND_BOOKING process identifier
+- #557 Cancel a pending booking
 
 ### 1.5.0 - Dragonfly (release date: 2023/12/20)
 *Use cases described*  
