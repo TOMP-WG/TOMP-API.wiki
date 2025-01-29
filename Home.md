@@ -9,6 +9,7 @@ Look at our [[Use cases]].
 ### Work in progress
 We've started with version 2.0.0, and we have described a few guidelines:
 * TRANSMODEL compliant ([[TRANSMODEL mapping 2.0]])
+* Use OGC API as meta-standard ([[https://ogcapi.ogc.org/]])
 * Maximize alignment with GBFS, GTFS, NeTEx, SIRI, IXSI5, APDS, OCPI, etc.
 * [[simplifying the TOMP 2.0]] (and leave your opinion about each of them)!
 
