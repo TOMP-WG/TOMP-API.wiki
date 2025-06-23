@@ -11,14 +11,14 @@ Error codes are forever active as per TOMP version 1.0 and are not version speci
 Error codes will be returned within the body of an API response, along with the regular HTTP error code. The syntax of the error object can be found in [the latest Swagger file](https://app.swaggerhub.com/apis/TOMP-API-WG/transport-operator_maas_provider_api). The errorCode-field is required, the other fields are not. For instance, the title can be deducted from the error code table below using the errorCode, but may be included to make an error more human readable when working with the API.
 
 ```json
-{ "errorCode": 3003,
+{ "errorCode": 3202,
   "title": "Availability expired.",
 ```
 
 Additional fields may be returned, as long as the errorCode-field is provided. For instance, a transport operator may want to fill the detail field to include some more context regarding the error or return a unique identifier (in the instance field). This identifier may be used by developers of both parties to track down errors and look for the identifier in their logging. An example:
 
 ```json
-{ "errorCode": 3003,
+{ "errorCode": 3202,
   "type": "Expired",
   "title": "Availability expired.",
   "detail": "The Nissan Leaf you want to confirm has been freed up. Please make a new booking.",
@@ -40,10 +40,11 @@ Every error comes with an error code in the error code table. An error code is s
 | 5 | Support |
 | 6 | Payment |
 | 7 | General |
+| 8 | Customer Management |
 
 ## Error code table
 The second digit of the error code stands for the type of error:
-*  x100 to x199 are for technical errors that shouldn't happen in the normal usage of the TOMP API.
+*  x000 to x199 are for technical errors that shouldn't happen in the normal usage of the TOMP API.
 *  x200 to x499 are for functional errors that are to be expected in the normal usage of the TOMP API.
 *  x500 and onwards are not yet defined.
 
@@ -52,7 +53,7 @@ The second digit of the error code stands for the type of error:
 | Error code | Type | Title | Description of the error |
 | ---------- | ---- | ------ | ------------|
 | x001 | Missing | Field: {}, Reason: {} | |
-| x002 | Invalid| Field: {}, Reason: {} | |
+| x002 | Invalid | Field: {}, Reason: {} | |
 | x004 | Illegal operation | Operation {} is illegal in current status. | |
 | x005 | Technical issue | Internal technical problem, contact support. | |
 | x006 | Technical issue | No access to endpoint  | Using the authentication provided, this endpoint cannot be used. |
@@ -70,5 +71,8 @@ The second digit of the error code stands for the type of error:
 | x203 | Booking | Booking {} has started. | It is no longer possible to edit the details of this booking since the asset is already in use. |
 | x204 | Booking | Booking {} not found. | The specified booking cannot be found. |
 | x209 | Booking | User blocked | Booking not possible because the user is blocked by the TO. This error is provided alongside a HTTP 428 error code |
+| x210 | Customer Management | Duplicated customer | Customer with given data already exists and cannot be registered twice |
+| x211 | Customer Management | Read-only data field | Data field cannot be changed |
+| x212 | Customer Management | Customer does not exist | Customer with the provided id could not be found |
 | x200 - x499 | Placeholder for functional errors |  |
 
