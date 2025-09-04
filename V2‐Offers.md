@@ -42,32 +42,34 @@ To access the offers search functionality, authentication is required. You can a
   - `offset` (optional): The starting index of the returned collection (default = 0).
   - `bbox` (optional): Bounding box for geospatial queries.
 
-### Request Body
+### Request Body Structure
 
-The request body must contain travel specifications, either as a `travelSpecification` or a `tripPattern`. The supported schema is as follows:
+The request body is designed to include travel specifications and other relevant details to obtain offers matching those criteria. Here is a detailed breakdown:
 
-```json
-{
-  "inputs": {
-    "type": "searchOffer",
-    "specification": {
-      // Travel specifications or trip pattern
-    },
-    "requirements": {
-      // Traveller-specific requirements
-    },
-    "travellers": [
-      // Array of traveller details
-    ],
-    "places": [
-      // Optional custom places
-    ],
-    "customFields": {
-      // Any additional custom properties
-    }
-  }
-}
-```
+- **Root Object**:
+  - `type`: This is a constant field set to "searchOffer", which indicates the nature of the request.
+  - `specification`: This object contains details about the travel request. It can be a travelSpecification or a tripPattern.
+  - `requirements`: (Optional) Specifies any additional requirements or constraints for the travelers.
+  - `travellers`: (Optional) An array of traveler objects with details about each traveler.
+  - `places`: (Optional) An array specifying custom places that are not available from an external data source.
+  - `packageToExchange`: (Optional) Contains references to packages that might be exchanged.
+  - `customFields`: (Optional) Allows for any additional custom data fields as per bilateral agreements between parties.
+
+### Travel Specifications (`specification`)
+
+The specification can include details from either travelSpecification or tripPattern as defined below:
+
+- **Travel Specification**:
+  - `type`: This should be set to "travelSpecification".
+  - `from`: A place reference indicating the starting location (e.g., GPS:52.379189,4.899431).
+  - `to`: A place reference indicating the destination location (e.g., GPS:51.924419,4.477733).
+  - `via`: (Optional) An array of place references for intermediate stops.
+  - `startTime`: (Optional) Intended departure time in ISO 8601 format.
+  - `endTime`: (Optional) Intended arrival time.
+- **Trip Pattern** (Extends travelSpecification):
+  - `type`: This should be set to "tripPattern".
+  - `serviceJourneys`: An array of service journey references related to the pattern.
+  - `travelDate`: The specific date of travel.
 
 ### Successful Response
 
@@ -103,13 +105,41 @@ Content-Type: application/json
     "type": "searchOffer",
     "specification": {
       "type": "travelSpecification",
-      "from": "gps:52.379189,4.899431",
+      "from": "P:start",
       "to": "gps:51.924419,4.477733",
       "startTime": "2023-10-15T09:00:00Z"
     },
     "requirements": {
-      // Specify requirements here
-    }
+      "mode": "BUS",
+      "class": "ECONOMY_CLASS"
+    },
+    "travellers": [
+      {
+        "type": "traveller",
+        "id": "traveler1",
+		"profile": "ADULT",
+        "characteristics": {
+          "cards": [ { "type": "card", "cardType": "NS-Business", "cardNumber": "342342" } ]
+        }
+      },
+	  {
+        "type": "traveller",
+        "id": "traveler2",
+		"profile": "CHILD",
+        "characteristics": {
+          "age": 3
+        }
+      }
+    ],
+    "places": [
+      {
+        "id": "P:start",
+        "type": "place",
+        "addressLine1": "Leidseplein 3",
+        "city": "Amsterdam",
+        "country": "NL"
+      }
+    ]
   }
 }
 ```
