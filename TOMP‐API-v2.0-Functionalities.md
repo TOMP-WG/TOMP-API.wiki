@@ -1,6 +1,23 @@
 
 <details><summary>Two-Wheeled Shared Vehicles</summary>
 
+** Functionalities
+* direct booking of assets on the street
+* usable with bikes published in GBFS
+* book assets in the (near) future
+* serves station based and free-floating setups. Even dynamic setups. 
+* can be used to open locks of any kind.
+* can be used to open lockers 
+* and chargers
+* copes with helmets and helmet boxes
+* start, stop, pause and resume trips. 
+* facilitates any support scenario, even replacement of the asset
+* allows to adjust the rental until the start of the trip
+* offers functionalities for different payment methods
+* possible to different prices based on pause status
+* deliver proof (photos) of correct parking
+
+
 The TOMP-API v2.0 offers a comprehensive operational interface for shared two-wheeled vehicles (bikes, scooters, steps), designed for easy integration and a short return on investment [1].
 
 Key functionalities include:
