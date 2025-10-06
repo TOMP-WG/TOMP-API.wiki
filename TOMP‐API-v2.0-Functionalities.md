@@ -31,6 +31,7 @@
 * offers functionalities for different payment methods
 * charge different prices based on pause status
 * request payment directly after the trip has finished</details>
+
 <details><summary><h2>Shared cars</h2></summary>
 <h3>Setup</h3>
 
@@ -40,6 +41,7 @@
 
 * Search for offers, but also book a car on the street
 * In case of offerings, adjust the offer (additional services, child seats, insurance, ..) and specify traveler's details (e.g. driver's license)
+* Purchase the offer or adjusted package
 * Purchase products, like monthly cards, subscriptions or multi-ride vouchers
 * Usable with external route planners
 
@@ -104,7 +106,13 @@
 <details><summary><h2>Line based Public Transport</h2></summary>
 <h3>Setup</h3>
 
+* Offers With or without seat reservation
+* Check-in/Check-out, Gate controlled, Be-in/Be-out, Check-in/Be-out
+
 <h3>Offering & booking</h3>
+
+* Search for offers, modify the offered packages (additional services, personal details)
+* Or directly purchase the offer
 
 <h3>Execute the trip</h3>
 
