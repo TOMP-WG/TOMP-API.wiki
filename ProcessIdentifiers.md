@@ -1,134 +1,710 @@
-[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Operator information]] > [[Meta Information]] > [[Process Identifiers|ProcessIdentifiers]]   
-
-These identifiers describe the possible process flows per module (some are module transcending) or is adding more detailed information that will be needed to make TO and MP operate with each other. Each identifier is described here briefly and more information is needed, you can navigate from there to a precise description, optionally with a sequence diagram. (In progress)
+[home](https://github.com/TOMP-WG/TOMP-API/wiki/) > [[Operator information]] > [[Meta Information]] > [[Process Identifiers|ProcessIdentifiers]]  
+These identifiers describe the possible process flows per module (some span multiple modules) or provide more detailed information needed for TO and MP to interoperate. Each identifier is briefly described here. More detailed descriptions may be added later, optionally including a sequence diagram. (In progress)
 
 # Operator Information
-The availability endpoint has some parameters, that can be conditionally required. Therefore these process identifiers have been introduced:
-* AVAILABILITY_REGION_MANDATORY: the parameter regionId is required when calling the availability endpoint
-* AVAILABILITY_STATION_MANDATORY: the parameter stationId is required when calling the availability endpoint
-* AVAILABILITY_ASSET_TYPE_MANDATORY: the parameter assetTypeId is required when calling the availability endpoint
-* AVAILABILITY_ON_SPOT: the parameters lon, lat & radius are required when calling the availability endpoint  
 
-When combining these labels, only ONE of them is required. For example, when you specified that the region is mandatory and the ON_SPOT is applicable as well, it doesn't mean you have to provide regionId AND the lon, lat and radius. You only have to comply with one of these requirements (but you of course may supply them all).
+The availability endpoint has parameters that may be conditionally required. The following process identifiers are used to indicate these requirements.
+
+## AVAILABILITY_REGION_MANDATORY
+
+The `regionId` parameter is required when calling the availability endpoint.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#availability_region_mandatory" ]
+```
+
+## AVAILABILITY_STATION_MANDATORY
+
+The `stationId` parameter is required when calling the availability endpoint.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#availability_station_mandatory" ]
+```
+
+## AVAILABILITY_ASSET_TYPE_MANDATORY
+
+The `assetTypeId` parameter is required when calling the availability endpoint.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#availability_asset_type_mandatory" ]
+```
+
+## AVAILABILITY_ON_SPOT
+
+The `lon`, `lat`, and `radius` parameters are required when calling the availability endpoint.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#availability_on_spot" ]
+```
+
+When multiple of these labels are combined, only ONE of them has to be satisfied. For example, if `AVAILABILITY_REGION_MANDATORY` and `AVAILABILITY_ON_SPOT` are both applicable, this does not mean that both `regionId` and `lon`, `lat`, and `radius` must be provided. Complying with one of these requirements is sufficient, although all of them may be supplied.
 
 # Planning
-The described process identifiers below actually don't describe a process flow, but the requested usage of the endpoints /planning/inquiries and /planning/offers.
-In the planning we see a few options: 
-* PLANNING_BASED: the planning is made to go from A to B. The 'from' is mandatory, the 'to' is optional. Either departureTime or arrivalTime should be present. If you specify arrivalTime you should also specify 'to'.
-* ASSET_BASED: the planning is made based on an asset(s) ('I want to use this bike'). The planning request's useAssets array contains an asset id from the operator information module. This one should be accompanied by one (or multiple) of those:
-   * BLUETOOTH_SCAN: the planning is made based on a series of assets, that are found with a Bluetooth scan. The information found during a Bluetooth scan is provided in the useAssets array. The TO must use this information to filter the possible results. This can also be a beacon scan.
-   * QR_SCAN: same as BLUETOOTH_SCAN, except the input, is a scanned QR code.
-   * NFC_SCAN: same as BLUETOOTH_SCAN, but now with NFC.
-   * BARCODE_SCAN: same as BLUETOOTH_SCAN, but now with a barcode.
-   * MANUAL_ENTRY: in case the other possibilities are not applicable, a manual code can be requested by the app.
-   * OTHER_ID: this can be used in specific situations. MP-TO should contact each other if and how this specific implementation can be arranged.
-   * EXACT_ID: this must be used in the 'book-from-map' scenario. An exact identifier (found in the /available-assets/ endpoint) is used.
-* SPECIFIC_LOCATION_BASED: the planning is made, like asset-based, but with extra info about the location, e.g. like station id from the Operator Information module.
-* ATOMIC_PLANNING_AND_BOOKING: the final planning (booking-intent=true) and booking should be done without user intervention. This is typically used to allow a user to select an asset and directly book it. Like, Pick and Go. This Process Identifier became obsolete when the POST /bookings/one-stop (v1.3) was introduced.
 
-* USE_ESTIMATED_DISTANCE: Use estimated distance to create an offer, instead of using the 'from' and 'to' fields, this TO needs a 'from' and 'estimatedDistance' [version 1.3]
+The process identifiers below do not describe process flows as such. Instead, they describe the required usage of the `/planning/inquiries` and `/planning/offers` endpoints.
 
-* Mandatory labels:
-   * MANDATORY_TRAVELER_AGE: there must be at least one traveler in the request, containing an age.
-   * MANDATORY_RADIUS
-   * MANDATORY_FROM_STATION_ID
-   * MANDATORY_TO_STATION_ID
-   * MANDATORY_FROM_STOP_REFERENCE
-   * MANDATORY_TO_STOP_REFERENCE
-   * MANDATORY_DEPARTURE_TIME
-   * MANDATORY_ARRIVAL_TIME
-   * MANDATORY_NR_OF_TRAVELERS
-   * MANDATORY_FROM_ADDRESS
-   * MANDATORY_TO_ADDRESS
+## PLANNING_BASED
+
+Planning is created to travel from A to B. The `from` field is mandatory and the `to` field is optional. Either `departureTime` or `arrivalTime` must be present. If `arrivalTime` is specified, `to` should also be specified.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#planning_based" ]
+```
+
+## ASSET_BASED
+
+Planning is based on one or more assets (`I want to use this bike`). The planning request's `useAssets` array contains an asset id from the Operator Information module.
+
+This should be accompanied by one or more of the following identifiers.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#asset_based" ]
+```
+
+## BLUETOOTH_SCAN
+
+Planning is based on a series of assets found through a Bluetooth scan. The information obtained during the scan is provided in the `useAssets` array. The TO must use this information to filter the possible results. This may also refer to a beacon scan.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#bluetooth_scan" ]
+```
+
+## QR_SCAN
+
+Same as `BLUETOOTH_SCAN`, except the input is a scanned QR code.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#qr_scan" ]
+```
+
+## NFC_SCAN
+
+Same as `BLUETOOTH_SCAN`, but using NFC.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#nfc_scan" ]
+```
+
+## BARCODE_SCAN
+
+Same as `BLUETOOTH_SCAN`, but using a barcode.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#barcode_scan" ]
+```
+
+## MANUAL_ENTRY
+
+If the other options are not applicable, a manual code can be requested by the app.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#manual_entry" ]
+```
+
+## OTHER_ID
+
+This can be used in specific situations. MP and TO should contact each other to determine whether and how this specific implementation can be arranged.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#other_id" ]
+```
+
+## EXACT_ID
+
+This must be used in the `book-from-map` scenario. An exact identifier found in the `/available-assets/` endpoint is used.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#exact_id" ]
+```
+
+## SPECIFIC_LOCATION_BASED
+
+Planning is created in a similar way to asset-based planning, but with additional location information, for example a station id from the Operator Information module.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#specific_location_based" ]
+```
+
+## ATOMIC_PLANNING_AND_BOOKING
+
+The final planning (`booking-intent=true`) and booking should be completed without user intervention. This is typically used to allow a user to select an asset and book it directly, for example in a Pick and Go scenario.
+
+This process identifier became obsolete when `POST /bookings/one-stop` (v1.3) was introduced.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#atomic_planning_and_booking" ]
+```
+
+## USE_ESTIMATED_DISTANCE
+
+Use `estimatedDistance` to create an offer instead of using the `from` and `to` fields. This TO requires `from` and `estimatedDistance`. [version 1.3]
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#use_estimated_distance" ]
+```
+
+## MANDATORY_TRAVELER_AGE
+
+At least one traveler must be included in the request, and that traveler must include an age.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#mandatory_traveler_age" ]
+```
+
+## MANDATORY_RADIUS
+
+The `radius` field is mandatory.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#mandatory_radius" ]
+```
+
+## MANDATORY_FROM_STATION_ID
+
+A `from` station id is mandatory.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#mandatory_from_station_id" ]
+```
+
+## MANDATORY_TO_STATION_ID
+
+A `to` station id is mandatory.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#mandatory_to_station_id" ]
+```
+
+## MANDATORY_FROM_STOP_REFERENCE
+
+A `from` stop reference is mandatory.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#mandatory_from_stop_reference" ]
+```
+
+## MANDATORY_TO_STOP_REFERENCE
+
+A `to` stop reference is mandatory.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#mandatory_to_stop_reference" ]
+```
+
+## MANDATORY_DEPARTURE_TIME
+
+The `departureTime` field is mandatory.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#mandatory_departure_time" ]
+```
+
+## MANDATORY_ARRIVAL_TIME
+
+The `arrivalTime` field is mandatory.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#mandatory_arrival_time" ]
+```
+
+## MANDATORY_NR_OF_TRAVELERS
+
+The number of travelers is mandatory.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#mandatory_nr_of_travelers" ]
+```
+
+## MANDATORY_FROM_ADDRESS
+
+A `from` address is mandatory.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#mandatory_from_address" ]
+```
+
+## MANDATORY_TO_ADDRESS
+
+A `to` address is mandatory.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#mandatory_to_address" ]
+```
 
 # Booking
-The booking process itself can be described using these process identifiers:
-* POSTPONED_COMMIT: the booking is created, but has no full commitment. The status of the booking (directly after creation) is 'CONDITIONAL_CONFIRMED'. The TO has to confirm using the POST /bookings/{id}/events - COMMIT or to deny it, using the POST /bookings/{id}/events - DENY. This is applicable when the TO has to arrange the required resources to fulfill the trip. [version 2.0]  
-* ONE_STOP: a booking can be made directly, without requesting offers. This requires external information (from GBFS, GTFS, NeTEx and so on); identifiers found in these sources can be applied in the booking process. [version 1.4]
-* NORMAL: the default booking process is supported. Request offers, book one of them and finally commit it. [version 1.4]  
-  
-When all of these process identifiers are not in the `booking` process identifiers, the `NORMAL` should be considered.
 
-These can be combined with other booking process identifiers (see also [[Access Methods]]):<br>
-* These identifiers tell you about what is the access code:<br>
-  * ACCESS_CODE_QR: a QR code is provided to use during the execution in "token"
-  * ACCESS_CODE_PDF: a PDF is provided to use during the execution in "token"
-  * ACCESS_CODE_TOKEN: a token is provided to use during the execution in "token"
-  * ACCESS_CODE_DEEPLINK: a deep link is provided to use during the execution in "token"
-  * ACCESS_CODE_AZTEC: an Aztec code is provided to use during the execution in "token"
-  * ACCESS_CODE_AXA_EKEY_OTP: an EKey token is provided to use during the execution in "token"
-  * ACCESS_CODE_PHYSICAL_KEY: a description of where to pick up the physical key is provided to use during the execution in "token"
-  * ACCESS_CODE_BARCODE: a barcode is provided to use during the execution in "token"
-  * ACCESS_CODE_HTML: an HTML page is provided to use during the execution in "token"
-* These identifiers tell you about the source of the access code:<br>
-  * ACCESS_TICKETSTOCK: a ticket is created in the ticket stock by the TO
-  * ACCESS_CODE_BY_TO: the access code is created by the TO. This is the default (not necessary to add).
-  * ACCESS_CODE_BY_MP: the access code is created by the MP. (not yet supported).
-* These identifiers tell you how to obtain the access code:<br>
-  * ACCESS_CODE_IN_BOOKING: The QR, PDF, etc can be found in the booking result 
-  * ACCESS_CODE_IN_COMMIT_EVENT: The QR, PDF, etc can be found in the commit result
-  * ACCESS_CODE_IN_PREPARE_EVENT: The QR, PDF, etc can be found in the trip execution - prepare the result
-  * ACCESS_CODE_IN_ASSIGN_ASSET_EVENT: The QR, PDF, etc can be found in the result. Assigning an asset directly delivers the access information (e.g. for   
-opening lockers).
-  * ACCESS_CODE_IN_GET_LEG: the access code can be found in the result of GET /legs/{id}
-  * ACCESS_CODE_IN_GET_BOOKING: the access code can be found in the result of GET /bookings/{id}
+The booking process itself can be described using the following process identifiers.
 
-* ALLOW_EXTEND_BOOKING_EXPIRY_TIME: this TO allows an extension of the expiry time of the booking. In the header of the booking response, there is an expiry time (required). Whenever it is near this expiry time, the MP can request a new expiry time. When it is done too often, the TO can decide not to grant the request. [version 1.5]  
-* PICK_UP_THE_BILL: this TO takes care of all functionality, except for the payment part. When booking, there must be a valid license plate of a parked car in the 'useAssets' field. It is also possible to supply a payment method using the customer->cards. The returned booking is usually FINISHED [proposed in v1.5]. 
+## POSTPONED_COMMIT
 
-* ATOMIC_BOOKING_SET_IN_USE: the booking, commit & /legs/events/ set-in-use should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario. The returned booking is STARTED.
-* AUTO_COMMIT: the booking will result in a committed booking, not expecting any /bookings/{id}/events - COMMIT message. This implies that -when cancelling a chain of legs- this leg requires to CANCEL the leg.  
+The booking is created without full commitment. Immediately after creation, the booking status is `CONDITIONAL_CONFIRMED`. The TO must either confirm it using `POST /bookings/{id}/events - COMMIT` or deny it using `POST /bookings/{id}/events - DENY`.
 
+This is applicable when the TO must first arrange the resources required to fulfil the trip. [version 2.0]
 
-* **Deprecated** ATOMIC_BOOKING_UNLOCKING: the booking, commit & unlock (from the trip execution module) should be done in one strike. This identifier cannot be combined with the 'POSTPONED_COMMIT' scenario. The returned booking is STARTED.
-
-These identifiers can be used in combination (therefore there is an array of processIdentifiers in the API):
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#postponed_commit" ]
 ```
-{ ...,
-  "processIdentifiers": { "booking": ["NORMAL", "ACCESS_CODE_BY_TO", "ACCESS_CODE_PDF", "ACCESS_CODE_IN_COMMIT_EVENT"], ... },
-...
-}
+
+## ONE_STOP
+
+A booking can be made directly, without first requesting offers. This requires external information (from GBFS, GTFS, NeTEx, and so on). Identifiers found in those sources can be used in the booking process. [version 1.4]
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#one_stop" ]
 ```
+
+## NORMAL
+
+The default booking process is supported: request offers, book one of them, and finally commit it. [version 1.4]
+
+If none of the booking process identifiers below are present, `NORMAL` should be assumed.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#normal" ]
+```
+
+These booking identifiers can be combined with other booking process identifiers (see also [[Access Methods]]).
+
+## ACCESS_CODE_QR
+
+A QR code is provided in `token` for use during execution.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_qr" ]
+```
+
+## ACCESS_CODE_PDF
+
+A PDF is provided in `token` for use during execution.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_pdf" ]
+```
+
+## ACCESS_CODE_TOKEN
+
+A token is provided in `token` for use during execution.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_token" ]
+```
+
+## ACCESS_CODE_DEEPLINK
+
+A deep link is provided in `token` for use during execution.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_deeplink" ]
+```
+
+## ACCESS_CODE_AZTEC
+
+An Aztec code is provided in `token` for use during execution.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_aztec" ]
+```
+
+## ACCESS_CODE_AXA_EKEY_OTP
+
+An EKey token is provided in `token` for use during execution.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_axa_ekey_otp" ]
+```
+
+## ACCESS_CODE_PHYSICAL_KEY
+
+A description of where to collect the physical key is provided in `token` for use during execution.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_physical_key" ]
+```
+
+## ACCESS_CODE_BARCODE
+
+A barcode is provided in `token` for use during execution.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_barcode" ]
+```
+
+## ACCESS_CODE_HTML
+
+An HTML page is provided in `token` for use during execution.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_html" ]
+```
+
+## ACCESS_TICKETSTOCK
+
+A ticket is created in the ticket stock by the TO.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_ticketstock" ]
+```
+
+## ACCESS_CODE_BY_TO
+
+The access code is created by the TO. This is the default and does not need to be added explicitly.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_by_to" ]
+```
+
+## ACCESS_CODE_BY_MP
+
+The access code is created by the MP. This is not yet supported.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_by_mp" ]
+```
+
+## ACCESS_CODE_IN_BOOKING
+
+The QR code, PDF, and similar access data can be found in the booking result.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_in_booking" ]
+```
+
+## ACCESS_CODE_IN_COMMIT_EVENT
+
+The QR code, PDF, and similar access data can be found in the commit result.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_in_commit_event" ]
+```
+
+## ACCESS_CODE_IN_PREPARE_EVENT
+
+The QR code, PDF, and similar access data can be found in the result of trip execution - prepare.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_in_prepare_event" ]
+```
+
+## ACCESS_CODE_IN_ASSIGN_ASSET_EVENT
+
+The QR code, PDF, and similar access data can be found in the result. Assigning an asset directly delivers the access information, for example for opening lockers.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_in_assign_asset_event" ]
+```
+
+## ACCESS_CODE_IN_GET_LEG
+
+The access code can be found in the result of `GET /legs/{id}`.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_in_get_leg" ]
+```
+
+## ACCESS_CODE_IN_GET_BOOKING
+
+The access code can be found in the result of `GET /bookings/{id}`.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#access_code_in_get_booking" ]
+```
+
+## ALLOW_EXTEND_BOOKING_EXPIRY_TIME
+
+This TO allows the booking expiry time to be extended. The booking response header contains an expiry time, which is required. When this expiry time is approaching, the MP may request a new expiry time. If this is done too often, the TO may decide not to grant the request. [version 1.5]
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#allow_extend_booking_expiry_time" ]
+```
+
+## PICK_UP_THE_BILL
+
+This TO handles all functionality except the payment part. When booking, a valid license plate of a parked car must be included in the `useAssets` field. It is also possible to provide a payment method using `customer->cards`. The returned booking is usually `FINISHED`. [proposed in v1.5]
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#pick_up_the_bill" ]
+```
+
+## ATOMIC_BOOKING_SET_IN_USE
+
+Booking, commit, and `/legs/events/` set-in-use are completed in one step. This identifier cannot be combined with the `POSTPONED_COMMIT` scenario. The returned booking is `STARTED`.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#atomic_booking_set_in_use" ]
+```
+
+## AUTO_COMMIT
+
+The booking results in a committed booking, and no `/bookings/{id}/events - COMMIT` message is expected. This implies that, when cancelling a chain of legs, this leg must be cancelled using `CANCEL`.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#auto_commit" ]
+```
+
+## ATOMIC_BOOKING_UNLOCKING
+
+**Deprecated.** Booking, commit, and unlock (from the Trip Execution module) are completed in one step. This identifier cannot be combined with the `POSTPONED_COMMIT` scenario. The returned booking is `STARTED`.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#atomic_booking_unlocking" ]
+```
+
 # Trip Execution
-The trip execution is the most complex one here. 
-* LOCK_UNLOCK_REMOTELY: the asset is locked/unlocked remotely
-* LOCK_UNLOCK_APP: the asset must be opened using the app. For now, you have to use the deep link solution.
-  * LOCK_UNLOCK_BLUETOOTH
-  * LOCK_UNLOCK_DEEPLINK
-  * LOCK_UNLOCK_WIFI
-  * LOCK_UNLOCK_NFC
-  * LOCK_UNLOCK_RFID (cannot be supported by the app, unless a button "It's open"/"It's closed").
-  * LOCK_UNLOCK_SHOW_ACCESS_CODE
-  * LOCK_UNLOCK_OWN_SDK
-  * LOCK_UNLOCK_OTHER
-* USE_PREPARE_TO_INDICATE_START: the TO (taxi) will send a prepare event to the MP to indicate it started moving towards the pickup address.
-* ETA_NOTIFICATION: the TO will send ETA notifications to the MP. Whenever 'Arrived' is sent as an ETA message, the asset is at the pickup location. This ETA is up forehand of the trip, e.g. the taxi is coming to you and sends information about the time of arrival at YOUR pickup location. To send ETAs during the trip, use PROGRESS_NOTIFICATION.
-* PROGRESS_NOTIFICATION: the TO will send the progress of the trip using POST /bookings/{id}/progress
-* GENERAL_NOTIFICATION: the TO can send additional information (e.g. to the end user) using POST /bookings/{id}/progress
-* TO_CONTROLLED: the TO (e.g. taxi) will send the SET_IN_USE and FINISH events to the MP.
-* OFF_BOARDING_REQUIRED: The TO requires off-boarding evidence in the FINISH event. __DEPRECATED__ Use the offBoarding steps [[process steps]].
-* SUPPLIES_CALL_SERVICE: when a telephone number is supplied at booking time, this number will be (automatically) called a few minutes in advance, before the asset arrives at the `to` location.
-* AUTO_UNLOCK: after the booking process has ended (by /bookings/{id}/events - COMMIT OR by the AUTO_COMMIT), the assets is UNLOCKED directly by the TO. __DEPRECATED__ Use the ATOMIC_BOOKING_SET_IN_USE process identifier.
-* in some cases the location is required in the leg events. We have added these process identifiers to cope with it:
-  * LEG_EVENT_LOCATION_REQUIRED_SET_IN_USE: the location must be supplied when starting the leg
-  * LEG_EVENT_LOCATION_REQUIRED_PAUSE: the location must be supplied when pausing the leg
-  * LEG_EVENT_LOCATION_REQUIRED_OPEN_TRUNK: the location must be supplied when the trunk (/helmet box) is opened
-  * LEG_EVENT_LOCATION_REQUIRED_FINISH: the location must be supplied when the leg is ended
-  * LEG_EVENT_LOCATION_REQUIRED_TIME_EXTEND: the location must be supplied when the leg is extended in time (whenever possible of the asset)
-  * LEG_EVENT_LOCATION_REQUIRED_ASSIGN_ASSET: the location must be supplied when assigning an asset  
-  * LEG_EVENT_LOCATION_IS_USER_LOCATION: the location of the user must be supplied in the asset.overriddenproperties.place. Please remind this is a GDPR related issue! Don't apply it without additional security actions (v2.0).  
-  _There is no generic LEG_EVENT_LOCATION_REQUIRED process identifier: you have to be aware of what you are requesting. Sharing this information requires a need to share it (GDPR)._
+
+Trip execution is the most complex part.
+
+## LOCK_UNLOCK_REMOTELY
+
+The asset is locked or unlocked remotely.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#lock_unlock_remotely" ]
+```
+
+## LOCK_UNLOCK_APP
+
+The asset must be opened using the app. For now, the deep link solution must be used.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#lock_unlock_app" ]
+```
+
+## LOCK_UNLOCK_BLUETOOTH
+
+Bluetooth is used to lock or unlock the asset.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#lock_unlock_bluetooth" ]
+```
+
+## LOCK_UNLOCK_DEEPLINK
+
+A deep link is used to lock or unlock the asset.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#lock_unlock_deeplink" ]
+```
+
+## LOCK_UNLOCK_WIFI
+
+Wi-Fi is used to lock or unlock the asset.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#lock_unlock_wifi" ]
+```
+
+## LOCK_UNLOCK_NFC
+
+NFC is used to lock or unlock the asset.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#lock_unlock_nfc" ]
+```
+
+## LOCK_UNLOCK_RFID
+
+RFID is used to lock or unlock the asset. This cannot be supported directly by the app unless a button such as `It's open` / `It's closed` is used.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#lock_unlock_rfid" ]
+```
+
+## LOCK_UNLOCK_SHOW_ACCESS_CODE
+
+An access code is shown in order to lock or unlock the asset.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#lock_unlock_show_access_code" ]
+```
+
+## LOCK_UNLOCK_OWN_SDK
+
+The operator's own SDK is used to lock or unlock the asset.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#lock_unlock_own_sdk" ]
+```
+
+## LOCK_UNLOCK_OTHER
+
+Another mechanism is used to lock or unlock the asset.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#lock_unlock_other" ]
+```
+
+## USE_PREPARE_TO_INDICATE_START
+
+The TO, for example a taxi provider, sends a prepare event to the MP to indicate that it has started moving towards the pickup address.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#use_prepare_to_indicate_start" ]
+```
+
+## ETA_NOTIFICATION
+
+The TO sends ETA notifications to the MP. Whenever `Arrived` is sent as an ETA message, the asset is at the pickup location. This ETA refers to the period before the trip starts, for example when a taxi is coming to the user and sends information about the expected arrival time at the pickup location. To send ETAs during the trip, use `PROGRESS_NOTIFICATION`.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#eta_notification" ]
+```
+
+## PROGRESS_NOTIFICATION
+
+The TO sends trip progress updates using `POST /bookings/{id}/progress`.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#progress_notification" ]
+```
+
+## GENERAL_NOTIFICATION
+
+The TO can send additional information, for example to the end user, using `POST /bookings/{id}/progress`.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#general_notification" ]
+```
+
+## TO_CONTROLLED
+
+The TO, for example a taxi provider, sends the `SET_IN_USE` and `FINISH` events to the MP.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#to_controlled" ]
+```
+
+## OFF_BOARDING_REQUIRED
+
+The TO requires off-boarding evidence in the `FINISH` event. **DEPRECATED.** Use the offBoarding steps [[process steps]].
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#off_boarding_required" ]
+```
+
+## SUPPLIES_CALL_SERVICE
+
+When a telephone number is supplied at booking time, this number is called automatically a few minutes before the asset arrives at the `to` location.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#supplies_call_service" ]
+```
+
+## AUTO_UNLOCK
+
+After the booking process has ended, either by `/bookings/{id}/events - COMMIT` or by `AUTO_COMMIT`, the asset is unlocked directly by the TO. **DEPRECATED.** Use the `ATOMIC_BOOKING_SET_IN_USE` process identifier.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#auto_unlock" ]
+```
+
+In some cases, location information is required in leg events. The following process identifiers are used for that purpose.
+
+## LEG_EVENT_LOCATION_REQUIRED_SET_IN_USE
+
+The location must be supplied when starting the leg.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#leg_event_location_required_set_in_use" ]
+```
+
+## LEG_EVENT_LOCATION_REQUIRED_PAUSE
+
+The location must be supplied when pausing the leg.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#leg_event_location_required_pause" ]
+```
+
+## LEG_EVENT_LOCATION_REQUIRED_OPEN_TRUNK
+
+The location must be supplied when opening the trunk (/helmet box).
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#leg_event_location_required_open_trunk" ]
+```
+
+## LEG_EVENT_LOCATION_REQUIRED_FINISH
+
+The location must be supplied when ending the leg.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#leg_event_location_required_finish" ]
+```
+
+## LEG_EVENT_LOCATION_REQUIRED_TIME_EXTEND
+
+The location must be supplied when extending the leg in time, where supported by the asset.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#leg_event_location_required_time_extend" ]
+```
+
+## LEG_EVENT_LOCATION_REQUIRED_ASSIGN_ASSET
+
+The location must be supplied when assigning an asset.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#leg_event_location_required_assign_asset" ]
+```
+
+## LEG_EVENT_LOCATION_IS_USER_LOCATION
+
+The user's location must be supplied in `asset.overriddenproperties.place`. Please note that this is a GDPR-related issue. Do not apply this without additional security measures. [version 2.0]
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#leg_event_location_is_user_location" ]
+```
+
+_There is no generic `LEG_EVENT_LOCATION_REQUIRED` process identifier. You must be explicit about what you are requesting. Sharing this information requires a valid need to share it under GDPR._
 
 # Support
-Support is straightforward and doesn't need any process identifiers (yet).
+
+Support is straightforward and does not require any process identifiers yet.
 
 # Payment
-Deposit and refunding issues must be communicated in the conditions because it can depend on who (MP) booked the leg. The only identifier we added is 
-* CORRECTION_BY_EXTRA_COSTS: the estimated costs in the booking can directly be committed, and the difference between the actual costs (calculated after the trip execution) will be communicated to the MP with a POST /payments/{id}/claim-extra-costs.
-* DEPOSIT: the TO requires a deposit before the trip can be executed. The process of how to get it is externally handled (NON-TOMP) [version 2.0]
-* PAY_WHEN_FINISHED: the TO requires a direct payment after the trip is finished [version 2.0]
-* UPFRONT_PAYMENT: the TO requires the payment before the trip starts. [version 2.0]
+
+Deposit and refund issues must be communicated in the conditions, because they may depend on which MP booked the leg. The following identifiers are defined.
+
+## CORRECTION_BY_EXTRA_COSTS
+
+The estimated costs in the booking can be committed directly. The difference between the actual costs, calculated after trip execution, and the estimated costs is communicated to the MP using `POST /payments/{id}/claim-extra-costs`.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#correction_by_extra_costs" ]
+```
+
+## DEPOSIT
+
+The TO requires a deposit before the trip can be executed. The process for obtaining this deposit is handled externally and is outside TOMP. [version 2.0]
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#deposit" ]
+```
+
+## PAY_WHEN_FINISHED
+
+The TO requires direct payment after the trip is finished. [version 2.0]
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#pay_when_finished" ]
+```
+
+## UPFRONT_PAYMENT
+
+The TO requires payment before the trip starts. [version 2.0]
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#upfront_payment" ]
+```
 
 # General
-General has - for now - one process identifier, but it is an important one since it impacts all endpoints.
-* TO_OPERATOR_REQUIRED: in ALL the requests, the header 'addressed-to' field is mandatory (if this header field is specified). This is applicable when the TO is 'behind walls', like in a platform or in a broker/routing structure.
+
+At the moment, the General section contains only one process identifier, but it is important because it affects all endpoints.
+
+## TO_OPERATOR_REQUIRED
+
+In ALL requests, the `addressed-to` header field is mandatory if this header field is used. This applies when the TO is `behind walls`, for example in a platform or broker/routing structure.
+
+```json
+"conformsTo": [ "https://github.com/TOMP-WG/TOMP-API/wiki/ProcessIdentifiers#to_operator_required" ]
+```
